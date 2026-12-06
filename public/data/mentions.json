@@ -1,10 +1,231 @@
 {
-  "updatedAt": "2026-12-05T15:51:30.975Z",
+  "updatedAt": "2026-12-06T15:52:51.452Z",
   "isSample": false,
   "handle": "aleabitoreddit",
   "totalTweets": 500,
-  "totalMentions": 249,
+  "totalMentions": 255,
   "mentions": [
+    {
+      "tweetId": "2129443808115126530",
+      "ticker": "AXTI",
+      "text": "Serenity @aleabitoreddit 2026-12-06 13:12 @Ud197601 I think we'll see InP substrate prices continuing to go up. $AXTI said a Japanese rival was planning 10x capacity increase by 2032. Scale up happens 2028 onward... and according to AXT, it's 100x the number of InP substrates. Capacity won't come online in time. $AXTI $AXTI NASDAQ AXT Inc Semiconductor substrates $36.70 -$4.67 (-11.29%) Since mention (2026-06-07): -58.78% Compound semiconductor substrate maker (InP, GaAs, Ge) with exposure to photonics and AI datacom. Open on X",
+      "createdAt": "2026-12-06T05:12:21.664Z",
+      "url": "https://x.com/aleabitoreddit/status/2129443808115126530",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2129442822977958041",
+      "ticker": "AXTI",
+      "text": "Serenity @aleabitoreddit 2026-12-06 13:08 $AXTI at UBS: - \"Really, there's only three indium phosphide core suppliers in the world\" (AXT, Sumitomo, JX) - \"Some of the people we're dealing with right now are telling us to expect, from scale-out to scale-up, we need to be looking at 100x the number of indium phosphine substrates.\" - \"The demand between, let's call it day zero, 2025 (when I posted discovery), the demand has gone at least 10x. And this is just scale-out\" \"We are struggling to keep up with supply on scale-out\" - Hints at IPO for subsidiary on Hong Kong Stock exchange in 2027 (major major valuation unlock) - \"We are seeing some near-packed optics coming sooner than co-packed optics. We are probably looking in the 2029 kind of range for some scale-in, the beginning of scale-in\" I will continue to make the argument many optical companies from substrates to lasers are going to see exponential growth independent of aggregate AI capex: \"we need to be looking at 100x the number of indium phosphine substrates\" is absurd... you went from 10x to now... now 100x into scale up. $AXTI $AXTI NASDAQ AXT Inc Semiconductor substrates $36.70 -$4.67 (-11.29%) Since mention (2026-06-07): -58.78% Compound semiconductor substrate maker (InP, GaAs, Ge) with exposure to photonics and AI datacom. Open on X",
+      "createdAt": "2026-12-06T05:08:26.789Z",
+      "url": "https://x.com/aleabitoreddit/status/2129442822977958041",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0.5,
+        "label": "bullish"
+      }
+    },
+    {
+      "tweetId": "2129375857022206071",
+      "ticker": "SIVE",
+      "text": "$SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 12.61 SEK 0.05 (+0.40%) Since mention (2026-06-04): -85.46% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. Open on X",
+      "createdAt": "2026-12-06T00:42:20.861Z",
+      "url": "https://x.com/aleabitoreddit/status/2129375857022206071",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2129372046002172398",
+      "ticker": "SIVE",
+      "text": "$INFQ $INFQ INFQ $9.19 -$0.91 (-9.01%) $IONQ $IONQ IONQ $30.99 -$3.65 (-10.54%) $QNT $QNT QNT $51.52 -$4.63 (-8.25%) $RGTI $RGTI RGTI $10.68 -$1.36 (-11.26%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 12.61 SEK 0.05 (+0.40%) Since mention (2026-06-04): -85.46% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. Open on X",
+      "createdAt": "2026-12-06T00:27:12.243Z",
+      "url": "https://x.com/aleabitoreddit/status/2129372046002172398",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2129372046002172398",
+      "ticker": "RGTI",
+      "text": "$INFQ $INFQ INFQ $9.19 -$0.91 (-9.01%) $IONQ $IONQ IONQ $30.99 -$3.65 (-10.54%) $QNT $QNT QNT $51.52 -$4.63 (-8.25%) $RGTI $RGTI RGTI $10.68 -$1.36 (-11.26%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 12.61 SEK 0.05 (+0.40%) Since mention (2026-06-04): -85.46% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. Open on X",
+      "createdAt": "2026-12-06T00:27:12.243Z",
+      "url": "https://x.com/aleabitoreddit/status/2129372046002172398",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2129372046002172398",
+      "ticker": "QNT",
+      "text": "$INFQ $INFQ INFQ $9.19 -$0.91 (-9.01%) $IONQ $IONQ IONQ $30.99 -$3.65 (-10.54%) $QNT $QNT QNT $51.52 -$4.63 (-8.25%) $RGTI $RGTI RGTI $10.68 -$1.36 (-11.26%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 12.61 SEK 0.05 (+0.40%) Since mention (2026-06-04): -85.46% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. Open on X",
+      "createdAt": "2026-12-06T00:27:12.243Z",
+      "url": "https://x.com/aleabitoreddit/status/2129372046002172398",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2129372046002172398",
+      "ticker": "IONQ",
+      "text": "$INFQ $INFQ INFQ $9.19 -$0.91 (-9.01%) $IONQ $IONQ IONQ $30.99 -$3.65 (-10.54%) $QNT $QNT QNT $51.52 -$4.63 (-8.25%) $RGTI $RGTI RGTI $10.68 -$1.36 (-11.26%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 12.61 SEK 0.05 (+0.40%) Since mention (2026-06-04): -85.46% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. Open on X",
+      "createdAt": "2026-12-06T00:27:12.243Z",
+      "url": "https://x.com/aleabitoreddit/status/2129372046002172398",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2129372046002172398",
+      "ticker": "INFQ",
+      "text": "$INFQ $INFQ INFQ $9.19 -$0.91 (-9.01%) $IONQ $IONQ IONQ $30.99 -$3.65 (-10.54%) $QNT $QNT QNT $51.52 -$4.63 (-8.25%) $RGTI $RGTI RGTI $10.68 -$1.36 (-11.26%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 12.61 SEK 0.05 (+0.40%) Since mention (2026-06-04): -85.46% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. Open on X",
+      "createdAt": "2026-12-06T00:27:12.243Z",
+      "url": "https://x.com/aleabitoreddit/status/2129372046002172398",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2129333094318854452",
+      "ticker": "NBIS",
+      "text": "Serenity @aleabitoreddit 2026-12-06 05:52 马斯克今天表示 $SPCX 观察到，大型 GPU 集群的租金正在“显著”上涨，而小规模 GPU 集群的租金却在下降 我认为，对 $NBIS, Sharon AI, IREN CoreWeave 等专做 GPU 算力的云服务商来说，这是一个很强的利好信号 马斯克还说, SpaceX 迫切希望租到更多算力，用来运行自家的前沿模型 Grok $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $101.65 -$13.20 (-11.49%) Since mention (2026-06-07): -55.38% AI cloud and infrastructure company watched for compute capacity and AI platform demand. $SPCX $SPCX SPCX $132.01 -$6.73 (-4.85%) Open on X",
+      "createdAt": "2026-12-05T21:52:25.438Z",
+      "url": "https://x.com/aleabitoreddit/status/2129333094318854452",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2129333094318854452",
+      "ticker": "SPCX",
+      "text": "Serenity @aleabitoreddit 2026-12-06 05:52 马斯克今天表示 $SPCX 观察到，大型 GPU 集群的租金正在“显著”上涨，而小规模 GPU 集群的租金却在下降 我认为，对 $NBIS, Sharon AI, IREN CoreWeave 等专做 GPU 算力的云服务商来说，这是一个很强的利好信号 马斯克还说, SpaceX 迫切希望租到更多算力，用来运行自家的前沿模型 Grok $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $101.65 -$13.20 (-11.49%) Since mention (2026-06-07): -55.38% AI cloud and infrastructure company watched for compute capacity and AI platform demand. $SPCX $SPCX SPCX $132.01 -$6.73 (-4.85%) Open on X",
+      "createdAt": "2026-12-05T21:52:25.438Z",
+      "url": "https://x.com/aleabitoreddit/status/2129333094318854452",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2129209352020275701",
+      "ticker": "NVDA",
+      "text": "Serenity @aleabitoreddit 2026-12-05 21:40 $GOOGL taking lessons from Nvidia and creating bottlenecks for others. Channel checks state that Google locked up ~20 million optical DSP capacity to assign to module partners. Hilariously $AAOI faced these same DSP bottlenecks and it’s limiting their 1.6T optical transceiver ramps for other hyperscalers “our customers are not very happy,” said Dr. Lin talking about the DSP bottleneck. (Prob Amazon, Microsoft lol). Apparently there’s only 40-50 million units for 1.6T DSP supply in 2027 from a Nomura note. So depending on the blend/timeframe, it might be a very material % of the world’s yearly capacity that Google secured. $NVDA started the trend…. But capacity allocation game theory for upstream optical components like lasers + DSP Is going to get more heated soon. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $39.25 -$4.48 (-10.24%) Since mention (2026-06-05): -77.82% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $GOOGL $GOOGL GOOGL $285.39 -$6.32 (-2.17%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $138.81 -$11.76 (-7.81%) Since mention (2026-06-05): -32.32% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "createdAt": "2026-12-05T13:40:42.975Z",
+      "url": "https://x.com/aleabitoreddit/status/2129209352020275701",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0.5,
+        "label": "bullish"
+      }
+    },
+    {
+      "tweetId": "2129209352020275701",
+      "ticker": "AAOI",
+      "text": "Serenity @aleabitoreddit 2026-12-05 21:40 $GOOGL taking lessons from Nvidia and creating bottlenecks for others. Channel checks state that Google locked up ~20 million optical DSP capacity to assign to module partners. Hilariously $AAOI faced these same DSP bottlenecks and it’s limiting their 1.6T optical transceiver ramps for other hyperscalers “our customers are not very happy,” said Dr. Lin talking about the DSP bottleneck. (Prob Amazon, Microsoft lol). Apparently there’s only 40-50 million units for 1.6T DSP supply in 2027 from a Nomura note. So depending on the blend/timeframe, it might be a very material % of the world’s yearly capacity that Google secured. $NVDA started the trend…. But capacity allocation game theory for upstream optical components like lasers + DSP Is going to get more heated soon. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $39.25 -$4.48 (-10.24%) Since mention (2026-06-05): -77.82% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $GOOGL $GOOGL GOOGL $285.39 -$6.32 (-2.17%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $138.81 -$11.76 (-7.81%) Since mention (2026-06-05): -32.32% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "createdAt": "2026-12-05T13:40:42.975Z",
+      "url": "https://x.com/aleabitoreddit/status/2129209352020275701",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0.5,
+        "label": "bullish"
+      }
+    },
+    {
+      "tweetId": "2129209352020275701",
+      "ticker": "GOOGL",
+      "text": "Serenity @aleabitoreddit 2026-12-05 21:40 $GOOGL taking lessons from Nvidia and creating bottlenecks for others. Channel checks state that Google locked up ~20 million optical DSP capacity to assign to module partners. Hilariously $AAOI faced these same DSP bottlenecks and it’s limiting their 1.6T optical transceiver ramps for other hyperscalers “our customers are not very happy,” said Dr. Lin talking about the DSP bottleneck. (Prob Amazon, Microsoft lol). Apparently there’s only 40-50 million units for 1.6T DSP supply in 2027 from a Nomura note. So depending on the blend/timeframe, it might be a very material % of the world’s yearly capacity that Google secured. $NVDA started the trend…. But capacity allocation game theory for upstream optical components like lasers + DSP Is going to get more heated soon. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $39.25 -$4.48 (-10.24%) Since mention (2026-06-05): -77.82% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $GOOGL $GOOGL GOOGL $285.39 -$6.32 (-2.17%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $138.81 -$11.76 (-7.81%) Since mention (2026-06-05): -32.32% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "createdAt": "2026-12-05T13:40:42.975Z",
+      "url": "https://x.com/aleabitoreddit/status/2129209352020275701",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0.5,
+        "label": "bullish"
+      }
+    },
     {
       "tweetId": "2128990047374565635",
       "ticker": "MSTR",
@@ -4118,143 +4339,24 @@
         "score": 0.5,
         "label": "bullish"
       }
-    },
-    {
-      "tweetId": "2118683089383874576",
-      "ticker": "SKHY",
-      "text": "Serenity @aleabitoreddit 2026-11-06 20:33 In response to the recent market volatility across $TSM to $SKHY to Innolight: - Taiwan to restrict borrowed share short selling from 30% -> 3% relative to order volumes (90% reduction), effective Nov 9th. Taiwan is separately raising its minimum collateral requirement from 90% to 130% for margin short selling. And authorized the $15.3B stabilization fund for Government buying in the stock market. - South Korea to waive 140% margin-loan collateral maintenance for 3 months to reduce forced selling, effective Nov 9th. - China introduced a series of stock-market support package aimed at stabilizing equities. People's Bank of China introduced a $15 billion liquidity-swap operation for securities firms and fund managers. As well as reduced lending rates for the share buybacks and shareholder purchase programs from 1.25% -> 1% this month. _ Not saying what direction stocks would go, but with Countries heavily tied to the AI trade introducing short selling restrictions, share repurchases, and reduced margin collateral. These market mechanics are bullish for near term market stability + potential reversal in equities. $SKHY $SKHY SKHY $127.34 $3.44 (+2.78%) $TSM $TSM NYSE TSMC Semiconductor foundry $375.44 $22.34 (+6.33%) Since mention (2026-06-05): -9.57% World's largest chip foundry; manufactures leading-edge chips for Apple, NVIDIA, AMD, and others. Open on X",
-      "createdAt": "2026-11-06T12:33:06.394Z",
-      "url": "https://x.com/aleabitoreddit/status/2118683089383874576",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "sentiment": {
-        "score": -0.125,
-        "label": "neutral"
-      }
-    },
-    {
-      "tweetId": "2118683089383874576",
-      "ticker": "TSM",
-      "text": "Serenity @aleabitoreddit 2026-11-06 20:33 In response to the recent market volatility across $TSM to $SKHY to Innolight: - Taiwan to restrict borrowed share short selling from 30% -> 3% relative to order volumes (90% reduction), effective Nov 9th. Taiwan is separately raising its minimum collateral requirement from 90% to 130% for margin short selling. And authorized the $15.3B stabilization fund for Government buying in the stock market. - South Korea to waive 140% margin-loan collateral maintenance for 3 months to reduce forced selling, effective Nov 9th. - China introduced a series of stock-market support package aimed at stabilizing equities. People's Bank of China introduced a $15 billion liquidity-swap operation for securities firms and fund managers. As well as reduced lending rates for the share buybacks and shareholder purchase programs from 1.25% -> 1% this month. _ Not saying what direction stocks would go, but with Countries heavily tied to the AI trade introducing short selling restrictions, share repurchases, and reduced margin collateral. These market mechanics are bullish for near term market stability + potential reversal in equities. $SKHY $SKHY SKHY $127.34 $3.44 (+2.78%) $TSM $TSM NYSE TSMC Semiconductor foundry $375.44 $22.34 (+6.33%) Since mention (2026-06-05): -9.57% World's largest chip foundry; manufactures leading-edge chips for Apple, NVIDIA, AMD, and others. Open on X",
-      "createdAt": "2026-11-06T12:33:06.394Z",
-      "url": "https://x.com/aleabitoreddit/status/2118683089383874576",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "sentiment": {
-        "score": -0.125,
-        "label": "neutral"
-      }
-    },
-    {
-      "tweetId": "2118586028944687282",
-      "ticker": "SPCX",
-      "text": "$SPCX $SPCX SPCX $134.27 $10.65 (+8.62%) Open on X",
-      "createdAt": "2026-11-06T06:07:25.382Z",
-      "url": "https://x.com/aleabitoreddit/status/2118586028944687282",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "sentiment": {
-        "score": 0,
-        "label": "neutral"
-      }
-    },
-    {
-      "tweetId": "2118570510783246410",
-      "ticker": "IREN",
-      "text": "$IREN $IREN IREN $21.64 -$2.31 (-9.65%) Open on X",
-      "createdAt": "2026-11-06T05:05:45.564Z",
-      "url": "https://x.com/aleabitoreddit/status/2118570510783246410",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "sentiment": {
-        "score": 0,
-        "label": "neutral"
-      }
-    },
-    {
-      "tweetId": "2118446295274901803",
-      "ticker": "GLXY",
-      "text": "$GLXY $GLXY GLXY $13.66 -$2.34 (-14.63%) Open on X",
-      "createdAt": "2026-11-05T20:52:10.279Z",
-      "url": "https://x.com/aleabitoreddit/status/2118446295274901803",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "sentiment": {
-        "score": 0,
-        "label": "neutral"
-      }
-    },
-    {
-      "tweetId": "2118422637320007721",
-      "ticker": "GOOGL",
-      "text": "$BE $BE BE $173.24 -$29.93 (-14.73%) $GOOGL $GOOGL GOOGL $284.78 $4.94 (+1.77%) Open on X",
-      "createdAt": "2026-11-05T19:18:09.783Z",
-      "url": "https://x.com/aleabitoreddit/status/2118422637320007721",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "sentiment": {
-        "score": 0,
-        "label": "neutral"
-      }
-    },
-    {
-      "tweetId": "2118422637320007721",
-      "ticker": "BE",
-      "text": "$BE $BE BE $173.24 -$29.93 (-14.73%) $GOOGL $GOOGL GOOGL $284.78 $4.94 (+1.77%) Open on X",
-      "createdAt": "2026-11-05T19:18:09.783Z",
-      "url": "https://x.com/aleabitoreddit/status/2118422637320007721",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "sentiment": {
-        "score": 0,
-        "label": "neutral"
-      }
     }
   ],
   "tickers": [
     {
       "ticker": "NVDA",
-      "count": 46,
+      "count": 47,
       "firstSeen": "2026-11-07T11:14:46.701Z",
-      "lastSeen": "2026-12-03T19:53:06.558Z",
-      "avgSentiment": 0.031,
+      "lastSeen": "2026-12-05T13:40:42.975Z",
+      "avgSentiment": 0.041,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 77.9,
+      "signalScore": 78,
       "signalBand": "constructive",
       "signalComponents": {
         "base": 12,
-        "frequency": 17.6,
+        "frequency": 17.7,
         "recency": 10,
-        "persistence": 3.2,
+        "persistence": 3.3,
         "engagement": 0,
         "conviction": 15,
         "themeFit": 15,
@@ -4351,85 +4453,105 @@
           "date": "2026-12-03",
           "count": 1,
           "avgSentiment": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 1,
+          "avgSentiment": 0.5
         }
       ]
     },
     {
-      "ticker": "AAOI",
-      "count": 13,
-      "firstSeen": "2026-11-07T12:23:22.774Z",
-      "lastSeen": "2026-12-04T09:44:46.967Z",
-      "avgSentiment": 0.128,
+      "ticker": "SIVE",
+      "count": 14,
+      "firstSeen": "2026-11-07T13:03:14.893Z",
+      "lastSeen": "2026-12-06T00:42:20.861Z",
+      "avgSentiment": 0.071,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 67.6,
-      "signalBand": "constructive",
+      "signalScore": 55.3,
+      "signalBand": "mixed",
       "signalComponents": {
         "base": 12,
-        "frequency": 12.1,
+        "frequency": 12.4,
         "recency": 10,
-        "persistence": 3.2,
+        "persistence": 3.3,
         "engagement": 0,
-        "conviction": 13.9,
+        "conviction": 2.1,
         "themeFit": 15,
-        "catalyst": 12,
-        "risk": 10.6
+        "catalyst": 0.5,
+        "risk": 0
       },
       "history": [
         {
           "date": "2026-11-07",
+          "count": 2,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-11-11",
+          "count": 1,
+          "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-11-13",
           "count": 1,
           "avgSentiment": 0
         },
         {
-          "date": "2026-11-12",
-          "count": 1,
-          "avgSentiment": 0.5
-        },
-        {
           "date": "2026-11-18",
           "count": 1,
-          "avgSentiment": -0.333
+          "avgSentiment": 0
         },
         {
-          "date": "2026-11-24",
-          "count": 5,
-          "avgSentiment": 0.2
+          "date": "2026-11-20",
+          "count": 1,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-11-25",
+          "count": 1,
+          "avgSentiment": 0.5
         },
         {
           "date": "2026-11-27",
-          "count": 2,
-          "avgSentiment": 0.5
+          "count": 1,
+          "avgSentiment": 0
         },
         {
-          "date": "2026-11-29",
-          "count": 2,
-          "avgSentiment": -0.5
+          "date": "2026-11-30",
+          "count": 3,
+          "avgSentiment": 0
         },
         {
           "date": "2026-12-04",
           "count": 1,
-          "avgSentiment": 0.5
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 2,
+          "avgSentiment": 0
         }
       ]
     },
     {
       "ticker": "NBIS",
-      "count": 13,
+      "count": 14,
       "firstSeen": "2026-11-09T14:59:19.059Z",
-      "lastSeen": "2026-12-03T18:51:09.188Z",
-      "avgSentiment": 0.25,
+      "lastSeen": "2026-12-05T21:52:25.438Z",
+      "avgSentiment": 0.232,
       "sentimentLabel": "bullish",
       "engagement": 0,
-      "signalScore": 65,
+      "signalScore": 65.5,
       "signalBand": "constructive",
       "signalComponents": {
         "base": 12,
-        "frequency": 12.1,
+        "frequency": 12.4,
         "recency": 10,
         "persistence": 3.2,
         "engagement": 0,
-        "conviction": 5.4,
+        "conviction": 5.5,
         "themeFit": 15,
         "catalyst": 12,
         "risk": 4.6
@@ -4484,6 +4606,129 @@
           "date": "2026-12-03",
           "count": 1,
           "avgSentiment": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
+      "ticker": "AAOI",
+      "count": 14,
+      "firstSeen": "2026-11-07T12:23:22.774Z",
+      "lastSeen": "2026-12-05T13:40:42.975Z",
+      "avgSentiment": 0.155,
+      "sentimentLabel": "bullish",
+      "engagement": 0,
+      "signalScore": 69.1,
+      "signalBand": "constructive",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 12.4,
+        "recency": 10,
+        "persistence": 3.3,
+        "engagement": 0,
+        "conviction": 15,
+        "themeFit": 15,
+        "catalyst": 12,
+        "risk": 10.6
+      },
+      "history": [
+        {
+          "date": "2026-11-07",
+          "count": 1,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-11-12",
+          "count": 1,
+          "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-11-18",
+          "count": 1,
+          "avgSentiment": -0.333
+        },
+        {
+          "date": "2026-11-24",
+          "count": 5,
+          "avgSentiment": 0.2
+        },
+        {
+          "date": "2026-11-27",
+          "count": 2,
+          "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-11-29",
+          "count": 2,
+          "avgSentiment": -0.5
+        },
+        {
+          "date": "2026-12-04",
+          "count": 1,
+          "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-12-05",
+          "count": 1,
+          "avgSentiment": 0.5
+        }
+      ]
+    },
+    {
+      "ticker": "AXTI",
+      "count": 12,
+      "firstSeen": "2026-11-11T18:15:00.858Z",
+      "lastSeen": "2026-12-06T05:12:21.664Z",
+      "avgSentiment": 0.146,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 69.3,
+      "signalBand": "constructive",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 11.7,
+        "recency": 10,
+        "persistence": 3.2,
+        "engagement": 0,
+        "conviction": 10.3,
+        "themeFit": 15,
+        "catalyst": 12,
+        "risk": 5
+      },
+      "history": [
+        {
+          "date": "2026-11-11",
+          "count": 1,
+          "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-11-13",
+          "count": 2,
+          "avgSentiment": 0.125
+        },
+        {
+          "date": "2026-11-15",
+          "count": 1,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 1,
+          "avgSentiment": 1
+        },
+        {
+          "date": "2026-11-29",
+          "count": 5,
+          "avgSentiment": -0.1
+        },
+        {
+          "date": "2026-12-06",
+          "count": 2,
+          "avgSentiment": 0.25
         }
       ]
     },
@@ -4557,150 +4802,27 @@
       ]
     },
     {
-      "ticker": "SIVE",
-      "count": 12,
-      "firstSeen": "2026-11-07T13:03:14.893Z",
-      "lastSeen": "2026-12-04T08:57:25.969Z",
-      "avgSentiment": 0.083,
-      "sentimentLabel": "neutral",
-      "engagement": 0,
-      "signalScore": 54.3,
-      "signalBand": "mixed",
-      "signalComponents": {
-        "base": 12,
-        "frequency": 11.7,
-        "recency": 10,
-        "persistence": 3.2,
-        "engagement": 0,
-        "conviction": 1.8,
-        "themeFit": 15,
-        "catalyst": 0.5,
-        "risk": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-07",
-          "count": 2,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-11",
-          "count": 1,
-          "avgSentiment": 0.5
-        },
-        {
-          "date": "2026-11-13",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-18",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-20",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-25",
-          "count": 1,
-          "avgSentiment": 0.5
-        },
-        {
-          "date": "2026-11-27",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-30",
-          "count": 3,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-12-04",
-          "count": 1,
-          "avgSentiment": 0
-        }
-      ]
-    },
-    {
-      "ticker": "AXTI",
-      "count": 10,
-      "firstSeen": "2026-11-11T18:15:00.858Z",
-      "lastSeen": "2026-11-29T10:40:07.295Z",
-      "avgSentiment": 0.125,
-      "sentimentLabel": "neutral",
-      "engagement": 0,
-      "signalScore": 66.2,
-      "signalBand": "constructive",
-      "signalComponents": {
-        "base": 12,
-        "frequency": 11,
-        "recency": 10,
-        "persistence": 1.7,
-        "engagement": 0,
-        "conviction": 10,
-        "themeFit": 15,
-        "catalyst": 11.5,
-        "risk": 5
-      },
-      "history": [
-        {
-          "date": "2026-11-11",
-          "count": 1,
-          "avgSentiment": 0.5
-        },
-        {
-          "date": "2026-11-13",
-          "count": 2,
-          "avgSentiment": 0.125
-        },
-        {
-          "date": "2026-11-15",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-27",
-          "count": 1,
-          "avgSentiment": 1
-        },
-        {
-          "date": "2026-11-29",
-          "count": 5,
-          "avgSentiment": -0.1
-        }
-      ]
-    },
-    {
       "ticker": "GOOGL",
       "count": 10,
-      "firstSeen": "2026-11-05T19:18:09.783Z",
-      "lastSeen": "2026-11-27T20:04:29.414Z",
-      "avgSentiment": -0.033,
+      "firstSeen": "2026-11-07T11:14:46.701Z",
+      "lastSeen": "2026-12-05T13:40:42.975Z",
+      "avgSentiment": 0.017,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 51.3,
+      "signalScore": 61,
       "signalBand": "mixed",
       "signalComponents": {
         "base": 12,
         "frequency": 11,
-        "recency": 8,
-        "persistence": 1.8,
+        "recency": 10,
+        "persistence": 3.3,
         "engagement": 0,
-        "conviction": 1.5,
+        "conviction": 3.2,
         "themeFit": 15,
-        "catalyst": 3.5,
+        "catalyst": 8,
         "risk": 1.4
       },
       "history": [
-        {
-          "date": "2026-11-05",
-          "count": 1,
-          "avgSentiment": 0
-        },
         {
           "date": "2026-11-07",
           "count": 1,
@@ -4740,6 +4862,11 @@
           "date": "2026-11-27",
           "count": 1,
           "avgSentiment": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 1,
+          "avgSentiment": 0.5
         }
       ]
     },
@@ -4867,85 +4994,31 @@
       ]
     },
     {
-      "ticker": "IREN",
+      "ticker": "SPCX",
       "count": 7,
-      "firstSeen": "2026-11-06T05:05:45.564Z",
-      "lastSeen": "2026-11-29T09:34:57.544Z",
+      "firstSeen": "2026-11-06T15:25:35.607Z",
+      "lastSeen": "2026-12-05T21:52:25.438Z",
       "avgSentiment": 0.143,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 51.1,
+      "signalScore": 57.2,
       "signalBand": "mixed",
       "signalComponents": {
         "base": 12,
         "frequency": 9.5,
         "recency": 10,
-        "persistence": 1.8,
-        "engagement": 0,
-        "conviction": 1.1,
-        "themeFit": 15,
-        "catalyst": 4.5,
-        "risk": 2.8
-      },
-      "history": [
-        {
-          "date": "2026-11-06",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-07",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-11",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-25",
-          "count": 1,
-          "avgSentiment": 0.5
-        },
-        {
-          "date": "2026-11-27",
-          "count": 2,
-          "avgSentiment": 0.25
-        },
-        {
-          "date": "2026-11-29",
-          "count": 1,
-          "avgSentiment": 0
-        }
-      ]
-    },
-    {
-      "ticker": "SPCX",
-      "count": 7,
-      "firstSeen": "2026-11-06T06:07:25.382Z",
-      "lastSeen": "2026-11-28T10:01:00.480Z",
-      "avgSentiment": 0.143,
-      "sentimentLabel": "neutral",
-      "engagement": 0,
-      "signalScore": 53.1,
-      "signalBand": "mixed",
-      "signalComponents": {
-        "base": 12,
-        "frequency": 9.5,
-        "recency": 8,
-        "persistence": 1.8,
+        "persistence": 3.3,
         "engagement": 0,
         "conviction": 2.8,
         "themeFit": 15,
-        "catalyst": 5.5,
+        "catalyst": 6,
         "risk": 1.4
       },
       "history": [
         {
           "date": "2026-11-06",
-          "count": 2,
-          "avgSentiment": 0.25
+          "count": 1,
+          "avgSentiment": 0.5
         },
         {
           "date": "2026-11-08",
@@ -4971,53 +5044,9 @@
           "date": "2026-11-28",
           "count": 1,
           "avgSentiment": 0
-        }
-      ]
-    },
-    {
-      "ticker": "TSM",
-      "count": 6,
-      "firstSeen": "2026-11-06T12:33:06.394Z",
-      "lastSeen": "2026-12-01T14:18:00.127Z",
-      "avgSentiment": -0.021,
-      "sentimentLabel": "neutral",
-      "engagement": 0,
-      "signalScore": 56.5,
-      "signalBand": "mixed",
-      "signalComponents": {
-        "base": 12,
-        "frequency": 8.9,
-        "recency": 10,
-        "persistence": 3.2,
-        "engagement": 0,
-        "conviction": 4.3,
-        "themeFit": 15,
-        "catalyst": 4.5,
-        "risk": 1.4
-      },
-      "history": [
-        {
-          "date": "2026-11-06",
-          "count": 1,
-          "avgSentiment": -0.125
         },
         {
-          "date": "2026-11-07",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-13",
-          "count": 2,
-          "avgSentiment": -0.25
-        },
-        {
-          "date": "2026-11-18",
-          "count": 1,
-          "avgSentiment": 0.5
-        },
-        {
-          "date": "2026-12-01",
+          "date": "2026-12-05",
           "count": 1,
           "avgSentiment": 0
         }
@@ -5073,6 +5102,55 @@
       ]
     },
     {
+      "ticker": "IREN",
+      "count": 6,
+      "firstSeen": "2026-11-07T15:11:57.922Z",
+      "lastSeen": "2026-11-29T09:34:57.544Z",
+      "avgSentiment": 0.167,
+      "sentimentLabel": "bullish",
+      "engagement": 0,
+      "signalScore": 48.3,
+      "signalBand": "mixed",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 8.9,
+        "recency": 8,
+        "persistence": 1.8,
+        "engagement": 0,
+        "conviction": 0.9,
+        "themeFit": 15,
+        "catalyst": 4.5,
+        "risk": 2.8
+      },
+      "history": [
+        {
+          "date": "2026-11-07",
+          "count": 1,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-11-11",
+          "count": 1,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-11-25",
+          "count": 1,
+          "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-11-27",
+          "count": 2,
+          "avgSentiment": 0.25
+        },
+        {
+          "date": "2026-11-29",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
       "ticker": "CRWV",
       "count": 6,
       "firstSeen": "2026-11-11T05:42:15.588Z",
@@ -5080,12 +5158,12 @@
       "avgSentiment": 0.083,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 50.6,
+      "signalScore": 48.6,
       "signalBand": "mixed",
       "signalComponents": {
         "base": 12,
         "frequency": 8.9,
-        "recency": 10,
+        "recency": 8,
         "persistence": 1.7,
         "engagement": 0,
         "conviction": 0.9,
@@ -5121,6 +5199,50 @@
         },
         {
           "date": "2026-11-29",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
+      "ticker": "TSM",
+      "count": 5,
+      "firstSeen": "2026-11-07T16:01:11.210Z",
+      "lastSeen": "2026-12-01T14:18:00.127Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 52.5,
+      "signalBand": "mixed",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 8.2,
+        "recency": 10,
+        "persistence": 3.2,
+        "engagement": 0,
+        "conviction": 2.5,
+        "themeFit": 15,
+        "catalyst": 3,
+        "risk": 1.4
+      },
+      "history": [
+        {
+          "date": "2026-11-07",
+          "count": 1,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 2,
+          "avgSentiment": -0.25
+        },
+        {
+          "date": "2026-11-18",
+          "count": 1,
+          "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-12-01",
           "count": 1,
           "avgSentiment": 0
         }
@@ -5337,50 +5459,6 @@
       ]
     },
     {
-      "ticker": "BE",
-      "count": 4,
-      "firstSeen": "2026-11-05T19:18:09.783Z",
-      "lastSeen": "2026-11-26T00:40:11.988Z",
-      "avgSentiment": 0.229,
-      "sentimentLabel": "bullish",
-      "engagement": 0,
-      "signalScore": 44.8,
-      "signalBand": "weak",
-      "signalComponents": {
-        "base": 12,
-        "frequency": 7.4,
-        "recency": 8,
-        "persistence": 1.7,
-        "engagement": 0,
-        "conviction": 4,
-        "themeFit": 12.5,
-        "catalyst": 1,
-        "risk": 1.8
-      },
-      "history": [
-        {
-          "date": "2026-11-05",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-16",
-          "count": 1,
-          "avgSentiment": 0.75
-        },
-        {
-          "date": "2026-11-18",
-          "count": 1,
-          "avgSentiment": 0.167
-        },
-        {
-          "date": "2026-11-26",
-          "count": 1,
-          "avgSentiment": 0
-        }
-      ]
-    },
-    {
       "ticker": "GFS",
       "count": 3,
       "firstSeen": "2026-11-25T15:41:10.492Z",
@@ -5445,6 +5523,45 @@
           "date": "2026-11-25",
           "count": 1,
           "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-11-26",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
+      "ticker": "BE",
+      "count": 3,
+      "firstSeen": "2026-11-16T22:22:01.295Z",
+      "lastSeen": "2026-11-26T00:40:11.988Z",
+      "avgSentiment": 0.306,
+      "sentimentLabel": "bullish",
+      "engagement": 0,
+      "signalScore": 43.4,
+      "signalBand": "weak",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 6.3,
+        "recency": 8,
+        "persistence": 1.6,
+        "engagement": 0,
+        "conviction": 3.9,
+        "themeFit": 12.5,
+        "catalyst": 1,
+        "risk": 1.8
+      },
+      "history": [
+        {
+          "date": "2026-11-16",
+          "count": 1,
+          "avgSentiment": 0.75
+        },
+        {
+          "date": "2026-11-18",
+          "count": 1,
+          "avgSentiment": 0.167
         },
         {
           "date": "2026-11-26",
@@ -5693,6 +5810,122 @@
           "date": "2026-11-13",
           "count": 1,
           "avgSentiment": 0.5
+        }
+      ]
+    },
+    {
+      "ticker": "RGTI",
+      "count": 1,
+      "firstSeen": "2026-12-06T00:27:12.243Z",
+      "lastSeen": "2026-12-06T00:27:12.243Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 31.2,
+      "signalBand": "weak",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 3.2,
+        "recency": 10,
+        "persistence": 1.4,
+        "engagement": 0,
+        "conviction": 0.2,
+        "themeFit": 4.4,
+        "catalyst": 0,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
+      "ticker": "QNT",
+      "count": 1,
+      "firstSeen": "2026-12-06T00:27:12.243Z",
+      "lastSeen": "2026-12-06T00:27:12.243Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 31.2,
+      "signalBand": "weak",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 3.2,
+        "recency": 10,
+        "persistence": 1.4,
+        "engagement": 0,
+        "conviction": 0.2,
+        "themeFit": 4.4,
+        "catalyst": 0,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
+      "ticker": "IONQ",
+      "count": 1,
+      "firstSeen": "2026-12-06T00:27:12.243Z",
+      "lastSeen": "2026-12-06T00:27:12.243Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 31.2,
+      "signalBand": "weak",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 3.2,
+        "recency": 10,
+        "persistence": 1.4,
+        "engagement": 0,
+        "conviction": 0.2,
+        "themeFit": 4.4,
+        "catalyst": 0,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
+      "ticker": "INFQ",
+      "count": 1,
+      "firstSeen": "2026-12-06T00:27:12.243Z",
+      "lastSeen": "2026-12-06T00:27:12.243Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 31.2,
+      "signalBand": "weak",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 3.2,
+        "recency": 10,
+        "persistence": 1.4,
+        "engagement": 0,
+        "conviction": 0.2,
+        "themeFit": 4.4,
+        "catalyst": 0,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "count": 1,
+          "avgSentiment": 0
         }
       ]
     },
@@ -6603,12 +6836,12 @@
       "avgSentiment": 0.5,
       "sentimentLabel": "bullish",
       "engagement": 0,
-      "signalScore": 32.9,
+      "signalScore": 29.9,
       "signalBand": "weak",
       "signalComponents": {
         "base": 12,
         "frequency": 3.2,
-        "recency": 8,
+        "recency": 5,
         "persistence": 1.4,
         "engagement": 0,
         "conviction": 1.9,
@@ -6632,12 +6865,12 @@
       "avgSentiment": 0.5,
       "sentimentLabel": "bullish",
       "engagement": 0,
-      "signalScore": 32.9,
+      "signalScore": 29.9,
       "signalBand": "weak",
       "signalComponents": {
         "base": 12,
         "frequency": 3.2,
-        "recency": 8,
+        "recency": 5,
         "persistence": 1.4,
         "engagement": 0,
         "conviction": 1.9,
@@ -6652,96 +6885,42 @@
           "avgSentiment": 0.5
         }
       ]
-    },
-    {
-      "ticker": "SKHY",
-      "count": 1,
-      "firstSeen": "2026-11-06T12:33:06.394Z",
-      "lastSeen": "2026-11-06T12:33:06.394Z",
-      "avgSentiment": -0.125,
-      "sentimentLabel": "neutral",
-      "engagement": 0,
-      "signalScore": 33.8,
-      "signalBand": "weak",
-      "signalComponents": {
-        "base": 12,
-        "frequency": 3.2,
-        "recency": 8,
-        "persistence": 1.4,
-        "engagement": 0,
-        "conviction": 1.9,
-        "themeFit": 5.9,
-        "catalyst": 1.5,
-        "risk": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-06",
-          "count": 1,
-          "avgSentiment": -0.125
-        }
-      ]
-    },
-    {
-      "ticker": "GLXY",
-      "count": 1,
-      "firstSeen": "2026-11-05T20:52:10.279Z",
-      "lastSeen": "2026-11-05T20:52:10.279Z",
-      "avgSentiment": 0,
-      "sentimentLabel": "neutral",
-      "engagement": 0,
-      "signalScore": 24.7,
-      "signalBand": "weak",
-      "signalComponents": {
-        "base": 12,
-        "frequency": 3.2,
-        "recency": 8,
-        "persistence": 1.4,
-        "engagement": 0,
-        "conviction": 0.2,
-        "themeFit": 0,
-        "catalyst": 0,
-        "risk": 0
-      },
-      "history": [
-        {
-          "date": "2026-11-05",
-          "count": 1,
-          "avgSentiment": 0
-        }
-      ]
     }
   ],
   "digest": {
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "window": {
-      "from": "2026-11-28",
-      "to": "2026-12-04"
+      "from": "2026-11-30",
+      "to": "2026-12-06"
     },
-    "totalMentions": 50,
+    "totalMentions": 49,
     "topTickers": [
       {
-        "ticker": "LITE",
-        "count": 5
-      },
-      {
-        "ticker": "AXTI",
-        "count": 5
-      },
-      {
         "ticker": "SIVE",
-        "count": 4
+        "count": 6
       },
       {
         "ticker": "NVDA",
+        "count": 5
+      },
+      {
+        "ticker": "LITE",
         "count": 4
       },
       {
-        "ticker": "AAOI",
+        "ticker": "NBIS",
         "count": 3
+      },
+      {
+        "ticker": "AXTI",
+        "count": 2
       }
     ],
     "newTickers": [
+      "RGTI",
+      "QNT",
+      "IONQ",
+      "INFQ",
       "MSTR",
       "BTC",
       "NET",
@@ -6757,27 +6936,18 @@
     "weekly": [
       {
         "key": "2026-W45",
-        "from": "2026-11-05",
+        "from": "2026-11-06",
         "to": "2026-11-08",
-        "posts": 98,
-        "mentions": 34,
-        "unclassified": 84,
+        "posts": 83,
+        "mentions": 27,
+        "unclassified": 70,
         "thin": false,
         "themes": [
-          {
-            "id": "semicap",
-            "title": "Semis, packaging & equipment",
-            "posts": 8,
-            "share": 0.211,
-            "prevPosts": 0,
-            "deltaShare": 0,
-            "trend": "thin"
-          },
           {
             "id": "neocloud",
             "title": "Neocloud / GPU cloud & HPC",
             "posts": 7,
-            "share": 0.184,
+            "share": 0.2,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -6786,7 +6956,16 @@
             "id": "optics",
             "title": "AI optical interconnect / CPO",
             "posts": 7,
-            "share": 0.184,
+            "share": 0.2,
+            "prevPosts": 0,
+            "deltaShare": 0,
+            "trend": "thin"
+          },
+          {
+            "id": "semicap",
+            "title": "Semis, packaging & equipment",
+            "posts": 7,
+            "share": 0.2,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -6795,7 +6974,7 @@
             "id": "memory",
             "title": "HBM / memory & storage",
             "posts": 6,
-            "share": 0.158,
+            "share": 0.171,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -6803,8 +6982,8 @@
           {
             "id": "networking",
             "title": "AI networking / Ethernet",
-            "posts": 6,
-            "share": 0.158,
+            "posts": 5,
+            "share": 0.143,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -6812,8 +6991,8 @@
           {
             "id": "policy",
             "title": "Policy, export controls & tariffs",
-            "posts": 3,
-            "share": 0.079,
+            "posts": 2,
+            "share": 0.057,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -6822,18 +7001,13 @@
             "id": "power",
             "title": "Data-center power & grid",
             "posts": 1,
-            "share": 0.026,
+            "share": 0.029,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
           }
         ],
         "topTickers": [
-          {
-            "ticker": "SPCX",
-            "count": 3,
-            "themes": []
-          },
           {
             "ticker": "NVDA",
             "count": 3,
@@ -6845,6 +7019,11 @@
             ]
           },
           {
+            "ticker": "SPCX",
+            "count": 2,
+            "themes": []
+          },
+          {
             "ticker": "MU",
             "count": 2,
             "themes": [
@@ -6852,22 +7031,6 @@
               "neocloud",
               "semicap"
             ]
-          },
-          {
-            "ticker": "TSM",
-            "count": 2,
-            "themes": [
-              "neocloud",
-              "memory",
-              "semicap",
-              "networking",
-              "policy"
-            ]
-          },
-          {
-            "ticker": "IREN",
-            "count": 2,
-            "themes": []
           },
           {
             "ticker": "SIVE",
@@ -6879,16 +7042,22 @@
             ]
           },
           {
-            "ticker": "GOOGL",
-            "count": 2,
-            "themes": [
-              "neocloud",
-              "memory",
-              "semicap"
-            ]
+            "ticker": "VOYG",
+            "count": 1,
+            "themes": []
           },
           {
-            "ticker": "VOYG",
+            "ticker": "RDW",
+            "count": 1,
+            "themes": []
+          },
+          {
+            "ticker": "NOC",
+            "count": 1,
+            "themes": []
+          },
+          {
+            "ticker": "LUNR",
             "count": 1,
             "themes": []
           }
@@ -6910,7 +7079,7 @@
             "posts": 37,
             "share": 0.327,
             "prevPosts": 7,
-            "deltaShare": 0.143,
+            "deltaShare": 0.127,
             "trend": "rising"
           },
           {
@@ -6918,8 +7087,8 @@
             "title": "Semis, packaging & equipment",
             "posts": 34,
             "share": 0.301,
-            "prevPosts": 8,
-            "deltaShare": 0.09,
+            "prevPosts": 7,
+            "deltaShare": 0.101,
             "trend": "rising"
           },
           {
@@ -6927,8 +7096,8 @@
             "title": "AI networking / Ethernet",
             "posts": 14,
             "share": 0.124,
-            "prevPosts": 6,
-            "deltaShare": -0.034,
+            "prevPosts": 5,
+            "deltaShare": -0.019,
             "trend": "steady"
           },
           {
@@ -6937,7 +7106,7 @@
             "posts": 13,
             "share": 0.115,
             "prevPosts": 7,
-            "deltaShare": -0.069,
+            "deltaShare": -0.085,
             "trend": "cooling"
           },
           {
@@ -6946,7 +7115,7 @@
             "posts": 7,
             "share": 0.062,
             "prevPosts": 6,
-            "deltaShare": -0.096,
+            "deltaShare": -0.109,
             "trend": "cooling"
           },
           {
@@ -6964,7 +7133,7 @@
             "posts": 2,
             "share": 0.018,
             "prevPosts": 1,
-            "deltaShare": -0.009,
+            "deltaShare": -0.011,
             "trend": "steady"
           },
           {
@@ -6972,9 +7141,9 @@
             "title": "Policy, export controls & tariffs",
             "posts": 2,
             "share": 0.018,
-            "prevPosts": 3,
-            "deltaShare": -0.061,
-            "trend": "cooling"
+            "prevPosts": 2,
+            "deltaShare": -0.039,
+            "trend": "steady"
           },
           {
             "id": "cooling",
@@ -7398,77 +7567,108 @@
       {
         "key": "2026-W49",
         "from": "2026-11-30",
-        "to": "2026-12-05",
-        "posts": 75,
-        "mentions": 36,
-        "unclassified": 55,
+        "to": "2026-12-06",
+        "posts": 90,
+        "mentions": 49,
+        "unclassified": 62,
         "thin": false,
         "themes": [
           {
             "id": "optics",
             "title": "AI optical interconnect / CPO",
-            "posts": 15,
-            "share": 0.3,
+            "posts": 20,
+            "share": 0.282,
             "prevPosts": 16,
-            "deltaShare": 0.1,
+            "deltaShare": 0.082,
             "trend": "rising"
           },
           {
             "id": "neocloud",
             "title": "Neocloud / GPU cloud & HPC",
-            "posts": 11,
-            "share": 0.22,
+            "posts": 14,
+            "share": 0.197,
             "prevPosts": 24,
-            "deltaShare": -0.08,
+            "deltaShare": -0.103,
             "trend": "cooling"
           },
           {
             "id": "networking",
             "title": "AI networking / Ethernet",
-            "posts": 9,
-            "share": 0.18,
+            "posts": 14,
+            "share": 0.197,
             "prevPosts": 15,
-            "deltaShare": -0.008,
+            "deltaShare": 0.01,
             "trend": "steady"
           },
           {
             "id": "semicap",
             "title": "Semis, packaging & equipment",
-            "posts": 9,
-            "share": 0.18,
+            "posts": 14,
+            "share": 0.197,
             "prevPosts": 14,
-            "deltaShare": 0.005,
+            "deltaShare": 0.022,
             "trend": "steady"
           },
           {
             "id": "power",
             "title": "Data-center power & grid",
             "posts": 4,
-            "share": 0.08,
+            "share": 0.056,
             "prevPosts": 0,
-            "deltaShare": 0.08,
+            "deltaShare": 0.056,
             "trend": "new"
+          },
+          {
+            "id": "policy",
+            "title": "Policy, export controls & tariffs",
+            "posts": 3,
+            "share": 0.042,
+            "prevPosts": 3,
+            "deltaShare": 0.005,
+            "trend": "steady"
           },
           {
             "id": "memory",
             "title": "HBM / memory & storage",
             "posts": 1,
-            "share": 0.02,
+            "share": 0.014,
             "prevPosts": 8,
-            "deltaShare": -0.08,
+            "deltaShare": -0.086,
             "trend": "cooling"
           },
           {
-            "id": "policy",
-            "title": "Policy, export controls & tariffs",
+            "id": "cooling",
+            "title": "Liquid cooling / thermal",
             "posts": 1,
-            "share": 0.02,
-            "prevPosts": 3,
-            "deltaShare": -0.017,
-            "trend": "steady"
+            "share": 0.014,
+            "prevPosts": 0,
+            "deltaShare": 0.014,
+            "trend": "new"
           }
         ],
         "topTickers": [
+          {
+            "ticker": "SIVE",
+            "count": 6,
+            "themes": [
+              "optics",
+              "networking",
+              "semicap"
+            ]
+          },
+          {
+            "ticker": "NVDA",
+            "count": 5,
+            "themes": [
+              "neocloud",
+              "optics",
+              "cooling",
+              "networking",
+              "semicap",
+              "power",
+              "policy"
+            ]
+          },
           {
             "ticker": "LITE",
             "count": 4,
@@ -7482,24 +7682,33 @@
             ]
           },
           {
-            "ticker": "SIVE",
-            "count": 4,
+            "ticker": "NBIS",
+            "count": 3,
             "themes": [
+              "neocloud",
+              "memory"
+            ]
+          },
+          {
+            "ticker": "AXTI",
+            "count": 2,
+            "themes": [
+              "neocloud",
               "optics",
               "networking",
               "semicap"
             ]
           },
           {
-            "ticker": "NVDA",
-            "count": 4,
+            "ticker": "AAOI",
+            "count": 2,
             "themes": [
               "neocloud",
-              "semicap",
               "optics",
-              "power",
+              "cooling",
               "networking",
-              "policy"
+              "semicap",
+              "power"
             ]
           },
           {
@@ -7515,51 +7724,28 @@
             "ticker": "ANT",
             "count": 2,
             "themes": []
-          },
-          {
-            "ticker": "NBIS",
-            "count": 2,
-            "themes": [
-              "neocloud",
-              "memory"
-            ]
-          },
-          {
-            "ticker": "AMZN",
-            "count": 2,
-            "themes": [
-              "optics",
-              "networking",
-              "semicap"
-            ]
-          },
-          {
-            "ticker": "MSTR",
-            "count": 1,
-            "themes": []
           }
         ],
         "newTickers": [
-          "JBL",
-          "MSTR"
+          "JBL"
         ]
       }
     ],
     "monthly": [
       {
         "key": "2026-11",
-        "from": "2026-11-05",
+        "from": "2026-11-06",
         "to": "2026-11-30",
-        "posts": 451,
-        "mentions": 224,
-        "unclassified": 329,
+        "posts": 436,
+        "mentions": 217,
+        "unclassified": 315,
         "thin": false,
         "themes": [
           {
             "id": "neocloud",
             "title": "Neocloud / GPU cloud & HPC",
             "posts": 81,
-            "share": 0.276,
+            "share": 0.279,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -7567,8 +7753,8 @@
           {
             "id": "semicap",
             "title": "Semis, packaging & equipment",
-            "posts": 68,
-            "share": 0.232,
+            "posts": 67,
+            "share": 0.231,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -7577,7 +7763,7 @@
             "id": "optics",
             "title": "AI optical interconnect / CPO",
             "posts": 50,
-            "share": 0.171,
+            "share": 0.172,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -7585,8 +7771,8 @@
           {
             "id": "networking",
             "title": "AI networking / Ethernet",
-            "posts": 46,
-            "share": 0.157,
+            "posts": 45,
+            "share": 0.155,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -7595,7 +7781,7 @@
             "id": "memory",
             "title": "HBM / memory & storage",
             "posts": 28,
-            "share": 0.096,
+            "share": 0.097,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -7603,8 +7789,8 @@
           {
             "id": "policy",
             "title": "Policy, export controls & tariffs",
-            "posts": 10,
-            "share": 0.034,
+            "posts": 9,
+            "share": 0.031,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -7613,7 +7799,7 @@
             "id": "power",
             "title": "Data-center power & grid",
             "posts": 6,
-            "share": 0.02,
+            "share": 0.021,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -7696,16 +7882,6 @@
             ]
           },
           {
-            "ticker": "GOOGL",
-            "count": 10,
-            "themes": [
-              "neocloud",
-              "memory",
-              "semicap",
-              "optics"
-            ]
-          },
-          {
             "ticker": "LITE",
             "count": 9,
             "themes": [
@@ -7718,6 +7894,16 @@
               "memory",
               "robotics",
               "cooling"
+            ]
+          },
+          {
+            "ticker": "GOOGL",
+            "count": 9,
+            "themes": [
+              "neocloud",
+              "memory",
+              "semicap",
+              "optics"
             ]
           },
           {
@@ -7734,73 +7920,82 @@
       {
         "key": "2026-12",
         "from": "2026-12-01",
-        "to": "2026-12-05",
-        "posts": 49,
-        "mentions": 25,
-        "unclassified": 36,
+        "to": "2026-12-06",
+        "posts": 64,
+        "mentions": 38,
+        "unclassified": 43,
         "thin": false,
         "themes": [
           {
-            "id": "neocloud",
-            "title": "Neocloud / GPU cloud & HPC",
-            "posts": 9,
-            "share": 0.29,
-            "prevPosts": 81,
-            "deltaShare": 0.014,
-            "trend": "steady"
-          },
-          {
             "id": "optics",
             "title": "AI optical interconnect / CPO",
-            "posts": 9,
-            "share": 0.29,
+            "posts": 14,
+            "share": 0.269,
             "prevPosts": 50,
-            "deltaShare": 0.12,
+            "deltaShare": 0.097,
             "trend": "rising"
+          },
+          {
+            "id": "neocloud",
+            "title": "Neocloud / GPU cloud & HPC",
+            "posts": 12,
+            "share": 0.231,
+            "prevPosts": 81,
+            "deltaShare": -0.049,
+            "trend": "steady"
           },
           {
             "id": "networking",
             "title": "AI networking / Ethernet",
-            "posts": 5,
-            "share": 0.161,
-            "prevPosts": 46,
-            "deltaShare": 0.004,
+            "posts": 10,
+            "share": 0.192,
+            "prevPosts": 45,
+            "deltaShare": 0.037,
             "trend": "steady"
           },
           {
             "id": "semicap",
             "title": "Semis, packaging & equipment",
-            "posts": 4,
-            "share": 0.129,
-            "prevPosts": 68,
-            "deltaShare": -0.103,
-            "trend": "cooling"
+            "posts": 9,
+            "share": 0.173,
+            "prevPosts": 67,
+            "deltaShare": -0.058,
+            "trend": "steady"
           },
           {
             "id": "power",
             "title": "Data-center power & grid",
             "posts": 3,
-            "share": 0.097,
+            "share": 0.058,
             "prevPosts": 6,
-            "deltaShare": 0.076,
-            "trend": "rising"
+            "deltaShare": 0.037,
+            "trend": "steady"
+          },
+          {
+            "id": "policy",
+            "title": "Policy, export controls & tariffs",
+            "posts": 2,
+            "share": 0.038,
+            "prevPosts": 9,
+            "deltaShare": 0.007,
+            "trend": "steady"
           },
           {
             "id": "memory",
             "title": "HBM / memory & storage",
             "posts": 1,
-            "share": 0.032,
+            "share": 0.019,
             "prevPosts": 28,
-            "deltaShare": -0.063,
+            "deltaShare": -0.077,
             "trend": "cooling"
           },
           {
             "id": "cooling",
             "title": "Liquid cooling / thermal",
-            "posts": 0,
-            "share": 0,
+            "posts": 1,
+            "share": 0.019,
             "prevPosts": 1,
-            "deltaShare": -0.003,
+            "deltaShare": 0.016,
             "trend": "steady"
           },
           {
@@ -7811,18 +8006,37 @@
             "prevPosts": 3,
             "deltaShare": -0.01,
             "trend": "steady"
-          },
-          {
-            "id": "policy",
-            "title": "Policy, export controls & tariffs",
-            "posts": 0,
-            "share": 0,
-            "prevPosts": 10,
-            "deltaShare": -0.034,
-            "trend": "steady"
           }
         ],
         "topTickers": [
+          {
+            "ticker": "SIVE",
+            "count": 3,
+            "themes": [
+              "optics",
+              "networking",
+              "semicap"
+            ]
+          },
+          {
+            "ticker": "NBIS",
+            "count": 3,
+            "themes": [
+              "neocloud",
+              "memory"
+            ]
+          },
+          {
+            "ticker": "NVDA",
+            "count": 3,
+            "themes": [
+              "neocloud",
+              "optics",
+              "cooling",
+              "networking",
+              "semicap"
+            ]
+          },
           {
             "ticker": "LITE",
             "count": 3,
@@ -7835,43 +8049,29 @@
             ]
           },
           {
-            "ticker": "NVDA",
+            "ticker": "AXTI",
             "count": 2,
             "themes": [
               "neocloud",
+              "optics",
+              "networking",
               "semicap"
             ]
           },
           {
-            "ticker": "NBIS",
+            "ticker": "AAOI",
             "count": 2,
             "themes": [
               "neocloud",
-              "memory"
-            ]
-          },
-          {
-            "ticker": "MSTR",
-            "count": 1,
-            "themes": []
-          },
-          {
-            "ticker": "BTC",
-            "count": 1,
-            "themes": []
-          },
-          {
-            "ticker": "AAOI",
-            "count": 1,
-            "themes": [
-              "neocloud",
               "optics",
-              "power",
-              "networking"
+              "cooling",
+              "networking",
+              "semicap",
+              "power"
             ]
           },
           {
-            "ticker": "SIVE",
+            "ticker": "RGTI",
             "count": 1,
             "themes": [
               "optics",
@@ -7880,7 +8080,7 @@
             ]
           },
           {
-            "ticker": "JBL",
+            "ticker": "QNT",
             "count": 1,
             "themes": [
               "optics",
@@ -7890,8 +8090,8 @@
           }
         ],
         "newTickers": [
-          "MSTR",
-          "BTC"
+          "RGTI",
+          "QNT"
         ]
       }
     ]
