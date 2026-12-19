@@ -1,417 +1,417 @@
 {
-  "updatedAt": "2026-12-18T13:10:29.720Z",
+  "updatedAt": "2026-12-19T12:38:43.002Z",
   "quotes": {
     "NVDA": {
-      "price": 137.77,
-      "changePct": 11.75,
+      "price": 141.22,
+      "changePct": 2.5,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "NBIS": {
-      "price": 102.34,
-      "changePct": 9.57,
+      "price": 106.17,
+      "changePct": 3.74,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "AAOI": {
-      "price": 37.24,
-      "changePct": 12,
+      "price": 35.4,
+      "changePct": -4.94,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:02.000Z",
       "source": "Yahoo Finance"
     },
     "LITE": {
-      "price": 699.42,
-      "changePct": 10.94,
+      "price": 691.19,
+      "changePct": -1.18,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "AXTI": {
-      "price": 38.56,
-      "changePct": 9.36,
+      "price": 41.22,
+      "changePct": 6.9,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "GOOGL": {
-      "price": 279.92,
-      "changePct": 5.23,
+      "price": 282.49,
+      "changePct": 0.92,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:02.000Z",
       "source": "Yahoo Finance"
     },
     "ANT": {
-      "price": 137.5,
-      "changePct": 4.64,
+      "price": 155.07,
+      "changePct": 12.78,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "SNDK": {
-      "price": 96.55,
-      "changePct": 4.93,
+      "price": 92.32,
+      "changePct": -4.38,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "COHR": {
-      "price": 287.37,
-      "changePct": 10.96,
+      "price": 293.34,
+      "changePct": 2.08,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:02.000Z",
+      "asOf": "2026-12-18T21:00:03.000Z",
       "source": "Yahoo Finance"
     },
     "SPCX": {
-      "price": 152.41,
-      "changePct": 3.53,
+      "price": 154,
+      "changePct": 1.04,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "AMZN": {
-      "price": 259.43,
-      "changePct": 3.65,
+      "price": 264.38,
+      "changePct": 1.91,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "IREN": {
-      "price": 13.19,
-      "changePct": 7.32,
+      "price": 14.18,
+      "changePct": 7.51,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "CRWV": {
-      "price": 51.61,
-      "changePct": 9.44,
+      "price": 55.51,
+      "changePct": 7.56,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "TSM": {
-      "price": 357.07,
-      "changePct": 7.1,
+      "price": 355.06,
+      "changePct": -0.56,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:02.000Z",
+      "asOf": "2026-12-18T21:00:02.000Z",
       "source": "Yahoo Finance"
     },
     "MSFT": {
-      "price": 439.2,
-      "changePct": 4,
+      "price": 452.15,
+      "changePct": 2.95,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "JBL": {
-      "price": 308,
-      "changePct": 7.16,
+      "price": 312.96,
+      "changePct": 1.61,
       "currency": "USD",
-      "asOf": "2026-12-17T21:01:12.000Z",
+      "asOf": "2026-12-18T21:01:52.000Z",
       "source": "Yahoo Finance"
     },
     "MU": {
-      "price": 859.81,
-      "changePct": 7.24,
+      "price": 806.37,
+      "changePct": -6.22,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "AAPL": {
-      "price": 328.73,
-      "changePct": 0.66,
+      "price": 337.76,
+      "changePct": 2.75,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "GFS": {
-      "price": 40.34,
-      "changePct": 7.32,
+      "price": 40.12,
+      "changePct": -0.55,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "META": {
-      "price": 703.8,
-      "changePct": 3.82,
+      "price": 712.46,
+      "changePct": 1.23,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "BE": {
-      "price": 212.21,
-      "changePct": 10.51,
+      "price": 212.87,
+      "changePct": 0.31,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:02.000Z",
+      "asOf": "2026-12-18T21:00:03.000Z",
       "source": "Yahoo Finance"
     },
     "AMD": {
-      "price": 507.18,
-      "changePct": 11.6,
+      "price": 512.84,
+      "changePct": 1.12,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:02.000Z",
       "source": "Yahoo Finance"
     },
     "TSLA": {
-      "price": 376.03,
-      "changePct": 3.43,
+      "price": 393.33,
+      "changePct": 4.6,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "SHAZ": {
       "price": 31.3,
-      "changePct": 11.91,
+      "changePct": 0,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "SMTC": {
-      "price": 123.62,
-      "changePct": 7.02,
+      "price": 125.22,
+      "changePct": 1.29,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "MTSI": {
-      "price": 271.1,
-      "changePct": 9.4,
+      "price": 271.81,
+      "changePct": 0.26,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "MRVL": {
-      "price": 176.69,
-      "changePct": 11.02,
+      "price": 175.2,
+      "changePct": -0.84,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:02.000Z",
       "source": "Yahoo Finance"
     },
     "MXL": {
-      "price": 54.82,
-      "changePct": 13.62,
+      "price": 53.34,
+      "changePct": -2.7,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "RGTI": {
-      "price": 11.25,
-      "changePct": 7.97,
+      "price": 13.21,
+      "changePct": 17.42,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "QNT": {
-      "price": 58.24,
-      "changePct": 7.83,
+      "price": 67.7,
+      "changePct": 16.24,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "IONQ": {
-      "price": 33.05,
-      "changePct": 10.28,
+      "price": 36.72,
+      "changePct": 11.1,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:02.000Z",
+      "asOf": "2026-12-18T21:00:02.000Z",
       "source": "Yahoo Finance"
     },
     "INFQ": {
-      "price": 9.95,
-      "changePct": 13.84,
+      "price": 10.44,
+      "changePct": 4.92,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:02.000Z",
+      "asOf": "2026-12-18T21:00:02.000Z",
       "source": "Yahoo Finance"
     },
     "MSTR": {
-      "price": 58.8,
-      "changePct": 9.64,
+      "price": 59.15,
+      "changePct": 0.6,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "BTC": {
-      "price": 20.37,
-      "changePct": 5.27,
+      "price": 20.17,
+      "changePct": -0.98,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "NET": {
-      "price": 366.05,
-      "changePct": 5.03,
+      "price": 374.83,
+      "changePct": 2.4,
       "currency": "USD",
-      "asOf": "2026-12-17T21:02:54.000Z",
+      "asOf": "2026-12-18T21:04:34.000Z",
       "source": "Yahoo Finance"
     },
     "TXN": {
-      "price": 290.88,
-      "changePct": 6.45,
+      "price": 299.9,
+      "changePct": 3.1,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "AMKR": {
-      "price": 33.56,
-      "changePct": 8.33,
+      "price": 33.15,
+      "changePct": -1.22,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:02.000Z",
       "source": "Yahoo Finance"
     },
     "GLW": {
-      "price": 111.99,
-      "changePct": 6.06,
+      "price": 111.62,
+      "changePct": -0.33,
       "currency": "USD",
-      "asOf": "2026-12-17T21:04:18.000Z",
+      "asOf": "2026-12-18T21:04:31.000Z",
       "source": "Yahoo Finance"
     },
     "CBRS": {
-      "price": 141.5,
-      "changePct": 10.88,
+      "price": 142.52,
+      "changePct": 0.72,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "AEHR": {
-      "price": 55.01,
-      "changePct": 13.12,
+      "price": 57.04,
+      "changePct": 3.69,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "AAOG": {
-      "price": 8.81,
-      "changePct": 23.22,
+      "price": 7.93,
+      "changePct": -9.99,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "PANW": {
-      "price": 465.99,
-      "changePct": 2.35,
+      "price": 487.45,
+      "changePct": 4.61,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "CRWD": {
-      "price": 241.1,
-      "changePct": 2.54,
+      "price": 255.14,
+      "changePct": 5.82,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "HOOD": {
-      "price": 72.43,
-      "changePct": 12.12,
+      "price": 73.14,
+      "changePct": 0.98,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "P": {
-      "price": 127.02,
-      "changePct": 4.84,
+      "price": 133.66,
+      "changePct": 5.23,
       "currency": "USD",
-      "asOf": "2026-12-17T21:02:34.000Z",
+      "asOf": "2026-12-18T21:03:23.000Z",
       "source": "Yahoo Finance"
     },
     "TSEM": {
-      "price": 150.73,
-      "changePct": 9.94,
+      "price": 146.83,
+      "changePct": -2.59,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "MOD": {
-      "price": 253.21,
-      "changePct": 0.05,
+      "price": 252,
+      "changePct": -0.48,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:02.000Z",
+      "asOf": "2026-12-18T21:00:02.000Z",
       "source": "Yahoo Finance"
     },
     "SHOP": {
-      "price": 166.63,
-      "changePct": -0.97,
+      "price": 165.71,
+      "changePct": -0.55,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "AVGO": {
-      "price": 389.05,
-      "changePct": 7.87,
+      "price": 391.05,
+      "changePct": 0.51,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "AMBA": {
-      "price": 34.54,
-      "changePct": 4.6,
+      "price": 34.71,
+      "changePct": 0.49,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "GE": {
-      "price": 331.85,
-      "changePct": 3.64,
+      "price": 339.44,
+      "changePct": 2.29,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:02.000Z",
+      "asOf": "2026-12-18T21:00:03.000Z",
       "source": "Yahoo Finance"
     },
     "VOYG": {
-      "price": 19.24,
-      "changePct": 4.23,
+      "price": 22.92,
+      "changePct": 19.13,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:02.000Z",
+      "asOf": "2026-12-18T21:00:02.000Z",
       "source": "Yahoo Finance"
     },
     "RDW": {
-      "price": 6.11,
-      "changePct": 9.3,
+      "price": 6.66,
+      "changePct": 9,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:02.000Z",
+      "asOf": "2026-12-18T21:00:03.000Z",
       "source": "Yahoo Finance"
     },
     "NOC": {
-      "price": 546.71,
-      "changePct": 0.43,
+      "price": 560.67,
+      "changePct": 2.55,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:02.000Z",
+      "asOf": "2026-12-18T21:00:03.000Z",
       "source": "Yahoo Finance"
     },
     "LUNR": {
-      "price": 9.37,
-      "changePct": 8.7,
+      "price": 10.82,
+      "changePct": 15.47,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "LMT": {
-      "price": 582.65,
-      "changePct": 0.75,
+      "price": 601.16,
+      "changePct": 3.18,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:02.000Z",
+      "asOf": "2026-12-18T21:00:02.000Z",
       "source": "Yahoo Finance"
     },
     "FLY": {
-      "price": 18.95,
-      "changePct": 6.16,
+      "price": 21.27,
+      "changePct": 12.24,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:01.000Z",
       "source": "Yahoo Finance"
     },
     "TWST": {
-      "price": 122.3,
-      "changePct": 5.51,
+      "price": 130.38,
+      "changePct": 6.61,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:00.000Z",
+      "asOf": "2026-12-18T21:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "CRDO": {
-      "price": 107.14,
-      "changePct": 15.66,
+      "price": 102.41,
+      "changePct": -4.41,
       "currency": "USD",
-      "asOf": "2026-12-17T21:00:01.000Z",
+      "asOf": "2026-12-18T21:00:02.000Z",
       "source": "Yahoo Finance"
     }
   }
