@@ -1,14 +1,31 @@
 {
-  "updatedAt": "2026-12-24T14:13:08.299Z",
+  "updatedAt": "2026-12-25T14:10:26.539Z",
   "isSample": false,
   "handle": "aleabitoreddit",
   "totalTweets": 500,
-  "totalMentions": 274,
+  "totalMentions": 275,
   "mentions": [
+    {
+      "tweetId": "2136265426128818674",
+      "ticker": "KLIN",
+      "text": "$KLIN $KLIN KLIN Quote unavailable Open on X",
+      "createdAt": "2026-12-25T00:59:02.138Z",
+      "url": "https://x.com/aleabitoreddit/status/2136265426128818674",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
     {
       "tweetId": "2135562342922653760",
       "ticker": "NVDA",
-      "text": "Serenity @aleabitoreddit 2026-12-23 10:25 $QCOM often gets cited as unusually high exposure to edge AI and robotics trend when I talk with industry executives. My own view though was Mediatek was $NVDA's way to breakthrough into edge and Nvidia usually plays kingmaker; and that would put more pressure on Qualcomm in overlapping markets? I don't own either though because I prefer higher beta to certain trends. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $140.81 $5.88 (+4.36%) Since mention (2026-06-05): -31.35% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. $QCOM $QCOM QCOM $164.19 $2.40 (+1.48%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-23 10:25 $QCOM often gets cited as unusually high exposure to edge AI and robotics trend when I talk with industry executives. My own view though was Mediatek was $NVDA's way to breakthrough into edge and Nvidia usually plays kingmaker; and that would put more pressure on Qualcomm in overlapping markets? I don't own either though because I prefer higher beta to certain trends. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. $QCOM $QCOM QCOM $164.86 $0.67 (+0.41%) Open on X",
       "createdAt": "2026-12-23T02:25:14.039Z",
       "url": "https://x.com/aleabitoreddit/status/2135562342922653760",
       "stats": {
@@ -25,7 +42,7 @@
     {
       "tweetId": "2135562342922653760",
       "ticker": "QCOM",
-      "text": "Serenity @aleabitoreddit 2026-12-23 10:25 $QCOM often gets cited as unusually high exposure to edge AI and robotics trend when I talk with industry executives. My own view though was Mediatek was $NVDA's way to breakthrough into edge and Nvidia usually plays kingmaker; and that would put more pressure on Qualcomm in overlapping markets? I don't own either though because I prefer higher beta to certain trends. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $140.81 $5.88 (+4.36%) Since mention (2026-06-05): -31.35% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. $QCOM $QCOM QCOM $164.19 $2.40 (+1.48%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-23 10:25 $QCOM often gets cited as unusually high exposure to edge AI and robotics trend when I talk with industry executives. My own view though was Mediatek was $NVDA's way to breakthrough into edge and Nvidia usually plays kingmaker; and that would put more pressure on Qualcomm in overlapping markets? I don't own either though because I prefer higher beta to certain trends. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. $QCOM $QCOM QCOM $164.86 $0.67 (+0.41%) Open on X",
       "createdAt": "2026-12-23T02:25:14.039Z",
       "url": "https://x.com/aleabitoreddit/status/2135562342922653760",
       "stats": {
@@ -42,7 +59,7 @@
     {
       "tweetId": "2135461140066898421",
       "ticker": "QCOM",
-      "text": "$QCOM $QCOM QCOM $164.19 $2.40 (+1.48%) Open on X",
+      "text": "$QCOM $QCOM QCOM $164.86 $0.67 (+0.41%) Open on X",
       "createdAt": "2026-12-22T19:43:05.398Z",
       "url": "https://x.com/aleabitoreddit/status/2135461140066898421",
       "stats": {
@@ -59,7 +76,7 @@
     {
       "tweetId": "2135433279415394472",
       "ticker": "SOI",
-      "text": "Serenity @aleabitoreddit 2026-12-23 01:52 Idiots like you only start from peak drawdowns than when I first started talking about a name. Companies like $SIVE can be up 210%+ YTD, $IQE 330%+ YTD, $AXTI 104%+ YTD, and up multiple times. But when a name is down from it's ATH, that it's somehow wrong. A company like $SOI can sign $1.2B in LTAs and be up 3x+ from when I shared a thesis, but I still get tagged with this stupid argument \"but it's down 50% from ATHs\". $AXTI $AXTI NASDAQ AXT Inc Semiconductor substrates $36.60 $2.02 (+5.84%) Since mention (2026-06-07): -58.89% Compound semiconductor substrate maker (InP, GaAs, Ge) with exposure to photonics and AI datacom. $IQE $IQE LSE IQE plc Semiconductor wafers £31.90 £3.55 (+12.52%) Since mention (2026-06-07): -29.11% UK-based compound semiconductor wafer maker for photonics, wireless, and infrared sensing applications. $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SOI $SOI SOI Quote unavailable Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-23 01:52 Idiots like you only start from peak drawdowns than when I first started talking about a name. Companies like $SIVE can be up 210%+ YTD, $IQE 330%+ YTD, $AXTI 104%+ YTD, and up multiple times. But when a name is down from it's ATH, that it's somehow wrong. A company like $SOI can sign $1.2B in LTAs and be up 3x+ from when I shared a thesis, but I still get tagged with this stupid argument \"but it's down 50% from ATHs\". $AXTI $AXTI NASDAQ AXT Inc Semiconductor substrates $35.21 -$1.39 (-3.80%) Since mention (2026-06-07): -60.46% Compound semiconductor substrate maker (InP, GaAs, Ge) with exposure to photonics and AI datacom. $IQE $IQE LSE IQE plc Semiconductor wafers £31.90 £3.55 (+12.52%) Since mention (2026-06-07): -29.11% UK-based compound semiconductor wafer maker for photonics, wireless, and infrared sensing applications. $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SOI $SOI SOI Quote unavailable Open on X",
       "createdAt": "2026-12-22T17:52:22.901Z",
       "url": "https://x.com/aleabitoreddit/status/2135433279415394472",
       "stats": {
@@ -76,7 +93,7 @@
     {
       "tweetId": "2135433279415394472",
       "ticker": "AXTI",
-      "text": "Serenity @aleabitoreddit 2026-12-23 01:52 Idiots like you only start from peak drawdowns than when I first started talking about a name. Companies like $SIVE can be up 210%+ YTD, $IQE 330%+ YTD, $AXTI 104%+ YTD, and up multiple times. But when a name is down from it's ATH, that it's somehow wrong. A company like $SOI can sign $1.2B in LTAs and be up 3x+ from when I shared a thesis, but I still get tagged with this stupid argument \"but it's down 50% from ATHs\". $AXTI $AXTI NASDAQ AXT Inc Semiconductor substrates $36.60 $2.02 (+5.84%) Since mention (2026-06-07): -58.89% Compound semiconductor substrate maker (InP, GaAs, Ge) with exposure to photonics and AI datacom. $IQE $IQE LSE IQE plc Semiconductor wafers £31.90 £3.55 (+12.52%) Since mention (2026-06-07): -29.11% UK-based compound semiconductor wafer maker for photonics, wireless, and infrared sensing applications. $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SOI $SOI SOI Quote unavailable Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-23 01:52 Idiots like you only start from peak drawdowns than when I first started talking about a name. Companies like $SIVE can be up 210%+ YTD, $IQE 330%+ YTD, $AXTI 104%+ YTD, and up multiple times. But when a name is down from it's ATH, that it's somehow wrong. A company like $SOI can sign $1.2B in LTAs and be up 3x+ from when I shared a thesis, but I still get tagged with this stupid argument \"but it's down 50% from ATHs\". $AXTI $AXTI NASDAQ AXT Inc Semiconductor substrates $35.21 -$1.39 (-3.80%) Since mention (2026-06-07): -60.46% Compound semiconductor substrate maker (InP, GaAs, Ge) with exposure to photonics and AI datacom. $IQE $IQE LSE IQE plc Semiconductor wafers £31.90 £3.55 (+12.52%) Since mention (2026-06-07): -29.11% UK-based compound semiconductor wafer maker for photonics, wireless, and infrared sensing applications. $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SOI $SOI SOI Quote unavailable Open on X",
       "createdAt": "2026-12-22T17:52:22.901Z",
       "url": "https://x.com/aleabitoreddit/status/2135433279415394472",
       "stats": {
@@ -93,7 +110,7 @@
     {
       "tweetId": "2135433279415394472",
       "ticker": "IQE",
-      "text": "Serenity @aleabitoreddit 2026-12-23 01:52 Idiots like you only start from peak drawdowns than when I first started talking about a name. Companies like $SIVE can be up 210%+ YTD, $IQE 330%+ YTD, $AXTI 104%+ YTD, and up multiple times. But when a name is down from it's ATH, that it's somehow wrong. A company like $SOI can sign $1.2B in LTAs and be up 3x+ from when I shared a thesis, but I still get tagged with this stupid argument \"but it's down 50% from ATHs\". $AXTI $AXTI NASDAQ AXT Inc Semiconductor substrates $36.60 $2.02 (+5.84%) Since mention (2026-06-07): -58.89% Compound semiconductor substrate maker (InP, GaAs, Ge) with exposure to photonics and AI datacom. $IQE $IQE LSE IQE plc Semiconductor wafers £31.90 £3.55 (+12.52%) Since mention (2026-06-07): -29.11% UK-based compound semiconductor wafer maker for photonics, wireless, and infrared sensing applications. $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SOI $SOI SOI Quote unavailable Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-23 01:52 Idiots like you only start from peak drawdowns than when I first started talking about a name. Companies like $SIVE can be up 210%+ YTD, $IQE 330%+ YTD, $AXTI 104%+ YTD, and up multiple times. But when a name is down from it's ATH, that it's somehow wrong. A company like $SOI can sign $1.2B in LTAs and be up 3x+ from when I shared a thesis, but I still get tagged with this stupid argument \"but it's down 50% from ATHs\". $AXTI $AXTI NASDAQ AXT Inc Semiconductor substrates $35.21 -$1.39 (-3.80%) Since mention (2026-06-07): -60.46% Compound semiconductor substrate maker (InP, GaAs, Ge) with exposure to photonics and AI datacom. $IQE $IQE LSE IQE plc Semiconductor wafers £31.90 £3.55 (+12.52%) Since mention (2026-06-07): -29.11% UK-based compound semiconductor wafer maker for photonics, wireless, and infrared sensing applications. $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SOI $SOI SOI Quote unavailable Open on X",
       "createdAt": "2026-12-22T17:52:22.901Z",
       "url": "https://x.com/aleabitoreddit/status/2135433279415394472",
       "stats": {
@@ -110,7 +127,7 @@
     {
       "tweetId": "2135433279415394472",
       "ticker": "SIVE",
-      "text": "Serenity @aleabitoreddit 2026-12-23 01:52 Idiots like you only start from peak drawdowns than when I first started talking about a name. Companies like $SIVE can be up 210%+ YTD, $IQE 330%+ YTD, $AXTI 104%+ YTD, and up multiple times. But when a name is down from it's ATH, that it's somehow wrong. A company like $SOI can sign $1.2B in LTAs and be up 3x+ from when I shared a thesis, but I still get tagged with this stupid argument \"but it's down 50% from ATHs\". $AXTI $AXTI NASDAQ AXT Inc Semiconductor substrates $36.60 $2.02 (+5.84%) Since mention (2026-06-07): -58.89% Compound semiconductor substrate maker (InP, GaAs, Ge) with exposure to photonics and AI datacom. $IQE $IQE LSE IQE plc Semiconductor wafers £31.90 £3.55 (+12.52%) Since mention (2026-06-07): -29.11% UK-based compound semiconductor wafer maker for photonics, wireless, and infrared sensing applications. $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SOI $SOI SOI Quote unavailable Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-23 01:52 Idiots like you only start from peak drawdowns than when I first started talking about a name. Companies like $SIVE can be up 210%+ YTD, $IQE 330%+ YTD, $AXTI 104%+ YTD, and up multiple times. But when a name is down from it's ATH, that it's somehow wrong. A company like $SOI can sign $1.2B in LTAs and be up 3x+ from when I shared a thesis, but I still get tagged with this stupid argument \"but it's down 50% from ATHs\". $AXTI $AXTI NASDAQ AXT Inc Semiconductor substrates $35.21 -$1.39 (-3.80%) Since mention (2026-06-07): -60.46% Compound semiconductor substrate maker (InP, GaAs, Ge) with exposure to photonics and AI datacom. $IQE $IQE LSE IQE plc Semiconductor wafers £31.90 £3.55 (+12.52%) Since mention (2026-06-07): -29.11% UK-based compound semiconductor wafer maker for photonics, wireless, and infrared sensing applications. $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SOI $SOI SOI Quote unavailable Open on X",
       "createdAt": "2026-12-22T17:52:22.901Z",
       "url": "https://x.com/aleabitoreddit/status/2135433279415394472",
       "stats": {
@@ -127,7 +144,7 @@
     {
       "tweetId": "2135429011136549040",
       "ticker": "AGLT",
-      "text": "$AGLT $AGLT AGLT $14.54 -$1.28 (-8.09%) Open on X",
+      "text": "$AGLT $AGLT AGLT $17.86 $3.32 (+22.83%) Open on X",
       "createdAt": "2026-12-22T17:35:25.264Z",
       "url": "https://x.com/aleabitoreddit/status/2135429011136549040",
       "stats": {
@@ -144,7 +161,7 @@
     {
       "tweetId": "2135300813413355548",
       "ticker": "NVDA",
-      "text": "Serenity @aleabitoreddit 2026-12-22 17:06 Wow, Ibiden capacity is nearly sold out nearly through 2035. Close to an entire decade of demand visibility is insane, with $NVDA doing a lot of work. Even if aggregate AI capex moderates, we’ll see acceleration in certain upstream bottlenecks. Upstream supply chains > aggregate AI capex. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $140.81 $5.88 (+4.36%) Since mention (2026-06-05): -31.35% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-22 17:06 Wow, Ibiden capacity is nearly sold out nearly through 2035. Close to an entire decade of demand visibility is insane, with $NVDA doing a lot of work. Even if aggregate AI capex moderates, we’ll see acceleration in certain upstream bottlenecks. Upstream supply chains > aggregate AI capex. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
       "createdAt": "2026-12-22T09:06:00.545Z",
       "url": "https://x.com/aleabitoreddit/status/2135300813413355548",
       "stats": {
@@ -229,7 +246,7 @@
     {
       "tweetId": "2133945817891573762",
       "ticker": "GOOGL",
-      "text": "$ANT $ANT ANT $152.91 $15.06 (+10.92%) $GOOGL $GOOGL GOOGL $289.42 -$0.50 (-0.17%) Open on X",
+      "text": "$ANT $ANT ANT $157.05 $4.14 (+2.71%) $GOOGL $GOOGL GOOGL $292.91 $3.49 (+1.21%) Open on X",
       "createdAt": "2026-12-18T15:21:44.438Z",
       "url": "https://x.com/aleabitoreddit/status/2133945817891573762",
       "stats": {
@@ -246,7 +263,7 @@
     {
       "tweetId": "2133945817891573762",
       "ticker": "ANT",
-      "text": "$ANT $ANT ANT $152.91 $15.06 (+10.92%) $GOOGL $GOOGL GOOGL $289.42 -$0.50 (-0.17%) Open on X",
+      "text": "$ANT $ANT ANT $157.05 $4.14 (+2.71%) $GOOGL $GOOGL GOOGL $292.91 $3.49 (+1.21%) Open on X",
       "createdAt": "2026-12-18T15:21:44.438Z",
       "url": "https://x.com/aleabitoreddit/status/2133945817891573762",
       "stats": {
@@ -263,7 +280,7 @@
     {
       "tweetId": "2133925266103947359",
       "ticker": "LIDR",
-      "text": "$LIDR $LIDR LIDR $0.80 -$0.01 (-1.76%) Open on X",
+      "text": "$LIDR $LIDR LIDR $0.80 -$0.00 (-0.08%) Open on X",
       "createdAt": "2026-12-18T14:00:04.510Z",
       "url": "https://x.com/aleabitoreddit/status/2133925266103947359",
       "stats": {
@@ -280,7 +297,7 @@
     {
       "tweetId": "2133861488528118154",
       "ticker": "MU",
-      "text": "Serenity @aleabitoreddit 2026-12-18 17:46 In terms of what's up and coming, Avicena recently got like $100m funding from Samsung, $SKHY for microLEDs (with $MU funding it earlier). Lot of memory players are pouring funds into optical memory disaggregation, so that intersection should a fun trend in 2028 (for 2029-2030 ramp) I'm still focused on CW/EML and their upstream supply chains (saving new ideas for 2027), since public markets tend to not price things that far in advance usually. $MU $MU NASDAQ Micron Technology Memory $771.03 -$2.89 (-0.37%) Since mention (2026-06-05): -10.76% Memory producer with DRAM, NAND, and HBM exposure; often tracked as an AI memory cycle name. $SKHY $SKHY SKHY $127.49 $2.15 (+1.72%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-18 17:46 In terms of what's up and coming, Avicena recently got like $100m funding from Samsung, $SKHY for microLEDs (with $MU funding it earlier). Lot of memory players are pouring funds into optical memory disaggregation, so that intersection should a fun trend in 2028 (for 2029-2030 ramp) I'm still focused on CW/EML and their upstream supply chains (saving new ideas for 2027), since public markets tend to not price things that far in advance usually. $MU $MU NASDAQ Micron Technology Memory $760.19 -$10.84 (-1.41%) Since mention (2026-06-05): -12.02% Memory producer with DRAM, NAND, and HBM exposure; often tracked as an AI memory cycle name. $SKHY $SKHY SKHY $124.43 -$3.06 (-2.40%) Open on X",
       "createdAt": "2026-12-18T09:46:38.751Z",
       "url": "https://x.com/aleabitoreddit/status/2133861488528118154",
       "stats": {
@@ -297,7 +314,7 @@
     {
       "tweetId": "2133861488528118154",
       "ticker": "SKHY",
-      "text": "Serenity @aleabitoreddit 2026-12-18 17:46 In terms of what's up and coming, Avicena recently got like $100m funding from Samsung, $SKHY for microLEDs (with $MU funding it earlier). Lot of memory players are pouring funds into optical memory disaggregation, so that intersection should a fun trend in 2028 (for 2029-2030 ramp) I'm still focused on CW/EML and their upstream supply chains (saving new ideas for 2027), since public markets tend to not price things that far in advance usually. $MU $MU NASDAQ Micron Technology Memory $771.03 -$2.89 (-0.37%) Since mention (2026-06-05): -10.76% Memory producer with DRAM, NAND, and HBM exposure; often tracked as an AI memory cycle name. $SKHY $SKHY SKHY $127.49 $2.15 (+1.72%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-18 17:46 In terms of what's up and coming, Avicena recently got like $100m funding from Samsung, $SKHY for microLEDs (with $MU funding it earlier). Lot of memory players are pouring funds into optical memory disaggregation, so that intersection should a fun trend in 2028 (for 2029-2030 ramp) I'm still focused on CW/EML and their upstream supply chains (saving new ideas for 2027), since public markets tend to not price things that far in advance usually. $MU $MU NASDAQ Micron Technology Memory $760.19 -$10.84 (-1.41%) Since mention (2026-06-05): -12.02% Memory producer with DRAM, NAND, and HBM exposure; often tracked as an AI memory cycle name. $SKHY $SKHY SKHY $124.43 -$3.06 (-2.40%) Open on X",
       "createdAt": "2026-12-18T09:46:38.751Z",
       "url": "https://x.com/aleabitoreddit/status/2133861488528118154",
       "stats": {
@@ -314,7 +331,7 @@
     {
       "tweetId": "2133855162427195853",
       "ticker": "SIVE",
-      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.34 $0.69 (+2.18%) Since mention (2026-06-05): -81.73% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $399.65 $10.71 (+2.75%) Since mention (2026-06-07): +3.61% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $261.73 $13.10 (+5.27%) $LITE $LITE NASDAQ Lumentum Optical components $643.99 $11.12 (+1.76%) Since mention (2026-06-09): -21.63% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $250.41 -$5.41 (-2.11%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $116.48 -$0.76 (-0.65%) $STM $STM STM $45.28 -$0.03 (-0.07%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.19 -$0.15 (-0.46%) Since mention (2026-06-05): -81.81% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $398.38 -$1.27 (-0.32%) Since mention (2026-06-07): +3.28% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $257.40 -$4.33 (-1.65%) $LITE $LITE NASDAQ Lumentum Optical components $632.33 -$11.66 (-1.81%) Since mention (2026-06-09): -23.05% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $245.41 -$5.00 (-2.00%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $112.11 -$4.37 (-3.75%) $STM $STM STM $44.83 -$0.45 (-0.99%) Open on X",
       "createdAt": "2026-12-18T09:21:30.491Z",
       "url": "https://x.com/aleabitoreddit/status/2133855162427195853",
       "stats": {
@@ -331,7 +348,7 @@
     {
       "tweetId": "2133855162427195853",
       "ticker": "SMTC",
-      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.34 $0.69 (+2.18%) Since mention (2026-06-05): -81.73% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $399.65 $10.71 (+2.75%) Since mention (2026-06-07): +3.61% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $261.73 $13.10 (+5.27%) $LITE $LITE NASDAQ Lumentum Optical components $643.99 $11.12 (+1.76%) Since mention (2026-06-09): -21.63% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $250.41 -$5.41 (-2.11%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $116.48 -$0.76 (-0.65%) $STM $STM STM $45.28 -$0.03 (-0.07%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.19 -$0.15 (-0.46%) Since mention (2026-06-05): -81.81% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $398.38 -$1.27 (-0.32%) Since mention (2026-06-07): +3.28% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $257.40 -$4.33 (-1.65%) $LITE $LITE NASDAQ Lumentum Optical components $632.33 -$11.66 (-1.81%) Since mention (2026-06-09): -23.05% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $245.41 -$5.00 (-2.00%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $112.11 -$4.37 (-3.75%) $STM $STM STM $44.83 -$0.45 (-0.99%) Open on X",
       "createdAt": "2026-12-18T09:21:30.491Z",
       "url": "https://x.com/aleabitoreddit/status/2133855162427195853",
       "stats": {
@@ -348,7 +365,7 @@
     {
       "tweetId": "2133855162427195853",
       "ticker": "STM",
-      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.34 $0.69 (+2.18%) Since mention (2026-06-05): -81.73% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $399.65 $10.71 (+2.75%) Since mention (2026-06-07): +3.61% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $261.73 $13.10 (+5.27%) $LITE $LITE NASDAQ Lumentum Optical components $643.99 $11.12 (+1.76%) Since mention (2026-06-09): -21.63% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $250.41 -$5.41 (-2.11%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $116.48 -$0.76 (-0.65%) $STM $STM STM $45.28 -$0.03 (-0.07%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.19 -$0.15 (-0.46%) Since mention (2026-06-05): -81.81% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $398.38 -$1.27 (-0.32%) Since mention (2026-06-07): +3.28% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $257.40 -$4.33 (-1.65%) $LITE $LITE NASDAQ Lumentum Optical components $632.33 -$11.66 (-1.81%) Since mention (2026-06-09): -23.05% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $245.41 -$5.00 (-2.00%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $112.11 -$4.37 (-3.75%) $STM $STM STM $44.83 -$0.45 (-0.99%) Open on X",
       "createdAt": "2026-12-18T09:21:30.491Z",
       "url": "https://x.com/aleabitoreddit/status/2133855162427195853",
       "stats": {
@@ -365,7 +382,7 @@
     {
       "tweetId": "2133855162427195853",
       "ticker": "AAOI",
-      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.34 $0.69 (+2.18%) Since mention (2026-06-05): -81.73% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $399.65 $10.71 (+2.75%) Since mention (2026-06-07): +3.61% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $261.73 $13.10 (+5.27%) $LITE $LITE NASDAQ Lumentum Optical components $643.99 $11.12 (+1.76%) Since mention (2026-06-09): -21.63% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $250.41 -$5.41 (-2.11%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $116.48 -$0.76 (-0.65%) $STM $STM STM $45.28 -$0.03 (-0.07%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.19 -$0.15 (-0.46%) Since mention (2026-06-05): -81.81% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $398.38 -$1.27 (-0.32%) Since mention (2026-06-07): +3.28% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $257.40 -$4.33 (-1.65%) $LITE $LITE NASDAQ Lumentum Optical components $632.33 -$11.66 (-1.81%) Since mention (2026-06-09): -23.05% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $245.41 -$5.00 (-2.00%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $112.11 -$4.37 (-3.75%) $STM $STM STM $44.83 -$0.45 (-0.99%) Open on X",
       "createdAt": "2026-12-18T09:21:30.491Z",
       "url": "https://x.com/aleabitoreddit/status/2133855162427195853",
       "stats": {
@@ -382,7 +399,7 @@
     {
       "tweetId": "2133855162427195853",
       "ticker": "MTSI",
-      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.34 $0.69 (+2.18%) Since mention (2026-06-05): -81.73% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $399.65 $10.71 (+2.75%) Since mention (2026-06-07): +3.61% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $261.73 $13.10 (+5.27%) $LITE $LITE NASDAQ Lumentum Optical components $643.99 $11.12 (+1.76%) Since mention (2026-06-09): -21.63% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $250.41 -$5.41 (-2.11%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $116.48 -$0.76 (-0.65%) $STM $STM STM $45.28 -$0.03 (-0.07%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.19 -$0.15 (-0.46%) Since mention (2026-06-05): -81.81% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $398.38 -$1.27 (-0.32%) Since mention (2026-06-07): +3.28% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $257.40 -$4.33 (-1.65%) $LITE $LITE NASDAQ Lumentum Optical components $632.33 -$11.66 (-1.81%) Since mention (2026-06-09): -23.05% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $245.41 -$5.00 (-2.00%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $112.11 -$4.37 (-3.75%) $STM $STM STM $44.83 -$0.45 (-0.99%) Open on X",
       "createdAt": "2026-12-18T09:21:30.491Z",
       "url": "https://x.com/aleabitoreddit/status/2133855162427195853",
       "stats": {
@@ -399,7 +416,7 @@
     {
       "tweetId": "2133855162427195853",
       "ticker": "COHR",
-      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.34 $0.69 (+2.18%) Since mention (2026-06-05): -81.73% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $399.65 $10.71 (+2.75%) Since mention (2026-06-07): +3.61% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $261.73 $13.10 (+5.27%) $LITE $LITE NASDAQ Lumentum Optical components $643.99 $11.12 (+1.76%) Since mention (2026-06-09): -21.63% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $250.41 -$5.41 (-2.11%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $116.48 -$0.76 (-0.65%) $STM $STM STM $45.28 -$0.03 (-0.07%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.19 -$0.15 (-0.46%) Since mention (2026-06-05): -81.81% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $398.38 -$1.27 (-0.32%) Since mention (2026-06-07): +3.28% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $257.40 -$4.33 (-1.65%) $LITE $LITE NASDAQ Lumentum Optical components $632.33 -$11.66 (-1.81%) Since mention (2026-06-09): -23.05% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $245.41 -$5.00 (-2.00%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $112.11 -$4.37 (-3.75%) $STM $STM STM $44.83 -$0.45 (-0.99%) Open on X",
       "createdAt": "2026-12-18T09:21:30.491Z",
       "url": "https://x.com/aleabitoreddit/status/2133855162427195853",
       "stats": {
@@ -416,7 +433,7 @@
     {
       "tweetId": "2133855162427195853",
       "ticker": "LITE",
-      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.34 $0.69 (+2.18%) Since mention (2026-06-05): -81.73% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $399.65 $10.71 (+2.75%) Since mention (2026-06-07): +3.61% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $261.73 $13.10 (+5.27%) $LITE $LITE NASDAQ Lumentum Optical components $643.99 $11.12 (+1.76%) Since mention (2026-06-09): -21.63% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $250.41 -$5.41 (-2.11%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $116.48 -$0.76 (-0.65%) $STM $STM STM $45.28 -$0.03 (-0.07%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.19 -$0.15 (-0.46%) Since mention (2026-06-05): -81.81% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $398.38 -$1.27 (-0.32%) Since mention (2026-06-07): +3.28% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $257.40 -$4.33 (-1.65%) $LITE $LITE NASDAQ Lumentum Optical components $632.33 -$11.66 (-1.81%) Since mention (2026-06-09): -23.05% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $245.41 -$5.00 (-2.00%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $112.11 -$4.37 (-3.75%) $STM $STM STM $44.83 -$0.45 (-0.99%) Open on X",
       "createdAt": "2026-12-18T09:21:30.491Z",
       "url": "https://x.com/aleabitoreddit/status/2133855162427195853",
       "stats": {
@@ -433,7 +450,7 @@
     {
       "tweetId": "2133855162427195853",
       "ticker": "AVGO",
-      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.34 $0.69 (+2.18%) Since mention (2026-06-05): -81.73% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $399.65 $10.71 (+2.75%) Since mention (2026-06-07): +3.61% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $261.73 $13.10 (+5.27%) $LITE $LITE NASDAQ Lumentum Optical components $643.99 $11.12 (+1.76%) Since mention (2026-06-09): -21.63% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $250.41 -$5.41 (-2.11%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $116.48 -$0.76 (-0.65%) $STM $STM STM $45.28 -$0.03 (-0.07%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-18 17:21 @leo_raym NFA, but I'll just give you a basket of interesting names if you want to make your own CW laser ETF: $AVGO, $LITE, $COHR, Sumitomo Electric, Furukawa Electric, $MTSI, $AAOI, $STM, $SMTC, Shija, Yuanjie, Everbright Photonics, Accelink, $SIVE. $AAOI $AAOI NASDAQ Applied Optoelectronics Optical networking $32.19 -$0.15 (-0.46%) Since mention (2026-06-05): -81.81% Datacenter optical transceiver supplier targeting 800G/1.6T for AI networking infrastructure. $AVGO $AVGO NASDAQ Broadcom Semiconductors $398.38 -$1.27 (-0.32%) Since mention (2026-06-07): +3.28% Diversified semiconductor and infrastructure software giant with custom AI chip and networking exposure. $COHR $COHR COHR $257.40 -$4.33 (-1.65%) $LITE $LITE NASDAQ Lumentum Optical components $632.33 -$11.66 (-1.81%) Since mention (2026-06-09): -23.05% Optical and photonic component supplier exposed to datacenter connectivity and telecom cycles. $MTSI $MTSI MTSI $245.41 -$5.00 (-2.00%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $SMTC $SMTC SMTC $112.11 -$4.37 (-3.75%) $STM $STM STM $44.83 -$0.45 (-0.99%) Open on X",
       "createdAt": "2026-12-18T09:21:30.491Z",
       "url": "https://x.com/aleabitoreddit/status/2133855162427195853",
       "stats": {
@@ -4940,12 +4957,12 @@
       "avgSentiment": 0.155,
       "sentimentLabel": "bullish",
       "engagement": 0,
-      "signalScore": 67.9,
+      "signalScore": 65.9,
       "signalBand": "constructive",
       "signalComponents": {
         "base": 12,
         "frequency": 12.4,
-        "recency": 10,
+        "recency": 8,
         "persistence": 3.4,
         "engagement": 0,
         "conviction": 12.3,
@@ -5083,12 +5100,12 @@
       "avgSentiment": 0.327,
       "sentimentLabel": "bullish",
       "engagement": 0,
-      "signalScore": 75.3,
+      "signalScore": 73.3,
       "signalBand": "constructive",
       "signalComponents": {
         "base": 12,
         "frequency": 12.1,
-        "recency": 10,
+        "recency": 8,
         "persistence": 3.4,
         "engagement": 0,
         "conviction": 12.1,
@@ -5354,12 +5371,12 @@
       "avgSentiment": 0.274,
       "sentimentLabel": "bullish",
       "engagement": 0,
-      "signalScore": 60.4,
+      "signalScore": 58.4,
       "signalBand": "mixed",
       "signalComponents": {
         "base": 12,
         "frequency": 9.5,
-        "recency": 10,
+        "recency": 8,
         "persistence": 3.4,
         "engagement": 0,
         "conviction": 7.9,
@@ -5614,12 +5631,12 @@
       "avgSentiment": 0.3,
       "sentimentLabel": "bullish",
       "engagement": 0,
-      "signalScore": 54.5,
+      "signalScore": 52.5,
       "signalBand": "mixed",
       "signalComponents": {
         "base": 12,
         "frequency": 8.2,
-        "recency": 10,
+        "recency": 8,
         "persistence": 3.5,
         "engagement": 0,
         "conviction": 0.8,
@@ -5868,12 +5885,12 @@
       "avgSentiment": 0.167,
       "sentimentLabel": "bullish",
       "engagement": 0,
-      "signalScore": 49.4,
+      "signalScore": 47.4,
       "signalBand": "mixed",
       "signalComponents": {
         "base": 12,
         "frequency": 6.3,
-        "recency": 10,
+        "recency": 8,
         "persistence": 3.4,
         "engagement": 0,
         "conviction": 2.2,
@@ -5907,12 +5924,12 @@
       "avgSentiment": 0.167,
       "sentimentLabel": "bullish",
       "engagement": 0,
-      "signalScore": 53.7,
+      "signalScore": 51.7,
       "signalBand": "mixed",
       "signalComponents": {
         "base": 12,
         "frequency": 6.3,
-        "recency": 10,
+        "recency": 8,
         "persistence": 3.3,
         "engagement": 0,
         "conviction": 5.6,
@@ -6233,12 +6250,12 @@
       "avgSentiment": 0.25,
       "sentimentLabel": "bullish",
       "engagement": 0,
-      "signalScore": 47.6,
+      "signalScore": 45.6,
       "signalBand": "mixed",
       "signalComponents": {
         "base": 12,
         "frequency": 5,
-        "recency": 10,
+        "recency": 8,
         "persistence": 3.4,
         "engagement": 0,
         "conviction": 2,
@@ -6328,6 +6345,35 @@
       ]
     },
     {
+      "ticker": "KLIN",
+      "count": 1,
+      "firstSeen": "2026-12-25T00:59:02.138Z",
+      "lastSeen": "2026-12-25T00:59:02.138Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 28.8,
+      "signalBand": "weak",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 3.2,
+        "recency": 10,
+        "persistence": 1.4,
+        "engagement": 0,
+        "conviction": 0.2,
+        "themeFit": 2.1,
+        "catalyst": 0,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-12-25",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
       "ticker": "AGLT",
       "count": 1,
       "firstSeen": "2026-12-22T17:35:25.264Z",
@@ -6393,12 +6439,12 @@
       "avgSentiment": 0,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 26.7,
+      "signalScore": 24.7,
       "signalBand": "weak",
       "signalComponents": {
         "base": 12,
         "frequency": 3.2,
-        "recency": 10,
+        "recency": 8,
         "persistence": 1.4,
         "engagement": 0,
         "conviction": 0.2,
@@ -6422,12 +6468,12 @@
       "avgSentiment": 0.5,
       "sentimentLabel": "bullish",
       "engagement": 0,
-      "signalScore": 37.5,
+      "signalScore": 35.5,
       "signalBand": "weak",
       "signalComponents": {
         "base": 12,
         "frequency": 3.2,
-        "recency": 10,
+        "recency": 8,
         "persistence": 1.4,
         "engagement": 0,
         "conviction": 0.2,
@@ -7402,17 +7448,13 @@
     }
   ],
   "digest": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "window": {
-      "from": "2026-12-17",
-      "to": "2026-12-23"
+      "from": "2026-12-19",
+      "to": "2026-12-25"
     },
-    "totalMentions": 27,
+    "totalMentions": 14,
     "topTickers": [
-      {
-        "ticker": "SIVE",
-        "count": 3
-      },
       {
         "ticker": "NVDA",
         "count": 2
@@ -7422,21 +7464,23 @@
         "count": 2
       },
       {
-        "ticker": "STM",
-        "count": 2
+        "ticker": "KLIN",
+        "count": 1
       },
       {
         "ticker": "SOI",
+        "count": 1
+      },
+      {
+        "ticker": "AXTI",
         "count": 1
       }
     ],
     "newTickers": [
       "QCOM",
-      "STM",
+      "KLIN",
       "AGLT",
-      "ALRIB",
-      "LIDR",
-      "SKHY"
+      "ALRIB"
     ]
   },
   "periods": {
@@ -7446,9 +7490,9 @@
         "key": "2026-W45",
         "from": "2026-11-07",
         "to": "2026-11-08",
-        "posts": 52,
+        "posts": 48,
         "mentions": 15,
-        "unclassified": 47,
+        "unclassified": 43,
         "thin": false,
         "themes": [
           {
@@ -8401,10 +8445,10 @@
       {
         "key": "2026-W52",
         "from": "2026-12-22",
-        "to": "2026-12-23",
-        "posts": 15,
-        "mentions": 13,
-        "unclassified": 9,
+        "to": "2026-12-25",
+        "posts": 19,
+        "mentions": 14,
+        "unclassified": 13,
         "thin": false,
         "themes": [
           {
@@ -8491,6 +8535,11 @@
             ]
           },
           {
+            "ticker": "KLIN",
+            "count": 1,
+            "themes": []
+          },
+          {
             "ticker": "SOI",
             "count": 1,
             "themes": [
@@ -8530,16 +8579,12 @@
             "ticker": "AGLT",
             "count": 1,
             "themes": []
-          },
-          {
-            "ticker": "STM",
-            "count": 1,
-            "themes": []
           }
         ],
         "newTickers": [
           "NVDA",
           "QCOM",
+          "KLIN",
           "SOI",
           "AXTI",
           "IQE",
@@ -8552,9 +8597,9 @@
         "key": "2026-11",
         "from": "2026-11-07",
         "to": "2026-11-30",
-        "posts": 405,
+        "posts": 401,
         "mentions": 205,
-        "unclassified": 292,
+        "unclassified": 288,
         "thin": false,
         "themes": [
           {
@@ -8736,10 +8781,10 @@
       {
         "key": "2026-12",
         "from": "2026-12-01",
-        "to": "2026-12-23",
-        "posts": 95,
-        "mentions": 69,
-        "unclassified": 60,
+        "to": "2026-12-25",
+        "posts": 99,
+        "mentions": 70,
+        "unclassified": 64,
         "thin": false,
         "themes": [
           {
