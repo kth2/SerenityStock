@@ -1,9 +1,93 @@
 {
-  "updatedAt": "2026-12-25T14:10:26.334Z",
+  "updatedAt": "2026-12-26T13:35:32.287Z",
   "source": "trackserenity",
   "sourceUrl": "https://www.trackserenity.com/",
   "handle": "aleabitoreddit",
   "tweets": [
+    {
+      "id": "2136729066099384785",
+      "text": "Serenity @aleabitoreddit 2026-12-26 15:41 What is Japan even doing... I took a look at Citizen Watch (TYO: 7762). Yes the Watch brand, and turns out they have so much random AI exposure: -> probe-pin processing machines have orders through March 2028, now not taking any new orders... companies using Citizens include: - Weinan Muwang (semi test probes) - Mokusei (IC sockets) - WILL (probe components for IC testing) - Takashima Sangyo (probe pins) and you had Sumitomo Electric buying 34 of their machines for optical connector applications. Just 2 months ago, they're now talking about liquid cooling demand for data centers. Then for physical AI: -> Precision shaft manufacturers identify using Citizens -> Robotic servo shafts manufacturers identify Citizens and from their website itself: \"Our motors are used in the drive mechanisms of the robot's finger and arm joints.\" No positions since I don't want to own a watch brand But what Open on X",
+      "createdAt": "2026-12-26T07:41:22.521Z",
+      "url": "https://x.com/aleabitoreddit/status/2136729066099384785",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "2136706466505798125",
+      "text": "Serenity @aleabitoreddit 2026-12-26 14:11 @TalentedTargets $NVDA is going to be a \"frontier AI model company\" 16:20 $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "createdAt": "2026-12-26T06:11:34.358Z",
+      "url": "https://x.com/aleabitoreddit/status/2136706466505798125",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "2136704400563310846",
+      "text": "Serenity @aleabitoreddit 2026-12-26 14:03 Yes, I'm still bullish on Nebius; post-training in my Shopify example above was actually done on $NBIS. Although Shopify runs their own GPUs for inference I think. What $NVDA is trying to do is just diversify sources of demand away from a handful of companies trying to vertically integrate Nvidia out... And back into Nvidia's optimized ecosystem, which should be positive for Nebius (the GPU rental thing was China-adjacent) $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $95.17 -$0.14 (-0.15%) Since mention (2026-06-07): -58.22% AI cloud and infrastructure company watched for compute capacity and AI platform demand. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "createdAt": "2026-12-26T06:03:21.799Z",
+      "url": "https://x.com/aleabitoreddit/status/2136704400563310846",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "2136703799112904801",
+      "text": "Serenity @aleabitoreddit 2026-12-26 14:00 @aleabitoreddit Where is the screenshot from? Is that not a summary of the podcast he went on? This is what he actually said: Open on X",
+      "createdAt": "2026-12-26T06:00:58.402Z",
+      "url": "https://x.com/aleabitoreddit/status/2136703799112904801",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "2136701133943078915",
+      "text": "Serenity @aleabitoreddit 2026-12-26 13:50 @aleabitoreddit How does it impact $NBIS - does your theses on that now change? $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $95.17 -$0.14 (-0.15%) Since mention (2026-06-07): -58.22% AI cloud and infrastructure company watched for compute capacity and AI platform demand. Open on X",
+      "createdAt": "2026-12-26T05:50:22.976Z",
+      "url": "https://x.com/aleabitoreddit/status/2136701133943078915",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "2136692170614768071",
+      "text": "Serenity @aleabitoreddit 2026-12-26 13:14 @aleabitoreddit Near impossible tbh. Post-training specializes a model, but it doesn't close the gap in the base. If the base isn't frontier, the next general model wipes out the vertical edge quite easily. Open on X",
+      "createdAt": "2026-12-26T05:14:45.952Z",
+      "url": "https://x.com/aleabitoreddit/status/2136692170614768071",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "2136689863915397573",
+      "text": "Serenity @aleabitoreddit 2026-12-26 13:05 Jensen's revenge arc on $ANT is beginning: -> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out -> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language -> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training. I did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. And we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. So we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing. $ANT $ANT ANT $157.05 $4.14 (+2.71%) $GOOGL $GOOGL GOOGL $292.91 $3.49 (+1.21%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "createdAt": "2026-12-26T05:05:35.992Z",
+      "url": "https://x.com/aleabitoreddit/status/2136689863915397573",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
     {
       "id": "2136323244282274248",
       "text": "Serenity @aleabitoreddit 2026-12-25 12:48 祝喊我\"白毛股神\"的中国粉丝们圣诞快乐！ 日本のフォロワーの皆さん、メリークリスマス！ 메리 크리스마스! Merry Christmas to everyone... including Sweden. I'm happy my account has become a melting pot of different cultures. Open on X",
@@ -1793,68 +1877,8 @@
       }
     },
     {
-      "id": "a502cecf10ee6ec4",
-      "text": "Serenity @aleabitoreddit Thu Nov 26 00:40:11 +0000 2026",
-      "createdAt": "2026-11-28T15:44:49.841Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "cc8c32d24c39c114",
-      "text": "Serenity @aleabitoreddit Thu Nov 26 00:44:30 +0000 2026",
-      "createdAt": "2026-11-28T15:44:49.841Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "50d8779fc7b65cf1",
-      "text": "Serenity @aleabitoreddit Thu Nov 26 00:48:28 +0000 2026",
-      "createdAt": "2026-11-28T15:44:49.841Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "cb62bcaa8e4c81d3",
-      "text": "Serenity @aleabitoreddit Thu Nov 26 16:15:24 +0000 2026",
-      "createdAt": "2026-11-28T15:44:49.841Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "c08c7aa52082c829",
-      "text": "Serenity @aleabitoreddit Thu Nov 26 16:07:03 +0000 2026",
-      "createdAt": "2026-11-28T15:44:49.841Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "f800567200d04319",
-      "text": "Serenity @aleabitoreddit Thu Nov 26 15:58:32 +0000 2026",
+      "id": "8f9188d313884a14",
+      "text": "Serenity @aleabitoreddit Thu Nov 26 15:34:53 +0000 2026",
       "createdAt": "2026-11-28T15:44:49.841Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -1877,8 +1901,68 @@
       }
     },
     {
-      "id": "8f9188d313884a14",
-      "text": "Serenity @aleabitoreddit Thu Nov 26 15:34:53 +0000 2026",
+      "id": "f800567200d04319",
+      "text": "Serenity @aleabitoreddit Thu Nov 26 15:58:32 +0000 2026",
+      "createdAt": "2026-11-28T15:44:49.841Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "c08c7aa52082c829",
+      "text": "Serenity @aleabitoreddit Thu Nov 26 16:07:03 +0000 2026",
+      "createdAt": "2026-11-28T15:44:49.841Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "cb62bcaa8e4c81d3",
+      "text": "Serenity @aleabitoreddit Thu Nov 26 16:15:24 +0000 2026",
+      "createdAt": "2026-11-28T15:44:49.841Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "50d8779fc7b65cf1",
+      "text": "Serenity @aleabitoreddit Thu Nov 26 00:48:28 +0000 2026",
+      "createdAt": "2026-11-28T15:44:49.841Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "cc8c32d24c39c114",
+      "text": "Serenity @aleabitoreddit Thu Nov 26 00:44:30 +0000 2026",
+      "createdAt": "2026-11-28T15:44:49.841Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "a502cecf10ee6ec4",
+      "text": "Serenity @aleabitoreddit Thu Nov 26 00:40:11 +0000 2026",
       "createdAt": "2026-11-28T15:44:49.841Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -2117,32 +2201,8 @@
       }
     },
     {
-      "id": "3d78c4154d0b8449",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 20:33:29 +0000 2026",
-      "createdAt": "2026-11-27T16:53:57.425Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "76688ae9641de351",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 19:47:40 +0000 2026",
-      "createdAt": "2026-11-27T16:53:57.425Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "1d2a7bcae107b338",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 19:41:26 +0000 2026",
+      "id": "d4e1770b0f288111",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 18:06:23 +0000 2026",
       "createdAt": "2026-11-27T16:53:57.425Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -2165,8 +2225,32 @@
       }
     },
     {
-      "id": "d4e1770b0f288111",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 18:06:23 +0000 2026",
+      "id": "1d2a7bcae107b338",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 19:41:26 +0000 2026",
+      "createdAt": "2026-11-27T16:53:57.425Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "76688ae9641de351",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 19:47:40 +0000 2026",
+      "createdAt": "2026-11-27T16:53:57.425Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "3d78c4154d0b8449",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 20:33:29 +0000 2026",
       "createdAt": "2026-11-27T16:53:57.425Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -2309,116 +2393,8 @@
       }
     },
     {
-      "id": "2f2f283295d5f584",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 17:12:30 +0000 2026",
-      "createdAt": "2026-11-26T17:11:44.914Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "e72b26562aa9ffe1",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 03:01:00 +0000 2026",
-      "createdAt": "2026-11-26T17:11:44.914Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "8431df756a3dd5a2",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 03:07:36 +0000 2026",
-      "createdAt": "2026-11-26T17:11:44.914Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "f263330fb1a4e97b",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 03:36:50 +0000 2026",
-      "createdAt": "2026-11-26T17:11:44.914Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "e885cefc000e0568",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 03:52:09 +0000 2026",
-      "createdAt": "2026-11-26T17:11:44.914Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "b8f12884e753e4e8",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 06:33:10 +0000 2026",
-      "createdAt": "2026-11-26T17:11:44.914Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "fffa5b60238660df",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 02:47:16 +0000 2026",
-      "createdAt": "2026-11-26T17:11:44.914Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "86361829515a05b5",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 13:28:45 +0000 2026",
-      "createdAt": "2026-11-26T17:11:44.914Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "7acbe16f9c9598a4",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 13:16:01 +0000 2026",
-      "createdAt": "2026-11-26T17:11:44.914Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "c10b513bf83cf2b7",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 13:12:16 +0000 2026",
+      "id": "3b4710c2e83e5299",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 13:09:21 +0000 2026",
       "createdAt": "2026-11-26T17:11:44.914Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -2441,8 +2417,116 @@
       }
     },
     {
-      "id": "3b4710c2e83e5299",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 13:09:21 +0000 2026",
+      "id": "c10b513bf83cf2b7",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 13:12:16 +0000 2026",
+      "createdAt": "2026-11-26T17:11:44.914Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "7acbe16f9c9598a4",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 13:16:01 +0000 2026",
+      "createdAt": "2026-11-26T17:11:44.914Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "86361829515a05b5",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 13:28:45 +0000 2026",
+      "createdAt": "2026-11-26T17:11:44.914Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "fffa5b60238660df",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 02:47:16 +0000 2026",
+      "createdAt": "2026-11-26T17:11:44.914Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "b8f12884e753e4e8",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 06:33:10 +0000 2026",
+      "createdAt": "2026-11-26T17:11:44.914Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "e885cefc000e0568",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 03:52:09 +0000 2026",
+      "createdAt": "2026-11-26T17:11:44.914Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "f263330fb1a4e97b",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 03:36:50 +0000 2026",
+      "createdAt": "2026-11-26T17:11:44.914Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "8431df756a3dd5a2",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 03:07:36 +0000 2026",
+      "createdAt": "2026-11-26T17:11:44.914Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "e72b26562aa9ffe1",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 03:01:00 +0000 2026",
+      "createdAt": "2026-11-26T17:11:44.914Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "2f2f283295d5f584",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 17:12:30 +0000 2026",
       "createdAt": "2026-11-26T17:11:44.914Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -2741,8 +2825,8 @@
       }
     },
     {
-      "id": "214708e182eede9c",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 02:38:06 +0000 2026",
+      "id": "acd61049210f7f3a",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 02:58:17 +0000 2026",
       "createdAt": "2026-11-25T17:29:53.613Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -2765,8 +2849,8 @@
       }
     },
     {
-      "id": "acd61049210f7f3a",
-      "text": "Serenity @aleabitoreddit Tue Nov 24 02:58:17 +0000 2026",
+      "id": "214708e182eede9c",
+      "text": "Serenity @aleabitoreddit Tue Nov 24 02:38:06 +0000 2026",
       "createdAt": "2026-11-25T17:29:53.613Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -3149,8 +3233,8 @@
       }
     },
     {
-      "id": "660d90926aa67f70",
-      "text": "Serenity @aleabitoreddit Thu Nov 19 22:36:43 +0000 2026",
+      "id": "521a030cc54a89ff",
+      "text": "Serenity @aleabitoreddit Thu Nov 19 23:55:17 +0000 2026",
       "createdAt": "2026-11-21T14:51:00.859Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -3173,8 +3257,8 @@
       }
     },
     {
-      "id": "521a030cc54a89ff",
-      "text": "Serenity @aleabitoreddit Thu Nov 19 23:55:17 +0000 2026",
+      "id": "660d90926aa67f70",
+      "text": "Serenity @aleabitoreddit Thu Nov 19 22:36:43 +0000 2026",
       "createdAt": "2026-11-21T14:51:00.859Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -3425,68 +3509,8 @@
       }
     },
     {
-      "id": "f4f65cde8dd8b6e0",
-      "text": "Serenity @aleabitoreddit Thu Nov 19 08:39:03 +0000 2026",
-      "createdAt": "2026-11-20T15:40:56.068Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "1755cfb332e1f620",
-      "text": "Serenity @aleabitoreddit Thu Nov 19 08:46:00 +0000 2026",
-      "createdAt": "2026-11-20T15:40:56.068Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "8419f1c75b1d697f",
-      "text": "Serenity @aleabitoreddit Thu Nov 19 11:11:48 +0000 2026",
-      "createdAt": "2026-11-20T15:40:56.068Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "df527da759a9b77b",
-      "text": "Serenity @aleabitoreddit Thu Nov 19 13:02:59 +0000 2026",
-      "createdAt": "2026-11-20T15:40:56.068Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "ef37ccdf6c459775",
-      "text": "Serenity @aleabitoreddit Thu Nov 19 18:47:22 +0000 2026",
-      "createdAt": "2026-11-20T15:40:56.068Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "ef21c8efc15941ed",
-      "text": "Serenity @aleabitoreddit Thu Nov 19 22:28:09 +0000 2026",
+      "id": "2d33e300c88a69b6",
+      "text": "Serenity @aleabitoreddit Thu Nov 19 22:36:29 +0000 2026",
       "createdAt": "2026-11-20T15:40:56.068Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -3509,8 +3533,68 @@
       }
     },
     {
-      "id": "2d33e300c88a69b6",
-      "text": "Serenity @aleabitoreddit Thu Nov 19 22:36:29 +0000 2026",
+      "id": "ef21c8efc15941ed",
+      "text": "Serenity @aleabitoreddit Thu Nov 19 22:28:09 +0000 2026",
+      "createdAt": "2026-11-20T15:40:56.068Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "ef37ccdf6c459775",
+      "text": "Serenity @aleabitoreddit Thu Nov 19 18:47:22 +0000 2026",
+      "createdAt": "2026-11-20T15:40:56.068Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "df527da759a9b77b",
+      "text": "Serenity @aleabitoreddit Thu Nov 19 13:02:59 +0000 2026",
+      "createdAt": "2026-11-20T15:40:56.068Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "8419f1c75b1d697f",
+      "text": "Serenity @aleabitoreddit Thu Nov 19 11:11:48 +0000 2026",
+      "createdAt": "2026-11-20T15:40:56.068Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "1755cfb332e1f620",
+      "text": "Serenity @aleabitoreddit Thu Nov 19 08:46:00 +0000 2026",
+      "createdAt": "2026-11-20T15:40:56.068Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "f4f65cde8dd8b6e0",
+      "text": "Serenity @aleabitoreddit Thu Nov 19 08:39:03 +0000 2026",
       "createdAt": "2026-11-20T15:40:56.068Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -3965,20 +4049,8 @@
       }
     },
     {
-      "id": "482af3a643186a96",
-      "text": "Serenity @aleabitoreddit Tue Nov 17 10:22:24 +0000 2026",
-      "createdAt": "2026-11-19T15:57:30.268Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "09b6a05f1bb251bb",
-      "text": "Serenity @aleabitoreddit Tue Nov 17 00:40:29 +0000 2026",
+      "id": "b866741041be6d13",
+      "text": "Serenity @aleabitoreddit Tue Nov 17 00:22:17 +0000 2026",
       "createdAt": "2026-11-19T15:57:30.268Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -4001,8 +4073,20 @@
       }
     },
     {
-      "id": "b866741041be6d13",
-      "text": "Serenity @aleabitoreddit Tue Nov 17 00:22:17 +0000 2026",
+      "id": "09b6a05f1bb251bb",
+      "text": "Serenity @aleabitoreddit Tue Nov 17 00:40:29 +0000 2026",
+      "createdAt": "2026-11-19T15:57:30.268Z",
+      "url": "https://www.trackserenity.com/",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      }
+    },
+    {
+      "id": "482af3a643186a96",
+      "text": "Serenity @aleabitoreddit Tue Nov 17 10:22:24 +0000 2026",
       "createdAt": "2026-11-19T15:57:30.268Z",
       "url": "https://www.trackserenity.com/",
       "stats": {
@@ -5913,90 +5997,6 @@
       "text": "$TWST $TWST TWST $134.79 -$0.55 (-0.41%) Open on X",
       "createdAt": "2026-11-07T14:50:42.846Z",
       "url": "https://x.com/aleabitoreddit/status/2119080107319206219",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "2119078232473628710",
-      "text": "Serenity @aleabitoreddit 2026-11-07 22:43 @aleabitoreddit Methinks it’s time to find a new sector’s bottlenecks Open on X",
-      "createdAt": "2026-11-07T14:43:15.848Z",
-      "url": "https://x.com/aleabitoreddit/status/2119078232473628710",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "4da35b14d1b5910b",
-      "text": "Serenity @aleabitoreddit 2026-11-07 14:30",
-      "createdAt": "2026-11-07T14:30:00.000Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "2119060297168421251",
-      "text": "Serenity @aleabitoreddit 2026-11-07 21:31 Higher power lasers for CPO/NPO generate much higher pricing premiums and associated gross margins compared to lower range CW lasers (that's still in a bottleneck). There's also a premium since less players can actually supply CPO lasers, so the company is more strategically valuable. But what matters in the end is net income. I'm sure the Sivers CEO has more visibility, so if they can supply pluggable lasers at scale to bridge the gap between 2028 CPO opportunities, that's an alternative. Open on X",
-      "createdAt": "2026-11-07T13:31:59.738Z",
-      "url": "https://x.com/aleabitoreddit/status/2119060297168421251",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "739b297c10172f4f",
-      "text": "Serenity @aleabitoreddit Thu Nov 05 17:10:51 +0000 2026",
-      "createdAt": "2026-11-07T13:24:12.659Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "739d934d763d94c6",
-      "text": "Serenity @aleabitoreddit Thu Nov 05 17:37:03 +0000 2026",
-      "createdAt": "2026-11-07T13:24:12.659Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "e065016e21efd3b5",
-      "text": "Serenity @aleabitoreddit Thu Nov 05 19:18:09 +0000 2026",
-      "createdAt": "2026-11-07T13:24:12.659Z",
-      "url": "https://www.trackserenity.com/",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      }
-    },
-    {
-      "id": "fffc4d1e89a8bde0",
-      "text": "Serenity @aleabitoreddit Thu Nov 05 20:52:10 +0000 2026",
-      "createdAt": "2026-11-07T13:24:12.659Z",
-      "url": "https://www.trackserenity.com/",
       "stats": {
         "replies": 0,
         "reposts": 0,

@@ -1,10 +1,129 @@
 {
-  "updatedAt": "2026-12-25T14:10:26.539Z",
+  "updatedAt": "2026-12-26T13:35:32.450Z",
   "isSample": false,
   "handle": "aleabitoreddit",
   "totalTweets": 500,
-  "totalMentions": 275,
+  "totalMentions": 282,
   "mentions": [
+    {
+      "tweetId": "2136706466505798125",
+      "ticker": "NVDA",
+      "text": "Serenity @aleabitoreddit 2026-12-26 14:11 @TalentedTargets $NVDA is going to be a \"frontier AI model company\" 16:20 $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "createdAt": "2026-12-26T06:11:34.358Z",
+      "url": "https://x.com/aleabitoreddit/status/2136706466505798125",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2136704400563310846",
+      "ticker": "NVDA",
+      "text": "Serenity @aleabitoreddit 2026-12-26 14:03 Yes, I'm still bullish on Nebius; post-training in my Shopify example above was actually done on $NBIS. Although Shopify runs their own GPUs for inference I think. What $NVDA is trying to do is just diversify sources of demand away from a handful of companies trying to vertically integrate Nvidia out... And back into Nvidia's optimized ecosystem, which should be positive for Nebius (the GPU rental thing was China-adjacent) $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $95.17 -$0.14 (-0.15%) Since mention (2026-06-07): -58.22% AI cloud and infrastructure company watched for compute capacity and AI platform demand. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "createdAt": "2026-12-26T06:03:21.799Z",
+      "url": "https://x.com/aleabitoreddit/status/2136704400563310846",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 1,
+        "label": "bullish"
+      }
+    },
+    {
+      "tweetId": "2136704400563310846",
+      "ticker": "NBIS",
+      "text": "Serenity @aleabitoreddit 2026-12-26 14:03 Yes, I'm still bullish on Nebius; post-training in my Shopify example above was actually done on $NBIS. Although Shopify runs their own GPUs for inference I think. What $NVDA is trying to do is just diversify sources of demand away from a handful of companies trying to vertically integrate Nvidia out... And back into Nvidia's optimized ecosystem, which should be positive for Nebius (the GPU rental thing was China-adjacent) $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $95.17 -$0.14 (-0.15%) Since mention (2026-06-07): -58.22% AI cloud and infrastructure company watched for compute capacity and AI platform demand. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "createdAt": "2026-12-26T06:03:21.799Z",
+      "url": "https://x.com/aleabitoreddit/status/2136704400563310846",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 1,
+        "label": "bullish"
+      }
+    },
+    {
+      "tweetId": "2136701133943078915",
+      "ticker": "NBIS",
+      "text": "Serenity @aleabitoreddit 2026-12-26 13:50 @aleabitoreddit How does it impact $NBIS - does your theses on that now change? $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $95.17 -$0.14 (-0.15%) Since mention (2026-06-07): -58.22% AI cloud and infrastructure company watched for compute capacity and AI platform demand. Open on X",
+      "createdAt": "2026-12-26T05:50:22.976Z",
+      "url": "https://x.com/aleabitoreddit/status/2136701133943078915",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2136689863915397573",
+      "ticker": "GOOGL",
+      "text": "Serenity @aleabitoreddit 2026-12-26 13:05 Jensen's revenge arc on $ANT is beginning: -> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out -> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language -> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training. I did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. And we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. So we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing. $ANT $ANT ANT $157.05 $4.14 (+2.71%) $GOOGL $GOOGL GOOGL $292.91 $3.49 (+1.21%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "createdAt": "2026-12-26T05:05:35.992Z",
+      "url": "https://x.com/aleabitoreddit/status/2136689863915397573",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 1,
+        "label": "bullish"
+      }
+    },
+    {
+      "tweetId": "2136689863915397573",
+      "ticker": "NVDA",
+      "text": "Serenity @aleabitoreddit 2026-12-26 13:05 Jensen's revenge arc on $ANT is beginning: -> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out -> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language -> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training. I did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. And we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. So we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing. $ANT $ANT ANT $157.05 $4.14 (+2.71%) $GOOGL $GOOGL GOOGL $292.91 $3.49 (+1.21%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "createdAt": "2026-12-26T05:05:35.992Z",
+      "url": "https://x.com/aleabitoreddit/status/2136689863915397573",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 1,
+        "label": "bullish"
+      }
+    },
+    {
+      "tweetId": "2136689863915397573",
+      "ticker": "ANT",
+      "text": "Serenity @aleabitoreddit 2026-12-26 13:05 Jensen's revenge arc on $ANT is beginning: -> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out -> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language -> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training. I did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. And we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. So we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing. $ANT $ANT ANT $157.05 $4.14 (+2.71%) $GOOGL $GOOGL GOOGL $292.91 $3.49 (+1.21%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "createdAt": "2026-12-26T05:05:35.992Z",
+      "url": "https://x.com/aleabitoreddit/status/2136689863915397573",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 1,
+        "label": "bullish"
+      }
+    },
     {
       "tweetId": "2136265426128818674",
       "ticker": "KLIN",
@@ -4684,17 +4803,17 @@
   "tickers": [
     {
       "ticker": "NVDA",
-      "count": 48,
+      "count": 51,
       "firstSeen": "2026-11-07T16:01:11.210Z",
-      "lastSeen": "2026-12-23T02:25:14.039Z",
-      "avgSentiment": 0.061,
+      "lastSeen": "2026-12-26T06:11:34.358Z",
+      "avgSentiment": 0.096,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 76.6,
+      "signalScore": 76.8,
       "signalBand": "constructive",
       "signalComponents": {
         "base": 12,
-        "frequency": 17.8,
+        "frequency": 18,
         "recency": 10,
         "persistence": 3.6,
         "engagement": 0,
@@ -4808,6 +4927,95 @@
           "date": "2026-12-23",
           "count": 1,
           "avgSentiment": 0
+        },
+        {
+          "date": "2026-12-26",
+          "count": 3,
+          "avgSentiment": 0.667
+        }
+      ]
+    },
+    {
+      "ticker": "NBIS",
+      "count": 16,
+      "firstSeen": "2026-11-09T14:59:19.059Z",
+      "lastSeen": "2026-12-26T06:03:21.799Z",
+      "avgSentiment": 0.266,
+      "sentimentLabel": "bullish",
+      "engagement": 0,
+      "signalScore": 68.4,
+      "signalBand": "constructive",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 13,
+        "recency": 10,
+        "persistence": 3.6,
+        "engagement": 0,
+        "conviction": 7.5,
+        "themeFit": 15,
+        "catalyst": 12,
+        "risk": 4.6
+      },
+      "history": [
+        {
+          "date": "2026-11-09",
+          "count": 1,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-11-11",
+          "count": 3,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-11-16",
+          "count": 1,
+          "avgSentiment": 0.75
+        },
+        {
+          "date": "2026-11-20",
+          "count": 1,
+          "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-11-24",
+          "count": 1,
+          "avgSentiment": 1
+        },
+        {
+          "date": "2026-11-25",
+          "count": 1,
+          "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-11-27",
+          "count": 2,
+          "avgSentiment": 0.25
+        },
+        {
+          "date": "2026-11-28",
+          "count": 1,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-12-03",
+          "count": 1,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 1,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-12-26",
+          "count": 2,
+          "avgSentiment": 0.5
         }
       ]
     },
@@ -5014,85 +5222,6 @@
       ]
     },
     {
-      "ticker": "NBIS",
-      "count": 14,
-      "firstSeen": "2026-11-09T14:59:19.059Z",
-      "lastSeen": "2026-12-05T21:52:25.438Z",
-      "avgSentiment": 0.232,
-      "sentimentLabel": "bullish",
-      "engagement": 0,
-      "signalScore": 63.5,
-      "signalBand": "mixed",
-      "signalComponents": {
-        "base": 12,
-        "frequency": 12.4,
-        "recency": 8,
-        "persistence": 3.2,
-        "engagement": 0,
-        "conviction": 5.5,
-        "themeFit": 15,
-        "catalyst": 12,
-        "risk": 4.6
-      },
-      "history": [
-        {
-          "date": "2026-11-09",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-11",
-          "count": 3,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-16",
-          "count": 1,
-          "avgSentiment": 0.75
-        },
-        {
-          "date": "2026-11-20",
-          "count": 1,
-          "avgSentiment": 0.5
-        },
-        {
-          "date": "2026-11-24",
-          "count": 1,
-          "avgSentiment": 1
-        },
-        {
-          "date": "2026-11-25",
-          "count": 1,
-          "avgSentiment": 0.5
-        },
-        {
-          "date": "2026-11-27",
-          "count": 2,
-          "avgSentiment": 0.25
-        },
-        {
-          "date": "2026-11-28",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-12-01",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-12-03",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-12-05",
-          "count": 1,
-          "avgSentiment": 0
-        }
-      ]
-    },
-    {
       "ticker": "LITE",
       "count": 13,
       "firstSeen": "2026-11-09T14:59:19.059Z",
@@ -5168,21 +5297,21 @@
     },
     {
       "ticker": "GOOGL",
-      "count": 10,
+      "count": 11,
       "firstSeen": "2026-11-13T15:36:01.411Z",
-      "lastSeen": "2026-12-18T15:21:44.438Z",
-      "avgSentiment": 0.017,
+      "lastSeen": "2026-12-26T05:05:35.992Z",
+      "avgSentiment": 0.106,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 61.2,
+      "signalScore": 63.5,
       "signalBand": "mixed",
       "signalComponents": {
         "base": 12,
-        "frequency": 11,
+        "frequency": 11.4,
         "recency": 10,
-        "persistence": 3.4,
+        "persistence": 3.5,
         "engagement": 0,
-        "conviction": 3.2,
+        "conviction": 5.1,
         "themeFit": 15,
         "catalyst": 8,
         "risk": 1.4
@@ -5232,27 +5361,32 @@
           "date": "2026-12-18",
           "count": 1,
           "avgSentiment": 0
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1,
+          "avgSentiment": 1
         }
       ]
     },
     {
       "ticker": "ANT",
-      "count": 10,
+      "count": 11,
       "firstSeen": "2026-11-10T16:53:52.494Z",
-      "lastSeen": "2026-12-18T15:21:44.438Z",
-      "avgSentiment": 0,
+      "lastSeen": "2026-12-26T05:05:35.992Z",
+      "avgSentiment": 0.091,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 45.8,
+      "signalScore": 54.8,
       "signalBand": "mixed",
       "signalComponents": {
         "base": 12,
-        "frequency": 11,
+        "frequency": 11.4,
         "recency": 10,
-        "persistence": 3.4,
+        "persistence": 3.6,
         "engagement": 0,
-        "conviction": 1.5,
-        "themeFit": 7.9,
+        "conviction": 3.4,
+        "themeFit": 14.5,
         "catalyst": 0,
         "risk": 0
       },
@@ -5301,6 +5435,11 @@
           "date": "2026-12-18",
           "count": 1,
           "avgSentiment": 0
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1,
+          "avgSentiment": 1
         }
       ]
     },
@@ -6036,12 +6175,12 @@
       "avgSentiment": 0.306,
       "sentimentLabel": "bullish",
       "engagement": 0,
-      "signalScore": 43.4,
+      "signalScore": 40.4,
       "signalBand": "weak",
       "signalComponents": {
         "base": 12,
         "frequency": 6.3,
-        "recency": 8,
+        "recency": 5,
         "persistence": 1.6,
         "engagement": 0,
         "conviction": 3.9,
@@ -7448,15 +7587,19 @@
     }
   ],
   "digest": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "window": {
-      "from": "2026-12-19",
-      "to": "2026-12-25"
+      "from": "2026-12-20",
+      "to": "2026-12-26"
     },
-    "totalMentions": 14,
+    "totalMentions": 21,
     "topTickers": [
       {
         "ticker": "NVDA",
+        "count": 5
+      },
+      {
+        "ticker": "NBIS",
         "count": 2
       },
       {
@@ -7464,15 +7607,11 @@
         "count": 2
       },
       {
-        "ticker": "KLIN",
+        "ticker": "GOOGL",
         "count": 1
       },
       {
-        "ticker": "SOI",
-        "count": 1
-      },
-      {
-        "ticker": "AXTI",
+        "ticker": "ANT",
         "count": 1
       }
     ],
@@ -7490,16 +7629,16 @@
         "key": "2026-W45",
         "from": "2026-11-07",
         "to": "2026-11-08",
-        "posts": 48,
+        "posts": 41,
         "mentions": 15,
-        "unclassified": 43,
+        "unclassified": 37,
         "thin": false,
         "themes": [
           {
             "id": "neocloud",
             "title": "Neocloud / GPU cloud & HPC",
             "posts": 2,
-            "share": 0.2,
+            "share": 0.25,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -7508,7 +7647,7 @@
             "id": "memory",
             "title": "HBM / memory & storage",
             "posts": 2,
-            "share": 0.2,
+            "share": 0.25,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -7517,7 +7656,7 @@
             "id": "semicap",
             "title": "Semis, packaging & equipment",
             "posts": 2,
-            "share": 0.2,
+            "share": 0.25,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -7526,25 +7665,7 @@
             "id": "policy",
             "title": "Policy, export controls & tariffs",
             "posts": 2,
-            "share": 0.2,
-            "prevPosts": 0,
-            "deltaShare": 0,
-            "trend": "thin"
-          },
-          {
-            "id": "optics",
-            "title": "AI optical interconnect / CPO",
-            "posts": 1,
-            "share": 0.1,
-            "prevPosts": 0,
-            "deltaShare": 0,
-            "trend": "thin"
-          },
-          {
-            "id": "power",
-            "title": "Data-center power & grid",
-            "posts": 1,
-            "share": 0.1,
+            "share": 0.25,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -7618,7 +7739,7 @@
             "posts": 37,
             "share": 0.327,
             "prevPosts": 2,
-            "deltaShare": 0.127,
+            "deltaShare": 0.077,
             "trend": "rising"
           },
           {
@@ -7627,8 +7748,8 @@
             "posts": 34,
             "share": 0.301,
             "prevPosts": 2,
-            "deltaShare": 0.101,
-            "trend": "rising"
+            "deltaShare": 0.051,
+            "trend": "steady"
           },
           {
             "id": "networking",
@@ -7644,9 +7765,9 @@
             "title": "AI optical interconnect / CPO",
             "posts": 13,
             "share": 0.115,
-            "prevPosts": 1,
-            "deltaShare": 0.015,
-            "trend": "steady"
+            "prevPosts": 0,
+            "deltaShare": 0.115,
+            "trend": "new"
           },
           {
             "id": "memory",
@@ -7654,7 +7775,7 @@
             "posts": 7,
             "share": 0.062,
             "prevPosts": 2,
-            "deltaShare": -0.138,
+            "deltaShare": -0.188,
             "trend": "cooling"
           },
           {
@@ -7671,9 +7792,9 @@
             "title": "Data-center power & grid",
             "posts": 2,
             "share": 0.018,
-            "prevPosts": 1,
-            "deltaShare": -0.082,
-            "trend": "cooling"
+            "prevPosts": 0,
+            "deltaShare": 0.018,
+            "trend": "new"
           },
           {
             "id": "policy",
@@ -7681,7 +7802,7 @@
             "posts": 2,
             "share": 0.018,
             "prevPosts": 2,
-            "deltaShare": -0.182,
+            "deltaShare": -0.232,
             "trend": "cooling"
           },
           {
@@ -8445,65 +8566,74 @@
       {
         "key": "2026-W52",
         "from": "2026-12-22",
-        "to": "2026-12-25",
-        "posts": 19,
-        "mentions": 14,
-        "unclassified": 13,
+        "to": "2026-12-26",
+        "posts": 26,
+        "mentions": 21,
+        "unclassified": 15,
         "thin": false,
         "themes": [
           {
             "id": "neocloud",
             "title": "Neocloud / GPU cloud & HPC",
-            "posts": 4,
-            "share": 0.333,
+            "posts": 9,
+            "share": 0.36,
             "prevPosts": 1,
-            "deltaShare": 0.25,
+            "deltaShare": 0.277,
             "trend": "rising"
           },
           {
             "id": "semicap",
             "title": "Semis, packaging & equipment",
-            "posts": 3,
-            "share": 0.25,
+            "posts": 6,
+            "share": 0.24,
             "prevPosts": 2,
-            "deltaShare": 0.083,
+            "deltaShare": 0.073,
             "trend": "rising"
           },
           {
             "id": "optics",
             "title": "AI optical interconnect / CPO",
-            "posts": 2,
-            "share": 0.167,
+            "posts": 3,
+            "share": 0.12,
             "prevPosts": 3,
-            "deltaShare": -0.083,
-            "trend": "cooling"
-          },
-          {
-            "id": "networking",
-            "title": "AI networking / Ethernet",
-            "posts": 2,
-            "share": 0.167,
-            "prevPosts": 3,
-            "deltaShare": -0.083,
+            "deltaShare": -0.13,
             "trend": "cooling"
           },
           {
             "id": "robotics",
             "title": "Robotics / humanoids",
-            "posts": 1,
-            "share": 0.083,
+            "posts": 3,
+            "share": 0.12,
             "prevPosts": 1,
-            "deltaShare": 0,
+            "deltaShare": 0.037,
             "trend": "steady"
+          },
+          {
+            "id": "networking",
+            "title": "AI networking / Ethernet",
+            "posts": 2,
+            "share": 0.08,
+            "prevPosts": 3,
+            "deltaShare": -0.17,
+            "trend": "cooling"
           },
           {
             "id": "power",
             "title": "Data-center power & grid",
-            "posts": 0,
-            "share": 0,
+            "posts": 1,
+            "share": 0.04,
             "prevPosts": 1,
-            "deltaShare": -0.083,
-            "trend": "cooling"
+            "deltaShare": -0.043,
+            "trend": "steady"
+          },
+          {
+            "id": "cooling",
+            "title": "Liquid cooling / thermal",
+            "posts": 1,
+            "share": 0.04,
+            "prevPosts": 0,
+            "deltaShare": 0.04,
+            "trend": "new"
           },
           {
             "id": "memory",
@@ -8518,6 +8648,23 @@
         "topTickers": [
           {
             "ticker": "NVDA",
+            "count": 5,
+            "themes": [
+              "neocloud",
+              "semicap",
+              "robotics"
+            ]
+          },
+          {
+            "ticker": "NBIS",
+            "count": 2,
+            "themes": [
+              "neocloud",
+              "semicap"
+            ]
+          },
+          {
+            "ticker": "QCOM",
             "count": 2,
             "themes": [
               "neocloud",
@@ -8526,8 +8673,17 @@
             ]
           },
           {
-            "ticker": "QCOM",
-            "count": 2,
+            "ticker": "GOOGL",
+            "count": 1,
+            "themes": [
+              "neocloud",
+              "robotics",
+              "semicap"
+            ]
+          },
+          {
+            "ticker": "ANT",
+            "count": 1,
             "themes": [
               "neocloud",
               "robotics",
@@ -8556,39 +8712,15 @@
               "networking",
               "semicap"
             ]
-          },
-          {
-            "ticker": "IQE",
-            "count": 1,
-            "themes": [
-              "optics",
-              "networking",
-              "semicap"
-            ]
-          },
-          {
-            "ticker": "SIVE",
-            "count": 1,
-            "themes": [
-              "optics",
-              "networking",
-              "semicap"
-            ]
-          },
-          {
-            "ticker": "AGLT",
-            "count": 1,
-            "themes": []
           }
         ],
         "newTickers": [
           "NVDA",
+          "NBIS",
           "QCOM",
           "KLIN",
           "SOI",
-          "AXTI",
-          "IQE",
-          "AGLT"
+          "AXTI"
         ]
       }
     ],
@@ -8597,16 +8729,16 @@
         "key": "2026-11",
         "from": "2026-11-07",
         "to": "2026-11-30",
-        "posts": 401,
+        "posts": 394,
         "mentions": 205,
-        "unclassified": 288,
+        "unclassified": 282,
         "thin": false,
         "themes": [
           {
             "id": "neocloud",
             "title": "Neocloud / GPU cloud & HPC",
             "posts": 76,
-            "share": 0.287,
+            "share": 0.289,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -8615,7 +8747,7 @@
             "id": "semicap",
             "title": "Semis, packaging & equipment",
             "posts": 62,
-            "share": 0.234,
+            "share": 0.236,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -8623,8 +8755,8 @@
           {
             "id": "optics",
             "title": "AI optical interconnect / CPO",
-            "posts": 44,
-            "share": 0.166,
+            "posts": 43,
+            "share": 0.163,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -8633,7 +8765,7 @@
             "id": "networking",
             "title": "AI networking / Ethernet",
             "posts": 40,
-            "share": 0.151,
+            "share": 0.152,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -8659,8 +8791,8 @@
           {
             "id": "power",
             "title": "Data-center power & grid",
-            "posts": 6,
-            "share": 0.023,
+            "posts": 5,
+            "share": 0.019,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -8781,95 +8913,107 @@
       {
         "key": "2026-12",
         "from": "2026-12-01",
-        "to": "2026-12-25",
-        "posts": 99,
-        "mentions": 70,
-        "unclassified": 64,
+        "to": "2026-12-26",
+        "posts": 106,
+        "mentions": 77,
+        "unclassified": 66,
         "thin": false,
         "themes": [
           {
+            "id": "neocloud",
+            "title": "Neocloud / GPU cloud & HPC",
+            "posts": 23,
+            "share": 0.235,
+            "prevPosts": 76,
+            "deltaShare": -0.054,
+            "trend": "steady"
+          },
+          {
             "id": "optics",
             "title": "AI optical interconnect / CPO",
-            "posts": 22,
-            "share": 0.259,
-            "prevPosts": 44,
-            "deltaShare": 0.093,
+            "posts": 23,
+            "share": 0.235,
+            "prevPosts": 43,
+            "deltaShare": 0.071,
             "trend": "rising"
           },
           {
-            "id": "neocloud",
-            "title": "Neocloud / GPU cloud & HPC",
+            "id": "semicap",
+            "title": "Semis, packaging & equipment",
             "posts": 18,
-            "share": 0.212,
-            "prevPosts": 76,
-            "deltaShare": -0.075,
-            "trend": "cooling"
+            "share": 0.184,
+            "prevPosts": 62,
+            "deltaShare": -0.052,
+            "trend": "steady"
           },
           {
             "id": "networking",
             "title": "AI networking / Ethernet",
             "posts": 17,
-            "share": 0.2,
+            "share": 0.173,
             "prevPosts": 40,
-            "deltaShare": 0.049,
-            "trend": "steady"
-          },
-          {
-            "id": "semicap",
-            "title": "Semis, packaging & equipment",
-            "posts": 15,
-            "share": 0.176,
-            "prevPosts": 62,
-            "deltaShare": -0.057,
+            "deltaShare": 0.021,
             "trend": "steady"
           },
           {
             "id": "power",
             "title": "Data-center power & grid",
-            "posts": 6,
+            "posts": 7,
             "share": 0.071,
-            "prevPosts": 6,
-            "deltaShare": 0.048,
+            "prevPosts": 5,
+            "deltaShare": 0.052,
+            "trend": "steady"
+          },
+          {
+            "id": "robotics",
+            "title": "Robotics / humanoids",
+            "posts": 4,
+            "share": 0.041,
+            "prevPosts": 3,
+            "deltaShare": 0.029,
             "trend": "steady"
           },
           {
             "id": "memory",
             "title": "HBM / memory & storage",
             "posts": 2,
-            "share": 0.024,
+            "share": 0.02,
             "prevPosts": 24,
-            "deltaShare": -0.067,
+            "deltaShare": -0.071,
             "trend": "cooling"
           },
           {
-            "id": "robotics",
-            "title": "Robotics / humanoids",
+            "id": "cooling",
+            "title": "Liquid cooling / thermal",
             "posts": 2,
-            "share": 0.024,
-            "prevPosts": 3,
-            "deltaShare": 0.012,
+            "share": 0.02,
+            "prevPosts": 1,
+            "deltaShare": 0.017,
             "trend": "steady"
           },
           {
             "id": "policy",
             "title": "Policy, export controls & tariffs",
             "posts": 2,
-            "share": 0.024,
+            "share": 0.02,
             "prevPosts": 9,
-            "deltaShare": -0.01,
-            "trend": "steady"
-          },
-          {
-            "id": "cooling",
-            "title": "Liquid cooling / thermal",
-            "posts": 1,
-            "share": 0.012,
-            "prevPosts": 1,
-            "deltaShare": 0.008,
+            "deltaShare": -0.014,
             "trend": "steady"
           }
         ],
         "topTickers": [
+          {
+            "ticker": "NVDA",
+            "count": 8,
+            "themes": [
+              "neocloud",
+              "semicap",
+              "robotics",
+              "optics",
+              "cooling",
+              "networking"
+            ]
+          },
           {
             "ticker": "SIVE",
             "count": 6,
@@ -8882,15 +9026,12 @@
             ]
           },
           {
-            "ticker": "NVDA",
+            "ticker": "NBIS",
             "count": 5,
             "themes": [
               "neocloud",
-              "robotics",
               "semicap",
-              "optics",
-              "cooling",
-              "networking"
+              "memory"
             ]
           },
           {
@@ -8915,6 +9056,27 @@
             ]
           },
           {
+            "ticker": "GOOGL",
+            "count": 3,
+            "themes": [
+              "neocloud",
+              "robotics",
+              "semicap",
+              "optics",
+              "cooling",
+              "networking"
+            ]
+          },
+          {
+            "ticker": "ANT",
+            "count": 3,
+            "themes": [
+              "neocloud",
+              "robotics",
+              "semicap"
+            ]
+          },
+          {
             "ticker": "AAOI",
             "count": 3,
             "themes": [
@@ -8925,40 +9087,9 @@
               "semicap",
               "cooling"
             ]
-          },
-          {
-            "ticker": "NBIS",
-            "count": 3,
-            "themes": [
-              "neocloud",
-              "memory"
-            ]
-          },
-          {
-            "ticker": "QCOM",
-            "count": 2,
-            "themes": [
-              "neocloud",
-              "robotics",
-              "semicap"
-            ]
-          },
-          {
-            "ticker": "STM",
-            "count": 2,
-            "themes": [
-              "neocloud",
-              "optics",
-              "power",
-              "networking",
-              "semicap"
-            ]
           }
         ],
-        "newTickers": [
-          "QCOM",
-          "STM"
-        ]
+        "newTickers": []
       }
     ]
   }
