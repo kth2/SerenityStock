@@ -1,14 +1,116 @@
 {
-  "updatedAt": "2026-12-27T13:48:27.755Z",
+  "updatedAt": "2026-12-28T17:05:00.309Z",
   "isSample": false,
   "handle": "aleabitoreddit",
   "totalTweets": 500,
-  "totalMentions": 291,
+  "totalMentions": 294,
   "mentions": [
+    {
+      "tweetId": "2137472994540970371",
+      "ticker": "XOM",
+      "text": "$CVX $CVX CVX $212.18 $2.45 (+1.17%) $MTZ $MTZ MTZ $194.18 $8.75 (+4.72%) $NCLH $NCLH NCLH $17.83 -$0.62 (-3.36%) $S $S S $34.87 $0.86 (+2.53%) $SEB $SEB SEB $3,604.20 $130.16 (+3.75%) $XOM $XOM XOM $161.12 $0.96 (+0.60%) Open on X",
+      "createdAt": "2026-12-28T08:57:28.883Z",
+      "url": "https://x.com/aleabitoreddit/status/2137472994540970371",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2137472994540970371",
+      "ticker": "SEB",
+      "text": "$CVX $CVX CVX $212.18 $2.45 (+1.17%) $MTZ $MTZ MTZ $194.18 $8.75 (+4.72%) $NCLH $NCLH NCLH $17.83 -$0.62 (-3.36%) $S $S S $34.87 $0.86 (+2.53%) $SEB $SEB SEB $3,604.20 $130.16 (+3.75%) $XOM $XOM XOM $161.12 $0.96 (+0.60%) Open on X",
+      "createdAt": "2026-12-28T08:57:28.883Z",
+      "url": "https://x.com/aleabitoreddit/status/2137472994540970371",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2137472994540970371",
+      "ticker": "S",
+      "text": "$CVX $CVX CVX $212.18 $2.45 (+1.17%) $MTZ $MTZ MTZ $194.18 $8.75 (+4.72%) $NCLH $NCLH NCLH $17.83 -$0.62 (-3.36%) $S $S S $34.87 $0.86 (+2.53%) $SEB $SEB SEB $3,604.20 $130.16 (+3.75%) $XOM $XOM XOM $161.12 $0.96 (+0.60%) Open on X",
+      "createdAt": "2026-12-28T08:57:28.883Z",
+      "url": "https://x.com/aleabitoreddit/status/2137472994540970371",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2137472994540970371",
+      "ticker": "NCLH",
+      "text": "$CVX $CVX CVX $212.18 $2.45 (+1.17%) $MTZ $MTZ MTZ $194.18 $8.75 (+4.72%) $NCLH $NCLH NCLH $17.83 -$0.62 (-3.36%) $S $S S $34.87 $0.86 (+2.53%) $SEB $SEB SEB $3,604.20 $130.16 (+3.75%) $XOM $XOM XOM $161.12 $0.96 (+0.60%) Open on X",
+      "createdAt": "2026-12-28T08:57:28.883Z",
+      "url": "https://x.com/aleabitoreddit/status/2137472994540970371",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2137472994540970371",
+      "ticker": "MTZ",
+      "text": "$CVX $CVX CVX $212.18 $2.45 (+1.17%) $MTZ $MTZ MTZ $194.18 $8.75 (+4.72%) $NCLH $NCLH NCLH $17.83 -$0.62 (-3.36%) $S $S S $34.87 $0.86 (+2.53%) $SEB $SEB SEB $3,604.20 $130.16 (+3.75%) $XOM $XOM XOM $161.12 $0.96 (+0.60%) Open on X",
+      "createdAt": "2026-12-28T08:57:28.883Z",
+      "url": "https://x.com/aleabitoreddit/status/2137472994540970371",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
+      "tweetId": "2137472994540970371",
+      "ticker": "CVX",
+      "text": "$CVX $CVX CVX $212.18 $2.45 (+1.17%) $MTZ $MTZ MTZ $194.18 $8.75 (+4.72%) $NCLH $NCLH NCLH $17.83 -$0.62 (-3.36%) $S $S S $34.87 $0.86 (+2.53%) $SEB $SEB SEB $3,604.20 $130.16 (+3.75%) $XOM $XOM XOM $161.12 $0.96 (+0.60%) Open on X",
+      "createdAt": "2026-12-28T08:57:28.883Z",
+      "url": "https://x.com/aleabitoreddit/status/2137472994540970371",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
     {
       "tweetId": "2136927111269273901",
       "ticker": "STM",
-      "text": "$COHR $COHR COHR $257.40 -$4.33 (-1.65%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $STM $STM STM $44.83 -$0.45 (-0.99%) Open on X",
+      "text": "$COHR $COHR COHR $251.72 -$5.68 (-2.21%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 12.90 -SEK 0.95 (-6.86%) Since mention (2026-06-04): -85.13% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $STM $STM STM $44.86 $0.03 (+0.07%) Open on X",
       "createdAt": "2026-12-26T20:48:20.169Z",
       "url": "https://x.com/aleabitoreddit/status/2136927111269273901",
       "stats": {
@@ -25,7 +127,7 @@
     {
       "tweetId": "2136927111269273901",
       "ticker": "SIVE",
-      "text": "$COHR $COHR COHR $257.40 -$4.33 (-1.65%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $STM $STM STM $44.83 -$0.45 (-0.99%) Open on X",
+      "text": "$COHR $COHR COHR $251.72 -$5.68 (-2.21%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 12.90 -SEK 0.95 (-6.86%) Since mention (2026-06-04): -85.13% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $STM $STM STM $44.86 $0.03 (+0.07%) Open on X",
       "createdAt": "2026-12-26T20:48:20.169Z",
       "url": "https://x.com/aleabitoreddit/status/2136927111269273901",
       "stats": {
@@ -42,7 +144,7 @@
     {
       "tweetId": "2136927111269273901",
       "ticker": "COHR",
-      "text": "$COHR $COHR COHR $257.40 -$4.33 (-1.65%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 13.43 -SEK 0.62 (-4.41%) Since mention (2026-06-04): -84.52% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $STM $STM STM $44.83 -$0.45 (-0.99%) Open on X",
+      "text": "$COHR $COHR COHR $251.72 -$5.68 (-2.21%) $SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 12.90 -SEK 0.95 (-6.86%) Since mention (2026-06-04): -85.13% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. $STM $STM STM $44.86 $0.03 (+0.07%) Open on X",
       "createdAt": "2026-12-26T20:48:20.169Z",
       "url": "https://x.com/aleabitoreddit/status/2136927111269273901",
       "stats": {
@@ -57,9 +159,26 @@
       }
     },
     {
+      "tweetId": "2136921672200679919",
+      "ticker": "SIVE",
+      "text": "$SIVE $SIVE OMX STOCKHOLM Sivers Semiconductors Photonics / wireless SEK 12.90 -SEK 0.95 (-6.86%) Since mention (2026-06-04): -85.13% Swedish semiconductor company tied to photonics, wireless, and CPO-related infrastructure themes. Open on X",
+      "createdAt": "2026-12-26T20:26:43.394Z",
+      "url": "https://x.com/aleabitoreddit/status/2136921672200679919",
+      "stats": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "sentiment": {
+        "score": 0,
+        "label": "neutral"
+      }
+    },
+    {
       "tweetId": "2136817734407381110",
       "ticker": "MTX",
-      "text": "$MTX $MTX MTX $55.12 $0.10 (+0.18%) Open on X",
+      "text": "$MTX $MTX MTX $55.45 $0.55 (+0.99%) Open on X",
       "createdAt": "2026-12-26T13:33:42.693Z",
       "url": "https://x.com/aleabitoreddit/status/2136817734407381110",
       "stats": {
@@ -76,7 +195,7 @@
     {
       "tweetId": "2136753900489441724",
       "ticker": "ASTS",
-      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $105.66 -$6.10 (-5.45%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $56.44 -$0.96 (-1.66%) Since mention (2026-06-12): -48.73% Space launch and satellite components provider. $SPCX $SPCX SPCX $155.15 $0.24 (+0.15%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $102.82 -$8.84 (-7.92%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $54.13 -$5.80 (-9.68%) Since mention (2026-06-12): -50.83% Space launch and satellite components provider. $SPCX $SPCX SPCX $153.87 -$0.13 (-0.08%) Open on X",
       "createdAt": "2026-12-26T09:20:03.501Z",
       "url": "https://x.com/aleabitoreddit/status/2136753900489441724",
       "stats": {
@@ -93,7 +212,7 @@
     {
       "tweetId": "2136753900489441724",
       "ticker": "HIMS",
-      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $105.66 -$6.10 (-5.45%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $56.44 -$0.96 (-1.66%) Since mention (2026-06-12): -48.73% Space launch and satellite components provider. $SPCX $SPCX SPCX $155.15 $0.24 (+0.15%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $102.82 -$8.84 (-7.92%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $54.13 -$5.80 (-9.68%) Since mention (2026-06-12): -50.83% Space launch and satellite components provider. $SPCX $SPCX SPCX $153.87 -$0.13 (-0.08%) Open on X",
       "createdAt": "2026-12-26T09:20:03.501Z",
       "url": "https://x.com/aleabitoreddit/status/2136753900489441724",
       "stats": {
@@ -110,7 +229,7 @@
     {
       "tweetId": "2136753900489441724",
       "ticker": "SOFI",
-      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $105.66 -$6.10 (-5.45%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $56.44 -$0.96 (-1.66%) Since mention (2026-06-12): -48.73% Space launch and satellite components provider. $SPCX $SPCX SPCX $155.15 $0.24 (+0.15%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $102.82 -$8.84 (-7.92%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $54.13 -$5.80 (-9.68%) Since mention (2026-06-12): -50.83% Space launch and satellite components provider. $SPCX $SPCX SPCX $153.87 -$0.13 (-0.08%) Open on X",
       "createdAt": "2026-12-26T09:20:03.501Z",
       "url": "https://x.com/aleabitoreddit/status/2136753900489441724",
       "stats": {
@@ -127,7 +246,7 @@
     {
       "tweetId": "2136753900489441724",
       "ticker": "IREN",
-      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $105.66 -$6.10 (-5.45%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $56.44 -$0.96 (-1.66%) Since mention (2026-06-12): -48.73% Space launch and satellite components provider. $SPCX $SPCX SPCX $155.15 $0.24 (+0.15%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $102.82 -$8.84 (-7.92%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $54.13 -$5.80 (-9.68%) Since mention (2026-06-12): -50.83% Space launch and satellite components provider. $SPCX $SPCX SPCX $153.87 -$0.13 (-0.08%) Open on X",
       "createdAt": "2026-12-26T09:20:03.501Z",
       "url": "https://x.com/aleabitoreddit/status/2136753900489441724",
       "stats": {
@@ -144,7 +263,7 @@
     {
       "tweetId": "2136753900489441724",
       "ticker": "AMD",
-      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $105.66 -$6.10 (-5.45%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $56.44 -$0.96 (-1.66%) Since mention (2026-06-12): -48.73% Space launch and satellite components provider. $SPCX $SPCX SPCX $155.15 $0.24 (+0.15%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $102.82 -$8.84 (-7.92%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $54.13 -$5.80 (-9.68%) Since mention (2026-06-12): -50.83% Space launch and satellite components provider. $SPCX $SPCX SPCX $153.87 -$0.13 (-0.08%) Open on X",
       "createdAt": "2026-12-26T09:20:03.501Z",
       "url": "https://x.com/aleabitoreddit/status/2136753900489441724",
       "stats": {
@@ -161,7 +280,7 @@
     {
       "tweetId": "2136753900489441724",
       "ticker": "RKLB",
-      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $105.66 -$6.10 (-5.45%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $56.44 -$0.96 (-1.66%) Since mention (2026-06-12): -48.73% Space launch and satellite components provider. $SPCX $SPCX SPCX $155.15 $0.24 (+0.15%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $102.82 -$8.84 (-7.92%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $54.13 -$5.80 (-9.68%) Since mention (2026-06-12): -50.83% Space launch and satellite components provider. $SPCX $SPCX SPCX $153.87 -$0.13 (-0.08%) Open on X",
       "createdAt": "2026-12-26T09:20:03.501Z",
       "url": "https://x.com/aleabitoreddit/status/2136753900489441724",
       "stats": {
@@ -178,7 +297,7 @@
     {
       "tweetId": "2136753900489441724",
       "ticker": "ATEX",
-      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $105.66 -$6.10 (-5.45%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $56.44 -$0.96 (-1.66%) Since mention (2026-06-12): -48.73% Space launch and satellite components provider. $SPCX $SPCX SPCX $155.15 $0.24 (+0.15%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $102.82 -$8.84 (-7.92%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $54.13 -$5.80 (-9.68%) Since mention (2026-06-12): -50.83% Space launch and satellite components provider. $SPCX $SPCX SPCX $153.87 -$0.13 (-0.08%) Open on X",
       "createdAt": "2026-12-26T09:20:03.501Z",
       "url": "https://x.com/aleabitoreddit/status/2136753900489441724",
       "stats": {
@@ -195,7 +314,7 @@
     {
       "tweetId": "2136753900489441724",
       "ticker": "SPCX",
-      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $105.66 -$6.10 (-5.45%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $56.44 -$0.96 (-1.66%) Since mention (2026-06-12): -48.73% Space launch and satellite components provider. $SPCX $SPCX SPCX $155.15 $0.24 (+0.15%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 17:20 I think the Space bottleneck theme is a major one that's relatively undiscovered. As a teaser for my 2027 discovery list (I'll share later in January)... I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck. 3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition... And the stock subsequently shot up ~+70% since that post. There's going to be many more winners within the launch to satellite theme. (Also does anyone know how hard it is to get a tour of $RKLB rockets in New Zealand?) @YodaStockInvest Name me a better 2027 stock for these categories than: Semiconductors: $AMD Datacenters: $IREN FinTech: $SOFI Healthcare: $HIMS Space: $ASTS $ATEX $ATEX ATEX $102.82 -$8.84 (-7.92%) $RKLB $RKLB NYSE Rocket Lab USA Space launch $54.13 -$5.80 (-9.68%) Since mention (2026-06-12): -50.83% Space launch and satellite components provider. $SPCX $SPCX SPCX $153.87 -$0.13 (-0.08%) Open on X",
       "createdAt": "2026-12-26T09:20:03.501Z",
       "url": "https://x.com/aleabitoreddit/status/2136753900489441724",
       "stats": {
@@ -212,7 +331,7 @@
     {
       "tweetId": "2136706466505798125",
       "ticker": "NVDA",
-      "text": "Serenity @aleabitoreddit 2026-12-26 14:11 @TalentedTargets $NVDA is going to be a \"frontier AI model company\" 16:20 $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 14:11 @TalentedTargets $NVDA is going to be a \"frontier AI model company\" 16:20 $NVDA $NVDA NASDAQ NVIDIA Semiconductors $140.61 -$0.62 (-0.44%) Since mention (2026-06-05): -31.45% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
       "createdAt": "2026-12-26T06:11:34.358Z",
       "url": "https://x.com/aleabitoreddit/status/2136706466505798125",
       "stats": {
@@ -229,7 +348,7 @@
     {
       "tweetId": "2136704400563310846",
       "ticker": "NVDA",
-      "text": "Serenity @aleabitoreddit 2026-12-26 14:03 Yes, I'm still bullish on Nebius; post-training in my Shopify example above was actually done on $NBIS. Although Shopify runs their own GPUs for inference I think. What $NVDA is trying to do is just diversify sources of demand away from a handful of companies trying to vertically integrate Nvidia out... And back into Nvidia's optimized ecosystem, which should be positive for Nebius (the GPU rental thing was China-adjacent) $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $95.17 -$0.14 (-0.15%) Since mention (2026-06-07): -58.22% AI cloud and infrastructure company watched for compute capacity and AI platform demand. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 14:03 Yes, I'm still bullish on Nebius; post-training in my Shopify example above was actually done on $NBIS. Although Shopify runs their own GPUs for inference I think. What $NVDA is trying to do is just diversify sources of demand away from a handful of companies trying to vertically integrate Nvidia out... And back into Nvidia's optimized ecosystem, which should be positive for Nebius (the GPU rental thing was China-adjacent) $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $91.89 -$14.28 (-13.45%) Since mention (2026-06-07): -59.66% AI cloud and infrastructure company watched for compute capacity and AI platform demand. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $140.61 -$0.62 (-0.44%) Since mention (2026-06-05): -31.45% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
       "createdAt": "2026-12-26T06:03:21.799Z",
       "url": "https://x.com/aleabitoreddit/status/2136704400563310846",
       "stats": {
@@ -246,7 +365,7 @@
     {
       "tweetId": "2136704400563310846",
       "ticker": "NBIS",
-      "text": "Serenity @aleabitoreddit 2026-12-26 14:03 Yes, I'm still bullish on Nebius; post-training in my Shopify example above was actually done on $NBIS. Although Shopify runs their own GPUs for inference I think. What $NVDA is trying to do is just diversify sources of demand away from a handful of companies trying to vertically integrate Nvidia out... And back into Nvidia's optimized ecosystem, which should be positive for Nebius (the GPU rental thing was China-adjacent) $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $95.17 -$0.14 (-0.15%) Since mention (2026-06-07): -58.22% AI cloud and infrastructure company watched for compute capacity and AI platform demand. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 14:03 Yes, I'm still bullish on Nebius; post-training in my Shopify example above was actually done on $NBIS. Although Shopify runs their own GPUs for inference I think. What $NVDA is trying to do is just diversify sources of demand away from a handful of companies trying to vertically integrate Nvidia out... And back into Nvidia's optimized ecosystem, which should be positive for Nebius (the GPU rental thing was China-adjacent) $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $91.89 -$14.28 (-13.45%) Since mention (2026-06-07): -59.66% AI cloud and infrastructure company watched for compute capacity and AI platform demand. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $140.61 -$0.62 (-0.44%) Since mention (2026-06-05): -31.45% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
       "createdAt": "2026-12-26T06:03:21.799Z",
       "url": "https://x.com/aleabitoreddit/status/2136704400563310846",
       "stats": {
@@ -263,7 +382,7 @@
     {
       "tweetId": "2136701133943078915",
       "ticker": "NBIS",
-      "text": "Serenity @aleabitoreddit 2026-12-26 13:50 @aleabitoreddit How does it impact $NBIS - does your theses on that now change? $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $95.17 -$0.14 (-0.15%) Since mention (2026-06-07): -58.22% AI cloud and infrastructure company watched for compute capacity and AI platform demand. Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 13:50 @aleabitoreddit How does it impact $NBIS - does your theses on that now change? $NBIS $NBIS NASDAQ Nebius Group AI infrastructure $91.89 -$14.28 (-13.45%) Since mention (2026-06-07): -59.66% AI cloud and infrastructure company watched for compute capacity and AI platform demand. Open on X",
       "createdAt": "2026-12-26T05:50:22.976Z",
       "url": "https://x.com/aleabitoreddit/status/2136701133943078915",
       "stats": {
@@ -280,7 +399,7 @@
     {
       "tweetId": "2136689863915397573",
       "ticker": "GOOGL",
-      "text": "Serenity @aleabitoreddit 2026-12-26 13:05 Jensen's revenge arc on $ANT is beginning: -> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out -> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language -> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training. I did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. And we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. So we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing. $ANT $ANT ANT $157.05 $4.14 (+2.71%) $GOOGL $GOOGL GOOGL $292.91 $3.49 (+1.21%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 13:05 Jensen's revenge arc on $ANT is beginning: -> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out -> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language -> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training. I did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. And we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. So we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing. $ANT $ANT ANT $155.23 $0.16 (+0.10%) $GOOGL $GOOGL GOOGL $289.06 $6.57 (+2.33%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $140.61 -$0.62 (-0.44%) Since mention (2026-06-05): -31.45% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
       "createdAt": "2026-12-26T05:05:35.992Z",
       "url": "https://x.com/aleabitoreddit/status/2136689863915397573",
       "stats": {
@@ -297,7 +416,7 @@
     {
       "tweetId": "2136689863915397573",
       "ticker": "NVDA",
-      "text": "Serenity @aleabitoreddit 2026-12-26 13:05 Jensen's revenge arc on $ANT is beginning: -> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out -> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language -> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training. I did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. And we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. So we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing. $ANT $ANT ANT $157.05 $4.14 (+2.71%) $GOOGL $GOOGL GOOGL $292.91 $3.49 (+1.21%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 13:05 Jensen's revenge arc on $ANT is beginning: -> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out -> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language -> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training. I did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. And we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. So we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing. $ANT $ANT ANT $155.23 $0.16 (+0.10%) $GOOGL $GOOGL GOOGL $289.06 $6.57 (+2.33%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $140.61 -$0.62 (-0.44%) Since mention (2026-06-05): -31.45% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
       "createdAt": "2026-12-26T05:05:35.992Z",
       "url": "https://x.com/aleabitoreddit/status/2136689863915397573",
       "stats": {
@@ -314,7 +433,7 @@
     {
       "tweetId": "2136689863915397573",
       "ticker": "ANT",
-      "text": "Serenity @aleabitoreddit 2026-12-26 13:05 Jensen's revenge arc on $ANT is beginning: -> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out -> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language -> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training. I did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. And we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. So we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing. $ANT $ANT ANT $157.05 $4.14 (+2.71%) $GOOGL $GOOGL GOOGL $292.91 $3.49 (+1.21%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-26 13:05 Jensen's revenge arc on $ANT is beginning: -> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out -> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language -> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training. I did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. And we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. So we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing. $ANT $ANT ANT $155.23 $0.16 (+0.10%) $GOOGL $GOOGL GOOGL $289.06 $6.57 (+2.33%) $NVDA $NVDA NASDAQ NVIDIA Semiconductors $140.61 -$0.62 (-0.44%) Since mention (2026-06-05): -31.45% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
       "createdAt": "2026-12-26T05:05:35.992Z",
       "url": "https://x.com/aleabitoreddit/status/2136689863915397573",
       "stats": {
@@ -348,7 +467,7 @@
     {
       "tweetId": "2135562342922653760",
       "ticker": "NVDA",
-      "text": "Serenity @aleabitoreddit 2026-12-23 10:25 $QCOM often gets cited as unusually high exposure to edge AI and robotics trend when I talk with industry executives. My own view though was Mediatek was $NVDA's way to breakthrough into edge and Nvidia usually plays kingmaker; and that would put more pressure on Qualcomm in overlapping markets? I don't own either though because I prefer higher beta to certain trends. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. $QCOM $QCOM QCOM $164.86 $0.67 (+0.41%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-23 10:25 $QCOM often gets cited as unusually high exposure to edge AI and robotics trend when I talk with industry executives. My own view though was Mediatek was $NVDA's way to breakthrough into edge and Nvidia usually plays kingmaker; and that would put more pressure on Qualcomm in overlapping markets? I don't own either though because I prefer higher beta to certain trends. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $140.61 -$0.62 (-0.44%) Since mention (2026-06-05): -31.45% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. $QCOM $QCOM QCOM $162.42 -$6.43 (-3.81%) Open on X",
       "createdAt": "2026-12-23T02:25:14.039Z",
       "url": "https://x.com/aleabitoreddit/status/2135562342922653760",
       "stats": {
@@ -365,7 +484,7 @@
     {
       "tweetId": "2135562342922653760",
       "ticker": "QCOM",
-      "text": "Serenity @aleabitoreddit 2026-12-23 10:25 $QCOM often gets cited as unusually high exposure to edge AI and robotics trend when I talk with industry executives. My own view though was Mediatek was $NVDA's way to breakthrough into edge and Nvidia usually plays kingmaker; and that would put more pressure on Qualcomm in overlapping markets? I don't own either though because I prefer higher beta to certain trends. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $141.83 $1.02 (+0.72%) Since mention (2026-06-05): -30.85% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. $QCOM $QCOM QCOM $164.86 $0.67 (+0.41%) Open on X",
+      "text": "Serenity @aleabitoreddit 2026-12-23 10:25 $QCOM often gets cited as unusually high exposure to edge AI and robotics trend when I talk with industry executives. My own view though was Mediatek was $NVDA's way to breakthrough into edge and Nvidia usually plays kingmaker; and that would put more pressure on Qualcomm in overlapping markets? I don't own either though because I prefer higher beta to certain trends. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $140.61 -$0.62 (-0.44%) Since mention (2026-06-05): -31.45% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. $QCOM $QCOM QCOM $162.42 -$6.43 (-3.81%) Open on X",
       "createdAt": "2026-12-23T02:25:14.039Z",
       "url": "https://x.com/aleabitoreddit/status/2135562342922653760",
       "stats": {
@@ -382,7 +501,7 @@
     {
       "tweetId": "2135461140066898421",
       "ticker": "QCOM",
-      "text": "$QCOM $QCOM QCOM $164.86 $0.67 (+0.41%) Open on X",
+      "text": "$QCOM $QCOM QCOM $162.42 -$6.43 (-3.81%) Open on X",
       "createdAt": "2026-12-22T19:43:05.398Z",
       "url": "https://x.com/aleabitoreddit/status/2135461140066898421",
       "stats": {
@@ -569,7 +688,7 @@
     {
       "tweetId": "2133945817891573762",
       "ticker": "GOOGL",
-      "text": "$ANT $ANT ANT $157.05 $4.14 (+2.71%) $GOOGL $GOOGL GOOGL $292.91 $3.49 (+1.21%) Open on X",
+      "text": "$ANT $ANT ANT $155.23 $0.16 (+0.10%) $GOOGL $GOOGL GOOGL $289.06 $6.57 (+2.33%) Open on X",
       "createdAt": "2026-12-18T15:21:44.438Z",
       "url": "https://x.com/aleabitoreddit/status/2133945817891573762",
       "stats": {
@@ -586,7 +705,7 @@
     {
       "tweetId": "2133945817891573762",
       "ticker": "ANT",
-      "text": "$ANT $ANT ANT $157.05 $4.14 (+2.71%) $GOOGL $GOOGL GOOGL $292.91 $3.49 (+1.21%) Open on X",
+      "text": "$ANT $ANT ANT $155.23 $0.16 (+0.10%) $GOOGL $GOOGL GOOGL $289.06 $6.57 (+2.33%) Open on X",
       "createdAt": "2026-12-18T15:21:44.438Z",
       "url": "https://x.com/aleabitoreddit/status/2133945817891573762",
       "stats": {
@@ -4883,104 +5002,31 @@
         "score": 0.5,
         "label": "bullish"
       }
-    },
-    {
-      "tweetId": "2119100095341998329",
-      "ticker": "NVDA",
-      "text": "Serenity @aleabitoreddit 2026-11-08 00:10 If someone asked me 10 years ago what I'd be doing in the future, Answering questions on Jensen + Spys banging each other and implications on the AI trade would not be in mind My response to that question is: how am i supposed to know? On AI trade implications: $NVDA probably wanted to sell more chips anyway (to China) for revenue and it's extremely unlikely this person had any effect on trade policies. The relationship might not even be true... anyway I'll wait until more news comes out. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $164.61 -$16.99 (-9.36%) Since mention (2026-06-05): -19.74% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. Open on X",
-      "createdAt": "2026-11-07T16:10:08.362Z",
-      "url": "https://x.com/aleabitoreddit/status/2119100095341998329",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "sentiment": {
-        "score": -0.5,
-        "label": "bearish"
-      }
-    },
-    {
-      "tweetId": "2119097842363211968",
-      "ticker": "MU",
-      "text": "Serenity @aleabitoreddit 2026-11-08 00:01 A $TSM Spokesperson has reportedly denied exploring 3D DRAM per Tom's Hardware. After a report yesterday from The Information stated TSMC's production plans were from $NVDA's request. The implications would have put TSMC in competition with $MU, SK Hynix, and Samsung and set off narratives about TSm disrupting the biggest memory makers. There's something frustrating with there's market moving headlines both ways. It just creates more confusion and volatility... Especially if something (like $NVDA CEO honeypot allegations) or the TSM report yesterday turns out untrue. $MU $MU NASDAQ Micron Technology Memory $742.04 $8.89 (+1.21%) Since mention (2026-06-05): -14.12% Memory producer with DRAM, NAND, and HBM exposure; often tracked as an AI memory cycle name. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $173.15 -$5.52 (-3.09%) Since mention (2026-06-05): -15.58% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. $TSM $TSM NYSE TSMC Semiconductor foundry $398.87 $10.25 (+2.64%) Since mention (2026-06-05): -3.93% World's largest chip foundry; manufactures leading-edge chips for Apple, NVIDIA, AMD, and others. Open on X",
-      "createdAt": "2026-11-07T16:01:11.210Z",
-      "url": "https://x.com/aleabitoreddit/status/2119097842363211968",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "sentiment": {
-        "score": 0,
-        "label": "neutral"
-      }
-    },
-    {
-      "tweetId": "2119097842363211968",
-      "ticker": "NVDA",
-      "text": "Serenity @aleabitoreddit 2026-11-08 00:01 A $TSM Spokesperson has reportedly denied exploring 3D DRAM per Tom's Hardware. After a report yesterday from The Information stated TSMC's production plans were from $NVDA's request. The implications would have put TSMC in competition with $MU, SK Hynix, and Samsung and set off narratives about TSm disrupting the biggest memory makers. There's something frustrating with there's market moving headlines both ways. It just creates more confusion and volatility... Especially if something (like $NVDA CEO honeypot allegations) or the TSM report yesterday turns out untrue. $MU $MU NASDAQ Micron Technology Memory $742.04 $8.89 (+1.21%) Since mention (2026-06-05): -14.12% Memory producer with DRAM, NAND, and HBM exposure; often tracked as an AI memory cycle name. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $173.15 -$5.52 (-3.09%) Since mention (2026-06-05): -15.58% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. $TSM $TSM NYSE TSMC Semiconductor foundry $398.87 $10.25 (+2.64%) Since mention (2026-06-05): -3.93% World's largest chip foundry; manufactures leading-edge chips for Apple, NVIDIA, AMD, and others. Open on X",
-      "createdAt": "2026-11-07T16:01:11.210Z",
-      "url": "https://x.com/aleabitoreddit/status/2119097842363211968",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "sentiment": {
-        "score": 0,
-        "label": "neutral"
-      }
-    },
-    {
-      "tweetId": "2119097842363211968",
-      "ticker": "TSM",
-      "text": "Serenity @aleabitoreddit 2026-11-08 00:01 A $TSM Spokesperson has reportedly denied exploring 3D DRAM per Tom's Hardware. After a report yesterday from The Information stated TSMC's production plans were from $NVDA's request. The implications would have put TSMC in competition with $MU, SK Hynix, and Samsung and set off narratives about TSm disrupting the biggest memory makers. There's something frustrating with there's market moving headlines both ways. It just creates more confusion and volatility... Especially if something (like $NVDA CEO honeypot allegations) or the TSM report yesterday turns out untrue. $MU $MU NASDAQ Micron Technology Memory $742.04 $8.89 (+1.21%) Since mention (2026-06-05): -14.12% Memory producer with DRAM, NAND, and HBM exposure; often tracked as an AI memory cycle name. $NVDA $NVDA NASDAQ NVIDIA Semiconductors $173.15 -$5.52 (-3.09%) Since mention (2026-06-05): -15.58% Dominant AI accelerator designer; GPU and datacenter platform leader driving AI infrastructure buildout. $TSM $TSM NYSE TSMC Semiconductor foundry $398.87 $10.25 (+2.64%) Since mention (2026-06-05): -3.93% World's largest chip foundry; manufactures leading-edge chips for Apple, NVIDIA, AMD, and others. Open on X",
-      "createdAt": "2026-11-07T16:01:11.210Z",
-      "url": "https://x.com/aleabitoreddit/status/2119097842363211968",
-      "stats": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "sentiment": {
-        "score": 0,
-        "label": "neutral"
-      }
     }
   ],
   "tickers": [
     {
       "ticker": "NVDA",
-      "count": 51,
-      "firstSeen": "2026-11-07T16:01:11.210Z",
+      "count": 49,
+      "firstSeen": "2026-11-09T03:28:19.600Z",
       "lastSeen": "2026-12-26T06:11:34.358Z",
-      "avgSentiment": 0.096,
+      "avgSentiment": 0.111,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 76.8,
+      "signalScore": 78.1,
       "signalBand": "constructive",
       "signalComponents": {
         "base": 12,
-        "frequency": 18,
+        "frequency": 17.9,
         "recency": 10,
         "persistence": 3.6,
         "engagement": 0,
         "conviction": 15,
         "themeFit": 15,
         "catalyst": 12,
-        "risk": 8.8
+        "risk": 7.4
       },
       "history": [
-        {
-          "date": "2026-11-07",
-          "count": 2,
-          "avgSentiment": -0.25
-        },
         {
           "date": "2026-11-09",
           "count": 3,
@@ -5090,21 +5136,21 @@
     },
     {
       "ticker": "SIVE",
-      "count": 16,
+      "count": 17,
       "firstSeen": "2026-11-11T14:25:55.557Z",
       "lastSeen": "2026-12-26T20:48:20.169Z",
-      "avgSentiment": 0.031,
+      "avgSentiment": 0.029,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 63.2,
+      "signalScore": 63.6,
       "signalBand": "mixed",
       "signalComponents": {
         "base": 12,
-        "frequency": 13,
+        "frequency": 13.2,
         "recency": 10,
         "persistence": 3.6,
         "engagement": 0,
-        "conviction": 9.2,
+        "conviction": 9.4,
         "themeFit": 15,
         "catalyst": 0.5,
         "risk": 0
@@ -5167,7 +5213,7 @@
         },
         {
           "date": "2026-12-26",
-          "count": 1,
+          "count": 2,
           "avgSentiment": 0
         }
       ]
@@ -5931,94 +5977,6 @@
       ]
     },
     {
-      "ticker": "MU",
-      "count": 5,
-      "firstSeen": "2026-11-07T16:01:11.210Z",
-      "lastSeen": "2026-12-18T09:46:38.751Z",
-      "avgSentiment": 0.3,
-      "sentimentLabel": "bullish",
-      "engagement": 0,
-      "signalScore": 52.5,
-      "signalBand": "mixed",
-      "signalComponents": {
-        "base": 12,
-        "frequency": 8.2,
-        "recency": 8,
-        "persistence": 3.5,
-        "engagement": 0,
-        "conviction": 0.8,
-        "themeFit": 15,
-        "catalyst": 6.5,
-        "risk": 1.4
-      },
-      "history": [
-        {
-          "date": "2026-11-07",
-          "count": 2,
-          "avgSentiment": 0.25
-        },
-        {
-          "date": "2026-11-13",
-          "count": 1,
-          "avgSentiment": 0.5
-        },
-        {
-          "date": "2026-12-01",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-12-18",
-          "count": 1,
-          "avgSentiment": 0.5
-        }
-      ]
-    },
-    {
-      "ticker": "TSM",
-      "count": 5,
-      "firstSeen": "2026-11-07T16:01:11.210Z",
-      "lastSeen": "2026-12-01T14:18:00.127Z",
-      "avgSentiment": 0,
-      "sentimentLabel": "neutral",
-      "engagement": 0,
-      "signalScore": 50.5,
-      "signalBand": "mixed",
-      "signalComponents": {
-        "base": 12,
-        "frequency": 8.2,
-        "recency": 8,
-        "persistence": 3.2,
-        "engagement": 0,
-        "conviction": 2.5,
-        "themeFit": 15,
-        "catalyst": 3,
-        "risk": 1.4
-      },
-      "history": [
-        {
-          "date": "2026-11-07",
-          "count": 1,
-          "avgSentiment": 0
-        },
-        {
-          "date": "2026-11-13",
-          "count": 2,
-          "avgSentiment": -0.25
-        },
-        {
-          "date": "2026-11-18",
-          "count": 1,
-          "avgSentiment": 0.5
-        },
-        {
-          "date": "2026-12-01",
-          "count": 1,
-          "avgSentiment": 0
-        }
-      ]
-    },
-    {
       "ticker": "AMD",
       "count": 4,
       "firstSeen": "2026-11-11T23:20:58.770Z",
@@ -6102,6 +6060,50 @@
       ]
     },
     {
+      "ticker": "MU",
+      "count": 4,
+      "firstSeen": "2026-11-07T17:11:34.254Z",
+      "lastSeen": "2026-12-18T09:46:38.751Z",
+      "avgSentiment": 0.375,
+      "sentimentLabel": "bullish",
+      "engagement": 0,
+      "signalScore": 52.9,
+      "signalBand": "mixed",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 7.4,
+        "recency": 8,
+        "persistence": 3.5,
+        "engagement": 0,
+        "conviction": 0.6,
+        "themeFit": 15,
+        "catalyst": 6.5,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-11-07",
+          "count": 1,
+          "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-11-13",
+          "count": 1,
+          "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "avgSentiment": 0
+        },
+        {
+          "date": "2026-12-18",
+          "count": 1,
+          "avgSentiment": 0.5
+        }
+      ]
+    },
+    {
       "ticker": "JBL",
       "count": 4,
       "firstSeen": "2026-11-13T13:06:31.851Z",
@@ -6146,6 +6148,45 @@
       ]
     },
     {
+      "ticker": "TSM",
+      "count": 4,
+      "firstSeen": "2026-11-13T16:42:56.988Z",
+      "lastSeen": "2026-12-01T14:18:00.127Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 50.8,
+      "signalBand": "mixed",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 7.4,
+        "recency": 8,
+        "persistence": 3.1,
+        "engagement": 0,
+        "conviction": 2.3,
+        "themeFit": 15,
+        "catalyst": 3,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-11-13",
+          "count": 2,
+          "avgSentiment": -0.25
+        },
+        {
+          "date": "2026-11-18",
+          "count": 1,
+          "avgSentiment": 0.5
+        },
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
       "ticker": "AAPL",
       "count": 4,
       "firstSeen": "2026-11-19T22:28:09.372Z",
@@ -6153,12 +6194,12 @@
       "avgSentiment": 0,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 29.5,
+      "signalScore": 26.5,
       "signalBand": "weak",
       "signalComponents": {
         "base": 12,
         "frequency": 7.4,
-        "recency": 8,
+        "recency": 5,
         "persistence": 1.5,
         "engagement": 0,
         "conviction": 0.6,
@@ -6187,12 +6228,12 @@
       "avgSentiment": 0.125,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 42.9,
+      "signalScore": 39.9,
       "signalBand": "weak",
       "signalComponents": {
         "base": 12,
         "frequency": 7.4,
-        "recency": 8,
+        "recency": 5,
         "persistence": 1.7,
         "engagement": 0,
         "conviction": 0.6,
@@ -6651,6 +6692,180 @@
         },
         {
           "date": "2026-12-01",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
+      "ticker": "XOM",
+      "count": 1,
+      "firstSeen": "2026-12-28T08:57:28.883Z",
+      "lastSeen": "2026-12-28T08:57:28.883Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 26.7,
+      "signalBand": "weak",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 3.2,
+        "recency": 10,
+        "persistence": 1.4,
+        "engagement": 0,
+        "conviction": 0.2,
+        "themeFit": 0,
+        "catalyst": 0,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
+      "ticker": "SEB",
+      "count": 1,
+      "firstSeen": "2026-12-28T08:57:28.883Z",
+      "lastSeen": "2026-12-28T08:57:28.883Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 26.7,
+      "signalBand": "weak",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 3.2,
+        "recency": 10,
+        "persistence": 1.4,
+        "engagement": 0,
+        "conviction": 0.2,
+        "themeFit": 0,
+        "catalyst": 0,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
+      "ticker": "S",
+      "count": 1,
+      "firstSeen": "2026-12-28T08:57:28.883Z",
+      "lastSeen": "2026-12-28T08:57:28.883Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 26.7,
+      "signalBand": "weak",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 3.2,
+        "recency": 10,
+        "persistence": 1.4,
+        "engagement": 0,
+        "conviction": 0.2,
+        "themeFit": 0,
+        "catalyst": 0,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
+      "ticker": "NCLH",
+      "count": 1,
+      "firstSeen": "2026-12-28T08:57:28.883Z",
+      "lastSeen": "2026-12-28T08:57:28.883Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 26.7,
+      "signalBand": "weak",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 3.2,
+        "recency": 10,
+        "persistence": 1.4,
+        "engagement": 0,
+        "conviction": 0.2,
+        "themeFit": 0,
+        "catalyst": 0,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
+      "ticker": "MTZ",
+      "count": 1,
+      "firstSeen": "2026-12-28T08:57:28.883Z",
+      "lastSeen": "2026-12-28T08:57:28.883Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 26.7,
+      "signalBand": "weak",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 3.2,
+        "recency": 10,
+        "persistence": 1.4,
+        "engagement": 0,
+        "conviction": 0.2,
+        "themeFit": 0,
+        "catalyst": 0,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "avgSentiment": 0
+        }
+      ]
+    },
+    {
+      "ticker": "CVX",
+      "count": 1,
+      "firstSeen": "2026-12-28T08:57:28.883Z",
+      "lastSeen": "2026-12-28T08:57:28.883Z",
+      "avgSentiment": 0,
+      "sentimentLabel": "neutral",
+      "engagement": 0,
+      "signalScore": 26.7,
+      "signalBand": "weak",
+      "signalComponents": {
+        "base": 12,
+        "frequency": 3.2,
+        "recency": 10,
+        "persistence": 1.4,
+        "engagement": 0,
+        "conviction": 0.2,
+        "themeFit": 0,
+        "catalyst": 0,
+        "risk": 0
+      },
+      "history": [
+        {
+          "date": "2026-12-28",
           "count": 1,
           "avgSentiment": 0
         }
@@ -7360,12 +7575,12 @@
       "avgSentiment": 0,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 24.7,
+      "signalScore": 21.7,
       "signalBand": "weak",
       "signalComponents": {
         "base": 12,
         "frequency": 3.2,
-        "recency": 8,
+        "recency": 5,
         "persistence": 1.4,
         "engagement": 0,
         "conviction": 0.2,
@@ -7389,12 +7604,12 @@
       "avgSentiment": 0,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 24.7,
+      "signalScore": 21.7,
       "signalBand": "weak",
       "signalComponents": {
         "base": 12,
         "frequency": 3.2,
-        "recency": 8,
+        "recency": 5,
         "persistence": 1.4,
         "engagement": 0,
         "conviction": 0.2,
@@ -7418,12 +7633,12 @@
       "avgSentiment": 0,
       "sentimentLabel": "neutral",
       "engagement": 0,
-      "signalScore": 24.7,
+      "signalScore": 21.7,
       "signalBand": "weak",
       "signalComponents": {
         "base": 12,
         "frequency": 3.2,
-        "recency": 8,
+        "recency": 5,
         "persistence": 1.4,
         "engagement": 0,
         "conviction": 0.2,
@@ -7905,23 +8120,23 @@
     }
   ],
   "digest": {
-    "date": "2026-12-26",
+    "date": "2026-12-28",
     "window": {
-      "from": "2026-12-20",
-      "to": "2026-12-26"
+      "from": "2026-12-22",
+      "to": "2026-12-28"
     },
-    "totalMentions": 33,
+    "totalMentions": 40,
     "topTickers": [
       {
         "ticker": "NVDA",
         "count": 5
       },
       {
-        "ticker": "STM",
-        "count": 2
+        "ticker": "SIVE",
+        "count": 3
       },
       {
-        "ticker": "SIVE",
+        "ticker": "STM",
         "count": 2
       },
       {
@@ -7935,6 +8150,12 @@
     ],
     "newTickers": [
       "QCOM",
+      "XOM",
+      "SEB",
+      "S",
+      "NCLH",
+      "MTZ",
+      "CVX",
       "MTX",
       "ASTS",
       "HIMS",
@@ -7953,68 +8174,22 @@
         "key": "2026-W45",
         "from": "2026-11-07",
         "to": "2026-11-08",
-        "posts": 37,
-        "mentions": 12,
-        "unclassified": 33,
+        "posts": 32,
+        "mentions": 8,
+        "unclassified": 31,
         "thin": false,
         "themes": [
           {
-            "id": "neocloud",
-            "title": "Neocloud / GPU cloud & HPC",
-            "posts": 2,
-            "share": 0.25,
-            "prevPosts": 0,
-            "deltaShare": 0,
-            "trend": "thin"
-          },
-          {
             "id": "memory",
             "title": "HBM / memory & storage",
-            "posts": 2,
-            "share": 0.25,
-            "prevPosts": 0,
-            "deltaShare": 0,
-            "trend": "thin"
-          },
-          {
-            "id": "semicap",
-            "title": "Semis, packaging & equipment",
-            "posts": 2,
-            "share": 0.25,
-            "prevPosts": 0,
-            "deltaShare": 0,
-            "trend": "thin"
-          },
-          {
-            "id": "policy",
-            "title": "Policy, export controls & tariffs",
-            "posts": 2,
-            "share": 0.25,
+            "posts": 1,
+            "share": 1,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
           }
         ],
         "topTickers": [
-          {
-            "ticker": "MU",
-            "count": 2,
-            "themes": [
-              "memory",
-              "neocloud",
-              "semicap"
-            ]
-          },
-          {
-            "ticker": "NVDA",
-            "count": 2,
-            "themes": [
-              "neocloud",
-              "semicap",
-              "policy",
-              "memory"
-            ]
-          },
           {
             "ticker": "VOYG",
             "count": 1,
@@ -8044,6 +8219,18 @@
             "ticker": "LMT",
             "count": 1,
             "themes": []
+          },
+          {
+            "ticker": "FLY",
+            "count": 1,
+            "themes": []
+          },
+          {
+            "ticker": "MU",
+            "count": 1,
+            "themes": [
+              "memory"
+            ]
           }
         ],
         "newTickers": []
@@ -8062,18 +8249,18 @@
             "title": "Neocloud / GPU cloud & HPC",
             "posts": 37,
             "share": 0.327,
-            "prevPosts": 2,
-            "deltaShare": 0.077,
-            "trend": "rising"
+            "prevPosts": 0,
+            "deltaShare": 0.327,
+            "trend": "new"
           },
           {
             "id": "semicap",
             "title": "Semis, packaging & equipment",
             "posts": 34,
             "share": 0.301,
-            "prevPosts": 2,
-            "deltaShare": 0.051,
-            "trend": "steady"
+            "prevPosts": 0,
+            "deltaShare": 0.301,
+            "trend": "new"
           },
           {
             "id": "networking",
@@ -8098,8 +8285,8 @@
             "title": "HBM / memory & storage",
             "posts": 7,
             "share": 0.062,
-            "prevPosts": 2,
-            "deltaShare": -0.188,
+            "prevPosts": 1,
+            "deltaShare": -0.938,
             "trend": "cooling"
           },
           {
@@ -8125,9 +8312,9 @@
             "title": "Policy, export controls & tariffs",
             "posts": 2,
             "share": 0.018,
-            "prevPosts": 2,
-            "deltaShare": -0.232,
-            "trend": "cooling"
+            "prevPosts": 0,
+            "deltaShare": 0.018,
+            "trend": "new"
           },
           {
             "id": "cooling",
@@ -8223,10 +8410,12 @@
           }
         ],
         "newTickers": [
+          "NVDA",
           "AXTI",
           "LITE",
           "NBIS",
           "AMD",
+          "TSM",
           "COHR",
           "SIVE"
         ]
@@ -8891,8 +9080,8 @@
         "key": "2026-W52",
         "from": "2026-12-22",
         "to": "2026-12-26",
-        "posts": 30,
-        "mentions": 33,
+        "posts": 31,
+        "mentions": 34,
         "unclassified": 16,
         "thin": false,
         "themes": [
@@ -8900,63 +9089,63 @@
             "id": "neocloud",
             "title": "Neocloud / GPU cloud & HPC",
             "posts": 10,
-            "share": 0.323,
+            "share": 0.294,
             "prevPosts": 1,
-            "deltaShare": 0.239,
+            "deltaShare": 0.211,
             "trend": "rising"
           },
           {
             "id": "semicap",
             "title": "Semis, packaging & equipment",
-            "posts": 8,
-            "share": 0.258,
+            "posts": 9,
+            "share": 0.265,
             "prevPosts": 2,
-            "deltaShare": 0.091,
+            "deltaShare": 0.098,
             "trend": "rising"
           },
           {
             "id": "optics",
             "title": "AI optical interconnect / CPO",
-            "posts": 5,
-            "share": 0.161,
+            "posts": 6,
+            "share": 0.176,
             "prevPosts": 3,
-            "deltaShare": -0.089,
+            "deltaShare": -0.074,
             "trend": "cooling"
           },
           {
             "id": "networking",
             "title": "AI networking / Ethernet",
-            "posts": 3,
-            "share": 0.097,
+            "posts": 4,
+            "share": 0.118,
             "prevPosts": 3,
-            "deltaShare": -0.153,
+            "deltaShare": -0.132,
             "trend": "cooling"
           },
           {
             "id": "robotics",
             "title": "Robotics / humanoids",
             "posts": 3,
-            "share": 0.097,
+            "share": 0.088,
             "prevPosts": 1,
-            "deltaShare": 0.013,
+            "deltaShare": 0.005,
             "trend": "steady"
           },
           {
             "id": "power",
             "title": "Data-center power & grid",
             "posts": 1,
-            "share": 0.032,
+            "share": 0.029,
             "prevPosts": 1,
-            "deltaShare": -0.051,
+            "deltaShare": -0.054,
             "trend": "steady"
           },
           {
             "id": "cooling",
             "title": "Liquid cooling / thermal",
             "posts": 1,
-            "share": 0.032,
+            "share": 0.029,
             "prevPosts": 0,
-            "deltaShare": 0.032,
+            "deltaShare": 0.029,
             "trend": "new"
           },
           {
@@ -8980,8 +9169,8 @@
             ]
           },
           {
-            "ticker": "STM",
-            "count": 2,
+            "ticker": "SIVE",
+            "count": 3,
             "themes": [
               "optics",
               "networking",
@@ -8989,7 +9178,7 @@
             ]
           },
           {
-            "ticker": "SIVE",
+            "ticker": "STM",
             "count": 2,
             "themes": [
               "optics",
@@ -9044,6 +9233,129 @@
           "MTX",
           "ASTS"
         ]
+      },
+      {
+        "key": "2026-W53",
+        "from": "2026-12-28",
+        "to": "2026-12-28",
+        "posts": 4,
+        "mentions": 6,
+        "unclassified": 3,
+        "thin": false,
+        "themes": [
+          {
+            "id": "policy",
+            "title": "Policy, export controls & tariffs",
+            "posts": 1,
+            "share": 1,
+            "prevPosts": 0,
+            "deltaShare": 1,
+            "trend": "new"
+          },
+          {
+            "id": "neocloud",
+            "title": "Neocloud / GPU cloud & HPC",
+            "posts": 0,
+            "share": 0,
+            "prevPosts": 10,
+            "deltaShare": -0.294,
+            "trend": "cooling"
+          },
+          {
+            "id": "optics",
+            "title": "AI optical interconnect / CPO",
+            "posts": 0,
+            "share": 0,
+            "prevPosts": 6,
+            "deltaShare": -0.176,
+            "trend": "cooling"
+          },
+          {
+            "id": "power",
+            "title": "Data-center power & grid",
+            "posts": 0,
+            "share": 0,
+            "prevPosts": 1,
+            "deltaShare": -0.029,
+            "trend": "steady"
+          },
+          {
+            "id": "cooling",
+            "title": "Liquid cooling / thermal",
+            "posts": 0,
+            "share": 0,
+            "prevPosts": 1,
+            "deltaShare": -0.029,
+            "trend": "steady"
+          },
+          {
+            "id": "networking",
+            "title": "AI networking / Ethernet",
+            "posts": 0,
+            "share": 0,
+            "prevPosts": 4,
+            "deltaShare": -0.118,
+            "trend": "cooling"
+          },
+          {
+            "id": "robotics",
+            "title": "Robotics / humanoids",
+            "posts": 0,
+            "share": 0,
+            "prevPosts": 3,
+            "deltaShare": -0.088,
+            "trend": "cooling"
+          },
+          {
+            "id": "semicap",
+            "title": "Semis, packaging & equipment",
+            "posts": 0,
+            "share": 0,
+            "prevPosts": 9,
+            "deltaShare": -0.265,
+            "trend": "cooling"
+          }
+        ],
+        "topTickers": [
+          {
+            "ticker": "XOM",
+            "count": 1,
+            "themes": []
+          },
+          {
+            "ticker": "SEB",
+            "count": 1,
+            "themes": []
+          },
+          {
+            "ticker": "S",
+            "count": 1,
+            "themes": []
+          },
+          {
+            "ticker": "NCLH",
+            "count": 1,
+            "themes": []
+          },
+          {
+            "ticker": "MTZ",
+            "count": 1,
+            "themes": []
+          },
+          {
+            "ticker": "CVX",
+            "count": 1,
+            "themes": []
+          }
+        ],
+        "newTickers": [
+          "XOM",
+          "SEB",
+          "S",
+          "NCLH",
+          "MTZ",
+          "CVX"
+        ]
       }
     ],
     "monthly": [
@@ -9051,15 +9363,15 @@
         "key": "2026-11",
         "from": "2026-11-07",
         "to": "2026-11-30",
-        "posts": 390,
-        "mentions": 202,
-        "unclassified": 278,
+        "posts": 385,
+        "mentions": 198,
+        "unclassified": 276,
         "thin": false,
         "themes": [
           {
             "id": "neocloud",
             "title": "Neocloud / GPU cloud & HPC",
-            "posts": 76,
+            "posts": 74,
             "share": 0.289,
             "prevPosts": 0,
             "deltaShare": 0,
@@ -9068,8 +9380,8 @@
           {
             "id": "semicap",
             "title": "Semis, packaging & equipment",
-            "posts": 62,
-            "share": 0.236,
+            "posts": 60,
+            "share": 0.234,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -9078,7 +9390,7 @@
             "id": "optics",
             "title": "AI optical interconnect / CPO",
             "posts": 43,
-            "share": 0.163,
+            "share": 0.168,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -9087,7 +9399,7 @@
             "id": "networking",
             "title": "AI networking / Ethernet",
             "posts": 40,
-            "share": 0.152,
+            "share": 0.156,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -9095,8 +9407,8 @@
           {
             "id": "memory",
             "title": "HBM / memory & storage",
-            "posts": 24,
-            "share": 0.091,
+            "posts": 23,
+            "share": 0.09,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -9104,8 +9416,8 @@
           {
             "id": "policy",
             "title": "Policy, export controls & tariffs",
-            "posts": 9,
-            "share": 0.034,
+            "posts": 7,
+            "share": 0.027,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -9114,7 +9426,7 @@
             "id": "power",
             "title": "Data-center power & grid",
             "posts": 5,
-            "share": 0.019,
+            "share": 0.02,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -9123,7 +9435,7 @@
             "id": "robotics",
             "title": "Robotics / humanoids",
             "posts": 3,
-            "share": 0.011,
+            "share": 0.012,
             "prevPosts": 0,
             "deltaShare": 0,
             "trend": "thin"
@@ -9141,7 +9453,7 @@
         "topTickers": [
           {
             "ticker": "NVDA",
-            "count": 43,
+            "count": 41,
             "themes": [
               "neocloud",
               "optics",
@@ -9235,64 +9547,73 @@
       {
         "key": "2026-12",
         "from": "2026-12-01",
-        "to": "2026-12-26",
-        "posts": 110,
-        "mentions": 89,
-        "unclassified": 67,
+        "to": "2026-12-28",
+        "posts": 115,
+        "mentions": 96,
+        "unclassified": 70,
         "thin": false,
         "themes": [
           {
             "id": "optics",
             "title": "AI optical interconnect / CPO",
-            "posts": 25,
-            "share": 0.24,
+            "posts": 26,
+            "share": 0.241,
             "prevPosts": 43,
-            "deltaShare": 0.077,
+            "deltaShare": 0.073,
             "trend": "rising"
           },
           {
             "id": "neocloud",
             "title": "Neocloud / GPU cloud & HPC",
             "posts": 24,
-            "share": 0.231,
-            "prevPosts": 76,
-            "deltaShare": -0.058,
-            "trend": "steady"
+            "share": 0.222,
+            "prevPosts": 74,
+            "deltaShare": -0.067,
+            "trend": "cooling"
           },
           {
             "id": "semicap",
             "title": "Semis, packaging & equipment",
-            "posts": 20,
-            "share": 0.192,
-            "prevPosts": 62,
-            "deltaShare": -0.043,
+            "posts": 21,
+            "share": 0.194,
+            "prevPosts": 60,
+            "deltaShare": -0.04,
             "trend": "steady"
           },
           {
             "id": "networking",
             "title": "AI networking / Ethernet",
-            "posts": 18,
-            "share": 0.173,
+            "posts": 19,
+            "share": 0.176,
             "prevPosts": 40,
-            "deltaShare": 0.021,
+            "deltaShare": 0.02,
             "trend": "steady"
           },
           {
             "id": "power",
             "title": "Data-center power & grid",
             "posts": 7,
-            "share": 0.067,
+            "share": 0.065,
             "prevPosts": 5,
-            "deltaShare": 0.048,
+            "deltaShare": 0.045,
             "trend": "steady"
           },
           {
             "id": "robotics",
             "title": "Robotics / humanoids",
             "posts": 4,
-            "share": 0.038,
+            "share": 0.037,
             "prevPosts": 3,
-            "deltaShare": 0.027,
+            "deltaShare": 0.025,
+            "trend": "steady"
+          },
+          {
+            "id": "policy",
+            "title": "Policy, export controls & tariffs",
+            "posts": 3,
+            "share": 0.028,
+            "prevPosts": 7,
+            "deltaShare": 0,
             "trend": "steady"
           },
           {
@@ -9300,8 +9621,8 @@
             "title": "HBM / memory & storage",
             "posts": 2,
             "share": 0.019,
-            "prevPosts": 24,
-            "deltaShare": -0.072,
+            "prevPosts": 23,
+            "deltaShare": -0.071,
             "trend": "cooling"
           },
           {
@@ -9312,18 +9633,20 @@
             "prevPosts": 1,
             "deltaShare": 0.015,
             "trend": "steady"
-          },
-          {
-            "id": "policy",
-            "title": "Policy, export controls & tariffs",
-            "posts": 2,
-            "share": 0.019,
-            "prevPosts": 9,
-            "deltaShare": -0.015,
-            "trend": "steady"
           }
         ],
         "topTickers": [
+          {
+            "ticker": "SIVE",
+            "count": 8,
+            "themes": [
+              "optics",
+              "networking",
+              "semicap",
+              "neocloud",
+              "power"
+            ]
+          },
           {
             "ticker": "NVDA",
             "count": 8,
@@ -9334,17 +9657,6 @@
               "optics",
               "cooling",
               "networking"
-            ]
-          },
-          {
-            "ticker": "SIVE",
-            "count": 7,
-            "themes": [
-              "optics",
-              "networking",
-              "semicap",
-              "neocloud",
-              "power"
             ]
           },
           {
