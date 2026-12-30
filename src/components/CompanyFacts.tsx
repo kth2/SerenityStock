@@ -51,7 +51,7 @@ export function ReportedFigures({ ticker }: { ticker: string }) {
   if (g?.grossMargin)
     rows.push({ k: "gm", label: tx("毛利率", "Gross margin"), value: `${g.grossMargin.value}%`, note: g.grossMargin.prior != null ? tx(`去年同期 ${g.grossMargin.prior}%`, `${g.grossMargin.prior}% a year earlier`) : "", end: g.grossMargin.end });
   if (g?.shares?.yoy != null)
-    rows.push({ k: "sh", label: <Term id="dilution">{tx("股本变化", "Share count")}</Term>, value: signed(g.shares.yoy), note: tx("比去年同期", "on a year earlier"), end: g.shares.end });
+    rows.push({ k: "sh", label: <Term id="dilution">{tx("稀释后股数", "Diluted shares")}</Term>, value: signed(g.shares.yoy), note: tx("比去年同期", "on a year earlier"), end: g.shares.end });
   if (g?.rpo)
     rows.push({ k: "rpo", label: <Term id="backlog">{tx("已签约、待交付", "Contracted, not yet delivered")}</Term>, value: money(g.rpo.value, g.currency, zh), note: g.rpo.yoy != null ? tx(`比去年同期 ${signed(g.rpo.yoy)}`, `${signed(g.rpo.yoy)} on a year earlier`) : "", end: g.rpo.end });
   if (g?.capex)

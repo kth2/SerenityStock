@@ -41,5 +41,21 @@ ok("url drops dashes and leading zeros", filingUrl("0000123", "0001-26-000009", 
   ok("stale facts are dropped", keyFigures(facts, "2028-12-30").revenue === null);
   ok("empty facts are safe", keyFigures({ facts: {} }, "2026-12-30").revenue === null);
 }
+{
+  const f = (start, end, val, filed = "2026-11-05") => ({ start, end, val, filed });
+  const g = (o, gaap = "us-gaap") => ({ facts: { [gaap]: o } });
+  const part = g({
+    RevenueFromContractWithCustomerExcludingAssessedTax: { units: { USD: [f("2026-07-01", "2026-09-30", 200), f("2025-07-01", "2025-09-30", 7)] } },
+    Revenues: { units: { USD: [f("2026-07-01", "2026-09-30", 300), f("2025-07-01", "2025-09-30", 240)] } } });
+  ok("total revenue beats one line of business", keyFigures(part, "2026-12-30").revenue.yoy === 25, keyFigures(part, "2026-12-30").revenue);
+  part.facts["us-gaap"].CostOfRevenue = { units: { USD: [f("2026-07-01", "2026-09-30", 100)] } };
+  ok("no margin from a partial cost", keyFigures(part, "2026-12-30").grossMargin === null);
+  const q4 = g({ Revenues: { units: { USD: [f("2025-10-01", "2026-09-30", 1000), f("2025-10-01", "2026-06-30", 650), f("2026-04-01", "2026-06-30", 250)] } } });
+  const r = keyFigures(q4, "2026-12-30").revenue;
+  ok("fourth quarter derived from the year", r.value === 350 && r.end === "2026-09-30" && r.span === "quarter", r);
+  ok("currency follows the filer", keyFigures(g({ Revenues: { units: { EUR: [f("2025-01-01", "2025-12-31", 30)] } } }), "2026-12-30").currency === "EUR");
+  const ipo = g({ Revenues: { units: { USD: [f("2026-07-01", "2026-09-30", 1)] } }, WeightedAverageNumberOfDilutedSharesOutstanding: { units: { shares: [f("2026-07-01", "2026-09-30", 400), f("2025-07-01", "2025-09-30", 100)] } } });
+  ok("a listing is not shown as dilution", keyFigures(ipo, "2026-12-30").shares.yoy === null);
+}
 console.log(`\n${pass} passed, ${fail} failed\n`);
 if (fail) process.exit(1);

@@ -72,10 +72,13 @@ const REVENUE = [
   "RevenueFromContractWithCustomerIncludingAssessedTax",
   "SalesRevenueNet",
   "Revenue", // IFRS
+  "RevenueFromContractsWithCustomers", // IFRS
 ];
 
 function series(facts, names, unit) {
-  // Companies switch tags over the years: use whichever reaches furthest.
+  // Companies switch tags over the years: use whichever reaches furthest. When
+  // several reach the same date, the narrower ones cover one line of business
+  // (a miner's AI revenue, say), so the largest latest value is the total.
   let best = null;
   for (const taxonomy of ["us-gaap", "ifrs-full"]) {
     for (const name of names) {
@@ -83,7 +86,8 @@ function series(facts, names, unit) {
       const list = units?.[unit];
       if (!list?.length) continue;
       const end = list.reduce((m, x) => (x.end > m ? x.end : m), "");
-      if (!best || end > best.end) best = { end, list };
+      const top = Math.max(...list.filter((x) => x.end === end).map((x) => x.val));
+      if (!best || end > best.end || (end === best.end && top > best.top)) best = { end, top, list };
     }
   }
   return best?.list ?? [];
@@ -111,6 +115,14 @@ function flow(facts, names, unit) {
   const all = series(facts, names, unit);
   const q = dedupe(all.filter(isQuarter), (x) => x.end);
   const y = dedupe(all.filter(isYear), (x) => x.end);
+  // The fourth quarter is never reported on its own: it is the year minus the
+  // first nine months.
+  const nine = dedupe(all.filter((x) => x.start && days(x.start, x.end) >= 260 && days(x.start, x.end) <= 285), (x) => x.start);
+  for (const yr of y) {
+    const n = nine.find((x) => x.start === yr.start);
+    if (n && unit !== "shares" && !q.some((x) => near(x.end, yr.end))) q.push({ start: addDays(n.end, 1), end: yr.end, val: yr.val - n.val, filed: yr.filed });
+  }
+  q.sort((a, b) => (a.end < b.end ? 1 : -1));
   const useQ = q[0] && (!y[0] || q[0].end >= addDays(y[0].end, -100));
   const list = useQ ? q : y;
   return { span: useQ ? "quarter" : "year", list };
@@ -118,7 +130,7 @@ function flow(facts, names, unit) {
 
 /** The key figures, each tied to the period it describes. */
 export function keyFigures(facts, today) {
-  const currency = facts?.facts?.["us-gaap"] ? "USD" : pickCurrency(facts);
+  const currency = pickCurrency(facts);
   const out = { currency, revenue: null, grossMargin: null, shares: null, rpo: null, capex: null };
 
   const rev = flow(facts, REVENUE, currency);
@@ -130,11 +142,20 @@ export function keyFigures(facts, today) {
 
     const gp = flow(facts, ["GrossProfit"], currency).list;
     const cost = flow(facts, ["CostOfRevenue", "CostOfGoodsAndServicesSold", "CostOfSales"], currency).list;
+    // A company that reports revenue in parts usually reports cost in parts too,
+    // and one part's cost against all revenue would overstate the margin.
+    const split = REVENUE.some((name) =>
+      ["us-gaap", "ifrs-full"].some((tx) =>
+        (facts?.facts?.[tx]?.[name]?.units?.[currency] ?? []).some(
+          (x) => x.start === r0.start && x.end === r0.end && x.val < r0.val * 0.98,
+        ),
+      ),
+    );
     const marginAt = (x) => {
       if (!x || !x.val) return null;
       const same = (y) => y.end === x.end && y.start === x.start;
       const g = gp.find(same);
-      const c = cost.find(same);
+      const c = split ? null : cost.find(same);
       const v = g ? g.val / x.val : c ? 1 - c.val / x.val : null;
       return v == null ? null : Number((v * 100).toFixed(1));
     };
@@ -155,7 +176,11 @@ export function keyFigures(facts, today) {
   const sh = diluted[0] && days(diluted[0].end, today) < 460 ? diluted : cover;
   if (sh[0] && days(sh[0].end, today) < 460) {
     const prior = yearAgo(sh, sh[0]) ?? sh.find((x) => near(addDays(sh[0].end, -365), x.end, 45));
-    out.shares = { value: sh[0].val, end: sh[0].end, yoy: prior ? pct(sh[0].val, prior.val) : null };
+    // A doubling is a listing, split or conversion, not dilution, and an old
+    // annual figure says nothing about today.
+    const yoy = prior ? pct(sh[0].val, prior.val) : null;
+    const usable = yoy != null && Math.abs(yoy) < 100 && days(sh[0].end, today) < 200;
+    out.shares = { value: sh[0].val, end: sh[0].end, yoy: usable ? yoy : null };
   }
 
   const rpo = point(["RevenueRemainingPerformanceObligation"], currency);
@@ -166,9 +191,18 @@ export function keyFigures(facts, today) {
   return out;
 }
 
+/** The currency of the newest revenue figure (ASML files in euros, TSMC in NT$). */
 function pickCurrency(facts) {
-  const units = facts?.facts?.["ifrs-full"]?.Revenue?.units;
-  return units ? Object.entries(units).sort((a, b) => b[1].length - a[1].length)[0][0] : "USD";
+  let best = null;
+  for (const taxonomy of ["us-gaap", "ifrs-full"]) {
+    for (const name of REVENUE) {
+      for (const [unit, list] of Object.entries(facts?.facts?.[taxonomy]?.[name]?.units ?? {})) {
+        const end = list.reduce((m, x) => (x.end > m ? x.end : m), "");
+        if (!best || end > best.end || (end === best.end && list.length > best.n)) best = { unit, end, n: list.length };
+      }
+    }
+  }
+  return best?.unit ?? "USD";
 }
 
 export function summarize({ ticker, cik, submissions, facts, today }) {
