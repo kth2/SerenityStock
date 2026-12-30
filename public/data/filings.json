@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T06:52:48.887Z",
+ "updatedAt": "2026-12-30T06:55:39.282Z",
  "companies": {
   "VRT": {
    "ticker": "VRT",
@@ -915,11 +915,7 @@
      "span": "quarter",
      "yoy": -5
     },
-    "grossMargin": {
-     "value": 79.8,
-     "end": "2026-09-30",
-     "prior": 66.3
-    },
+    "grossMargin": null,
     "shares": {
      "value": 398557846,
      "end": "2026-09-30",
@@ -964,11 +960,7 @@
      "span": "quarter",
      "yoy": 322.4
     },
-    "grossMargin": {
-     "value": 28.1,
-     "end": "2026-08-31",
-     "prior": 27.3
-    },
+    "grossMargin": null,
     "shares": {
      "value": 291557618,
      "end": "2026-08-31",
