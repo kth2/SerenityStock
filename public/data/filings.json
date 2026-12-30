@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T06:49:55.179Z",
+ "updatedAt": "2026-12-30T06:52:48.887Z",
  "companies": {
   "VRT": {
    "ticker": "VRT",
@@ -67,15 +67,15 @@
    "figures": {
     "currency": "USD",
     "revenue": {
-     "value": 311740000,
-     "end": "2026-06-30",
+     "value": 396707000,
+     "end": "2026-09-30",
      "span": "quarter",
-     "yoy": 8.9
+     "yoy": 33.1
     },
     "grossMargin": {
-     "value": 30.6,
-     "end": "2026-06-30",
-     "prior": 30.7
+     "value": 34.9,
+     "end": "2026-09-30",
+     "prior": 31.4
     },
     "shares": {
      "value": 36604000,
@@ -529,7 +529,7 @@
     "shares": {
      "value": 49970,
      "end": "2025-12-31",
-     "yoy": 1.2
+     "yoy": null
     },
     "rpo": null,
     "capex": {
@@ -561,15 +561,15 @@
    "figures": {
     "currency": "USD",
     "revenue": {
-     "value": 29591000000,
-     "end": "2026-08-02",
+     "value": 35442000000,
+     "end": "2026-11-01",
      "span": "quarter",
-     "yoy": 85.5
+     "yoy": 96.7
     },
     "grossMargin": {
-     "value": 69.1,
-     "end": "2026-08-02",
-     "prior": 67.1
+     "value": 67.7,
+     "end": "2026-11-01",
+     "prior": 68
     },
     "shares": {
      "value": 4887000000,
@@ -793,7 +793,7 @@
     "shares": {
      "value": 25932524521,
      "end": "2025-12-31",
-     "yoy": 0
+     "yoy": null
     },
     "rpo": null,
     "capex": null
@@ -814,16 +814,29 @@
    "lastResults": null,
    "nextResults": null,
    "figures": {
-    "currency": "USD",
-    "revenue": null,
-    "grossMargin": null,
+    "currency": "EUR",
+    "revenue": {
+     "value": 32667300000,
+     "end": "2025-12-31",
+     "span": "year",
+     "yoy": 15.6
+    },
+    "grossMargin": {
+     "value": 52.8,
+     "end": "2025-12-31",
+     "prior": 51.3
+    },
     "shares": {
      "value": 388900000,
      "end": "2025-12-31",
-     "yoy": -1.2
+     "yoy": null
     },
     "rpo": null,
-    "capex": null
+    "capex": {
+     "value": 1573600000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
    },
    "checked": "2026-12-30"
   },
@@ -897,15 +910,15 @@
    "figures": {
     "currency": "USD",
     "revenue": {
-     "value": 200000000,
+     "value": 228000000,
      "end": "2026-09-30",
      "span": "quarter",
-     "yoy": 2757.1
+     "yoy": -5
     },
     "grossMargin": {
-     "value": 77,
+     "value": 79.8,
      "end": "2026-09-30",
-     "prior": -1057.1
+     "prior": 66.3
     },
     "shares": {
      "value": 398557846,
@@ -946,13 +959,13 @@
    "figures": {
     "currency": "USD",
     "revenue": {
-     "value": 262755000,
+     "value": 341875000,
      "end": "2026-08-31",
      "span": "quarter",
-     "yoy": 224.7
+     "yoy": 322.4
     },
     "grossMargin": {
-     "value": 6.5,
+     "value": 28.1,
      "end": "2026-08-31",
      "prior": 27.3
     },
@@ -1236,7 +1249,7 @@
     "shares": {
      "value": 12475000000,
      "end": "2026-09-30",
-     "yoy": 324.2
+     "yoy": null
     },
     "rpo": {
      "value": 62959000000,
@@ -1313,15 +1326,15 @@
    "figures": {
     "currency": "USD",
     "revenue": {
-     "value": 342237000,
-     "end": "2026-07-03",
+     "value": 424819000,
+     "end": "2026-10-02",
      "span": "quarter",
-     "yoy": 35.8
+     "yoy": 62.7
     },
     "grossMargin": {
-     "value": 58.3,
-     "end": "2026-07-03",
-     "prior": 55.3
+     "value": 59.9,
+     "end": "2026-10-02",
+     "prior": 54.5
     },
     "shares": {
      "value": 78409000,
@@ -1546,7 +1559,7 @@
     "shares": {
      "value": 247679946,
      "end": "2025-12-31",
-     "yoy": -11.9
+     "yoy": null
     },
     "rpo": null,
     "capex": {
