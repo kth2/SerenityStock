@@ -1,256 +1,161 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { ChevronDown, Microscope, Search } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
-import { ApiAnalysisView, StructuredAnalysis } from "@/components/AnalysisPanel";
-import { TickerSparkline } from "@/components/Charts";
-import { PriceChip, SignalBadge } from "@/components/Signals";
-import { runSerenityAnalysis, isCurated } from "@/lib/serenity/engine";
+import { Skeleton } from "@/components/ui/skeleton";
+import { PriceChip, SentimentBadge, SignalBadge } from "@/components/Signals";
+import { Term } from "@/components/Term";
+import { isCurated } from "@/lib/serenity/engine";
+import { constraintOf } from "@/lib/serenity/localize";
 import { useI18n } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
-import type { AnalysesData, MentionsData, QuotesData, SerenityAnalysis, TickerAggregate } from "@/types";
+import type { MentionsData, QuotesData } from "@/types";
 
-function sentimentVariant(label: string): "bullish" | "bearish" | "secondary" {
-  return label === "bullish" ? "bullish" : label === "bearish" ? "bearish" : "secondary";
-}
+const Sparkline = lazy(() => import("@/components/Charts").then((m) => ({ default: m.TickerSparkline })));
 
 type SortKey = "signal" | "mentions";
+const PAGE = 20;
 
 interface TickerTableProps {
   data: MentionsData;
-  analyses: AnalysesData | null;
   quotes: QuotesData | null;
   selected: string | null;
   onSelect: (ticker: string | null) => void;
+  onAnalyze: (ticker: string) => void;
 }
 
-export function TickerTable({ data, analyses, quotes, selected, onSelect }: TickerTableProps) {
-  const { t: tr } = useI18n();
+export function TickerTable({ data, quotes, selected, onSelect, onAnalyze }: TickerTableProps) {
+  const { t, tx, lang } = useI18n();
   const [query, setQuery] = useState("");
   const [sortBy, setSortBy] = useState<SortKey>("signal");
-  const [analysisFor, setAnalysisFor] = useState<Record<string, SerenityAnalysis>>({});
-  const [analyzing, setAnalyzing] = useState<string | null>(null);
-  const containerRef = useRef<HTMLDivElement>(null);
+  const [limit, setLimit] = useState(PAGE);
+  const listRef = useRef<HTMLUListElement>(null);
 
   const filtered = useMemo(() => {
     const q = query.trim().toUpperCase().replace(/^\$/, "");
-    const base = q ? data.tickers.filter((t) => t.ticker.includes(q)) : data.tickers;
-    const sorted = [...base];
-    if (sortBy === "signal") {
-      sorted.sort((a, b) => (b.signalScore ?? -1) - (a.signalScore ?? -1) || b.count - a.count);
-    } else {
-      sorted.sort((a, b) => b.count - a.count);
-    }
-    return sorted;
+    const base = q ? data.tickers.filter((x) => x.ticker.includes(q)) : [...data.tickers];
+    return base.sort((a, b) =>
+      sortBy === "signal" ? (b.signalScore ?? -1) - (a.signalScore ?? -1) || b.count - a.count : b.count - a.count,
+    );
   }, [data, query, sortBy]);
 
-  // Scroll the externally-selected ticker into view (dashboard → table jumps).
+  // Make sure a ticker opened from elsewhere is on the page, then bring it into view.
+  const at = selected ? filtered.findIndex((x) => x.ticker === selected) : -1;
+  const shown = filtered.slice(0, Math.max(limit, at + 1));
   useEffect(() => {
-    if (selected && containerRef.current) {
-      const el = containerRef.current.querySelector(`[data-ticker="${selected}"]`);
-      el?.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
+    if (!selected) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    listRef.current
+      ?.querySelector(`[data-ticker="${selected}"]`)
+      ?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest" });
   }, [selected]);
 
-  function analyze(ticker: string, agg: TickerAggregate) {
-    // Brief delay so the "running the workflow" state is perceivable — the
-    // simulated engine itself is synchronous.
-    setAnalyzing(ticker);
-    window.setTimeout(() => {
-      setAnalysisFor((prev) => ({ ...prev, [ticker]: runSerenityAnalysis(ticker, agg) }));
-      setAnalyzing(null);
-    }, 450);
-  }
-
   return (
-    <Card ref={containerRef as React.RefObject<HTMLDivElement>}>
-      <CardHeader>
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <CardTitle>Ticker tracker</CardTitle>
-            <CardDescription>
-              {data.tickers.length} tickers · tap a row for history &amp; deep analysis
-            </CardDescription>
-          </div>
-          <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto">
-            {/* Sort toggle */}
-            <div className="inline-flex overflow-hidden rounded-lg border border-border/70 text-xs">
-              <span className="px-2 py-1.5 text-muted-foreground">{tr("sort.label")}</span>
-              {(["signal", "mentions"] as SortKey[]).map((k) => (
-                <button
-                  key={k}
-                  onClick={() => setSortBy(k)}
-                  className={cn(
-                    "px-2.5 py-1.5 font-medium transition-colors",
-                    sortBy === k
-                      ? "bg-primary/15 text-foreground"
-                      : "text-muted-foreground hover:text-foreground",
-                  )}
-                >
-                  {k === "signal" ? tr("sort.signal") : tr("sort.mentions")}
-                </button>
-              ))}
-            </div>
-            <div className="relative w-full sm:w-52">
-              <Search className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-              <Input
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search ticker…"
-                className="pl-8"
-                aria-label="Search tickers"
-              />
-            </div>
-          </div>
-        </div>
-      </CardHeader>
-      <CardContent className="space-y-2">
-        {/* Column header */}
-        <div className="hidden grid-cols-[1fr_3.5rem_4rem_6rem_4rem_2rem] gap-2 px-3 text-xs font-medium uppercase tracking-wide text-muted-foreground sm:grid">
-          <span>Ticker</span>
-          <span className="text-right">{tr("col.signal")}</span>
-          <span className="text-right">{tr("sort.mentions")}</span>
-          <span className="text-right">Sentiment</span>
-          <span className="text-right">Last seen</span>
-          <span />
-        </div>
+    <div>
+      <h2 className="text-[22px] font-semibold leading-snug tracking-tight">{tx("被提到的公司", "Companies being discussed")}</h2>
+      <p className="mb-4 mt-1 text-[15px] leading-relaxed text-muted-foreground">
+        {tx(`共 ${data.tickers.length} 家。彩色数字是`, `${data.tickers.length} in all. The coloured number is `)}
+        <Term id="signal">{tx("关注度", "attention")}</Term>
+        {tx("，代表声量，不代表好坏。", ": how loud, not how good.")}
+      </p>
 
-        {filtered.map((t) => {
-          const open = selected === t.ticker;
-          const api = analyses?.analyses?.[t.ticker];
-          const local = analysisFor[t.ticker];
-          return (
-            <div
-              key={t.ticker}
-              data-ticker={t.ticker}
-              className={cn(
-                "overflow-hidden rounded-lg border transition-colors",
-                open ? "border-primary/40 bg-background/60" : "border-border/60 bg-background/30",
-              )}
+      <div className="mb-4 flex flex-col gap-3 sm:flex-row">
+        <div className="relative flex-1">
+          <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+          <Input
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={tx("搜索股票代码", "Search tickers")}
+            aria-label={tx("搜索股票代码", "Search tickers")}
+            className="pl-9"
+          />
+        </div>
+        <div className="grid grid-cols-2 rounded-lg bg-muted/60 p-1 text-sm" role="group" aria-label={t("sort.label")}>
+          {(["signal", "mentions"] as SortKey[]).map((k) => (
+            <button
+              key={k}
+              onClick={() => setSortBy(k)}
+              aria-pressed={sortBy === k}
+              className={cn("min-h-9 rounded-md px-4 font-medium", sortBy === k ? "bg-background text-foreground" : "text-muted-foreground")}
             >
-              <button
-                onClick={() => onSelect(open ? null : t.ticker)}
-                className="grid w-full grid-cols-[1fr_auto] items-center gap-2 px-3 py-2.5 text-left hover:bg-muted/30 sm:grid-cols-[1fr_3.5rem_4rem_6rem_4rem_2rem]"
-                aria-expanded={open}
-              >
-                <span className="flex min-w-0 flex-wrap items-center gap-2">
-                  <span className="font-semibold text-accent">${t.ticker}</span>
-                  <PriceChip quote={quotes?.quotes?.[t.ticker]} />
-                  {isCurated(t.ticker) && (
-                    <Badge variant="secondary" className="hidden sm:inline-flex">
-                      in knowledge base
-                    </Badge>
-                  )}
-                </span>
-                <span className="hidden justify-end sm:flex">
-                  <SignalBadge score={t.signalScore} band={t.signalBand} />
-                </span>
-                <span className="hidden text-right text-sm tabular-nums sm:block">
-                  {t.count}
-                </span>
-                <span className="hidden text-right sm:block">
-                  <Badge variant={sentimentVariant(t.sentimentLabel)}>
-                    {t.sentimentLabel} {t.avgSentiment > 0 ? "+" : ""}
-                    {t.avgSentiment.toFixed(2)}
-                  </Badge>
-                </span>
-                <span className="hidden text-right text-xs text-muted-foreground sm:block">
-                  {t.lastSeen.slice(5, 10)}
-                </span>
-                <span className="flex items-center justify-end gap-2 sm:justify-center">
-                  <span className="flex items-center gap-1.5 text-xs tabular-nums text-muted-foreground sm:hidden">
-                    <SignalBadge score={t.signalScore} band={t.signalBand} />
-                    {t.count}×
+              {k === "signal" ? tx("按关注度", "By attention") : tx("按次数", "By mentions")}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <ul ref={listRef} className="space-y-2">
+        {shown.map((x) => {
+          const open = selected === x.ticker;
+          const line = constraintOf(x.ticker, lang);
+          const posts = open ? data.mentions.filter((m) => m.ticker === x.ticker).slice(0, 3) : [];
+          return (
+            <li key={x.ticker} data-ticker={x.ticker} className={cn("overflow-hidden rounded-xl border bg-card", open ? "border-accent/60" : "border-border")}>
+              <button onClick={() => onSelect(open ? null : x.ticker)} aria-expanded={open} className="flex min-h-14 w-full items-center gap-3 px-4 py-3 text-left">
+                <span className="min-w-0 flex-1">
+                  <span className="flex flex-wrap items-center gap-2">
+                    <span className="font-semibold">${x.ticker}</span>
+                    <PriceChip quote={quotes?.quotes?.[x.ticker]} />
+                    {isCurated(x.ticker) && <Badge variant="secondary">{tx("已研究", "researched")}</Badge>}
                   </span>
-                  <ChevronDown
-                    className={cn(
-                      "h-4 w-4 text-muted-foreground transition-transform",
-                      open && "rotate-180",
-                    )}
-                  />
+                  <span className="mt-0.5 block text-[13px] text-muted-foreground">
+                    {tx(`提到 ${x.count} 次，最近 ${x.lastSeen.slice(5, 10)}`, `${x.count} mentions, last ${x.lastSeen.slice(5, 10)}`)}
+                  </span>
                 </span>
+                <SignalBadge score={x.signalScore} band={x.signalBand} />
+                <ChevronDown className={cn("h-4 w-4 shrink-0 text-muted-foreground transition-transform", open && "rotate-180")} />
               </button>
 
               {open && (
-                <div className="space-y-4 border-t border-border/60 p-3 sm:p-4">
-                  {/* Signal + live price summary */}
-                  <div className="flex flex-wrap items-center gap-3 rounded-lg border border-border/60 bg-background/40 px-3 py-2">
-                    <span className="flex items-center gap-1.5 text-xs text-muted-foreground">
-                      {tr("signal.full")}:
-                      <SignalBadge score={t.signalScore} band={t.signalBand} showBand />
-                    </span>
-                    {quotes?.quotes?.[t.ticker] && (
-                      <span className="flex items-center gap-1.5 text-xs text-muted-foreground">
-                        {tr("col.price")}:
-                        <PriceChip quote={quotes.quotes[t.ticker]} />
-                      </span>
-                    )}
-                  </div>
-
+                <div className="space-y-5 border-t border-border/70 p-4">
+                  {line && <p className="text-[15px] leading-relaxed">{line}</p>}
+                  <Button className="h-11 w-full gap-2 sm:w-auto" onClick={() => onAnalyze(x.ticker)}>
+                    <Microscope className="h-4 w-4" />
+                    {isCurated(x.ticker) ? tx("看完整拆解", "See the full breakdown") : tx("开始研究它", "Start researching it")}
+                  </Button>
                   <div>
-                    <h4 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-                      Mention &amp; sentiment history
+                    <h4 className="mb-2 flex items-center gap-2 text-sm font-semibold">
+                      {tx("什么时候被提到", "When it was mentioned")}
+                      <SentimentBadge label={x.sentimentLabel} />
                     </h4>
-                    <TickerSparkline history={t.history} />
+                    <Suspense fallback={<Skeleton className="h-[120px]" />}>
+                      <Sparkline history={x.history} />
+                    </Suspense>
                   </div>
-
                   <div>
-                    <h4 className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-                      Recent mentions
-                    </h4>
-                    <ul className="space-y-2">
-                      {data.mentions
-                        .filter((m) => m.ticker === t.ticker)
-                        .slice(0, 3)
-                        .map((m) => (
-                          <li key={m.tweetId} className="text-sm text-foreground/85">
-                            <span className="mr-2 text-xs text-muted-foreground">
-                              {m.createdAt.slice(5, 10)}
-                            </span>
-                            {m.text.length > 180 ? `${m.text.slice(0, 180)}…` : m.text}
-                          </li>
-                        ))}
+                    <h4 className="mb-2 text-sm font-semibold">{tx("最近几条帖子", "Recent posts")}</h4>
+                    <ul className="space-y-3">
+                      {posts.map((m) => (
+                        <li key={m.tweetId} className="text-sm leading-relaxed text-foreground/85">
+                          <a href={m.url} target="_blank" rel="noreferrer noopener" className="mr-2 text-[13px] text-accent hover:underline">
+                            {m.createdAt.slice(5, 10)}
+                          </a>
+                          <span className="break-words">{m.text.length > 180 ? `${m.text.slice(0, 180)}…` : m.text}</span>
+                        </li>
+                      ))}
                     </ul>
                   </div>
-
-                  {/* Deep analysis */}
-                  {api ? (
-                    <ApiAnalysisView analysis={api} />
-                  ) : local ? (
-                    <StructuredAnalysis analysis={local} />
-                  ) : (
-                    <div className="rounded-lg border border-dashed border-border p-4 text-center">
-                      <p className="mb-3 text-sm text-muted-foreground">
-                        Run the Serenity Skill research workflow: value-chain
-                        breakdown, scarce-layer ranking, graded evidence, risks,
-                        and a bottleneck scorecard.
-                      </p>
-                      <Button
-                        onClick={() => analyze(t.ticker, t)}
-                        disabled={analyzing === t.ticker}
-                        className="gap-2"
-                      >
-                        <Microscope className="h-4 w-4" />
-                        {analyzing === t.ticker
-                          ? "Running skill workflow…"
-                          : "Deep Analyze with Serenity Skill"}
-                      </Button>
-                    </div>
-                  )}
                 </div>
               )}
-            </div>
+            </li>
           );
         })}
+      </ul>
 
-        {filtered.length === 0 && (
-          <p className="py-8 text-center text-sm text-muted-foreground">
-            No tickers match “{query}”.
-          </p>
-        )}
-      </CardContent>
-    </Card>
+      {shown.length < filtered.length && (
+        <Button variant="outline" className="mt-4 h-11 w-full" onClick={() => setLimit((n) => n + PAGE)}>
+          {tx(`再看 ${Math.min(PAGE, filtered.length - shown.length)} 家`, `Show ${Math.min(PAGE, filtered.length - shown.length)} more`)}
+        </Button>
+      )}
+      {filtered.length === 0 && (
+        <div className="py-8 text-center">
+          <p className="mb-3 text-[15px] text-muted-foreground">{tx(`最近没有人提到“${query}”。`, `Nobody has mentioned “${query}” lately.`)}</p>
+          <Button variant="outline" className="h-11" onClick={() => onAnalyze(query)}>
+            {tx("仍然去分析它", "Analyze it anyway")}
+          </Button>
+        </div>
+      )}
+    </div>
   );
 }

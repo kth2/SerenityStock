@@ -14,6 +14,8 @@
 // - Posts matching nothing land in "unclassified" instead of being forced into
 //   a bucket.
 
+import { keywordRegex } from "./text.mjs";
+
 /** Theme ids/titles mirror src/lib/serenity/themes.ts; keywords are tuned for
  *  post prose rather than search queries. */
 export const THEMES = [
@@ -79,16 +81,17 @@ export const THEMES = [
   },
 ];
 
+const THEME_MATCHERS = THEMES.map((t) => ({
+  id: t.id,
+  res: t.keywords.map((k) => keywordRegex(k)),
+}));
+
 const MIN_SAMPLE = 4; // below this a period is too thin for a trend verdict
 
 /** Which themes does one post touch? Returns theme ids (possibly empty). */
 export function classifyPost(text) {
-  const lower = (text || "").toLowerCase();
-  const hits = [];
-  for (const theme of THEMES) {
-    if (theme.keywords.some((k) => lower.includes(k))) hits.push(theme.id);
-  }
-  return hits;
+  const s = text || "";
+  return THEME_MATCHERS.filter((t) => t.res.some((re) => re.test(s))).map((t) => t.id);
 }
 
 /** ISO week key like "2026-W35". */
@@ -180,7 +183,11 @@ function buildPeriods(mentions, posts, keyOf) {
       // Only judge a trend when both periods carry enough posts to mean
       // something; otherwise say so rather than inventing a direction.
       let trend = "steady";
-      if (!prev || b.posts < MIN_SAMPLE || prev.posts < MIN_SAMPLE) trend = "thin";
+      // Posts that match no theme say nothing about theme shares, so the sample
+      // that counts is the classified one.
+      const classified = b.posts - b.unclassified;
+      const prevClassified = prev ? prev.posts - prev.unclassified : 0;
+      if (!prev || classified < MIN_SAMPLE || prevClassified < MIN_SAMPLE) trend = "thin";
       else if (pn === 0 && n > 0) trend = "new";
       else if (deltaShare >= 0.06) trend = "rising";
       else if (deltaShare <= -0.06) trend = "cooling";
@@ -220,7 +227,7 @@ function buildPeriods(mentions, posts, keyOf) {
       mentions: b.mentions,
       unclassified: b.unclassified,
       /** True when this period has too few posts to read much into. */
-      thin: b.posts < MIN_SAMPLE,
+      thin: b.posts - b.unclassified < MIN_SAMPLE,
       themes,
       topTickers,
       newTickers,

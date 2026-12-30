@@ -62,22 +62,63 @@ export const PENALTY_PLAIN: Record<string, string> = {
   alternative_design_risk: "Could a different technology make its product unnecessary?",
 };
 
+export const FACTOR_ZH: Record<string, string> = {
+  demand_inflection: "需求拐点",
+  architecture_coupling: "架构绑定",
+  chokepoint_severity: "卡点强度",
+  supplier_concentration: "供应商集中",
+  expansion_difficulty: "扩产难度",
+  evidence_quality: "证据质量",
+  valuation_disconnect: "估值落差",
+  catalyst_timing: "催化时点",
+};
+
+export const PENALTY_ZH: Record<string, string> = {
+  dilution_financing: "稀释与融资",
+  governance: "公司治理",
+  geopolitics: "地缘政治",
+  liquidity: "流动性",
+  hype_risk: "热度风险",
+  accounting_quality: "财报质量",
+  cyclicality: "周期性",
+  alternative_design_risk: "技术替代",
+};
+
+export const FACTOR_PLAIN_ZH: Record<string, string> = {
+  demand_inflection: "它卖的东西，需求是不是正在起飞？",
+  architecture_coupling: "它是不是深度嵌在产品设计里，很难被换掉？",
+  chokepoint_severity: "它是不是谁都绕不开的一步？",
+  supplier_concentration: "能做这件事的公司是不是很少？越少越强。",
+  expansion_difficulty: "对手想扩产追上来，难不难？",
+  evidence_quality: "证据是正式文件，还是只有说法？",
+  valuation_disconnect: "股价有没有可能低于这个故事应得的？",
+  catalyst_timing: "近期有没有事件，会让市场重新注意它？",
+};
+
+export const PENALTY_PLAIN_ZH: Record<string, string> = {
+  dilution_financing: "会不会增发新股或借高风险的债，损害股东？",
+  governance: "管理层的做法有没有让人担心的地方？",
+  geopolitics: "会不会受贸易战、制裁或地区风险影响？",
+  liquidity: "交易是不是太清淡，进出不方便？",
+  hype_risk: "是不是已经太拥挤、太热？",
+  accounting_quality: "财务数字的披露有没有可疑之处？",
+  cyclicality: "利润会不会随景气大起大落？",
+  alternative_design_risk: "会不会有别的技术让它变得不必要？",
+};
+
 /** Plain-language reading of a 0-100 bottleneck score. */
-export function scorePlain(score: number): string {
+export function scorePlain(score: number, lang: "en" | "zh" = "en"): string {
+  if (lang === "zh") {
+    if (score >= 85) return "很像真正的卡点，值得最先研究。";
+    if (score >= 70) return "控制力较强，值得花时间细读。";
+    if (score >= 55) return "有意思，可以放进观察名单。";
+    return "目前信号偏弱，当作早期线索就好。";
+  }
   if (score >= 85) return "Looks like a strong bottleneck worth researching first.";
   if (score >= 70) return "A high-priority name to dig into.";
   if (score >= 55) return "Interesting enough to keep on the watchlist.";
   return "Weak signal so far — treat it as an early lead, not a thesis.";
 }
-
-/**
- * Plain-language legend for the whole scorecard, shown once per analysis.
- */
-export const SCORECARD_PLAIN_INTRO =
-  "Each row is scored 0–5 for how strongly it applies. Green 'strength' rows " +
-  "add to the score; red 'penalty' rows (risks) subtract. The final 0–100 " +
-  "number is a research-priority signal — how much this deserves a closer " +
-  "look — NOT a price target or a buy/sell call.";
 
 export interface ScorecardResult {
   factors: FactorScore[];

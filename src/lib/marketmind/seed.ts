@@ -10,6 +10,7 @@
 
 import type { AnalysisResult } from "@/types";
 import type { SimulationSeed } from "./types";
+import { isScored } from "@/lib/serenity/engine";
 
 const trim = (s: string, max: number) =>
   s.length > max ? `${s.slice(0, max - 1).trimEnd()}…` : s;
@@ -19,7 +20,9 @@ export function buildSeed(
   result: AnalysisResult,
   usedAi: boolean,
   priceContext?: string,
+  lang: "en" | "zh" = "en",
 ): SimulationSeed {
+  const zh = lang === "zh";
   const base = {
     subject: query.trim(),
     priceContext,
@@ -30,13 +33,16 @@ export function buildSeed(
     const topLayers = result.layers.slice(0, 3).map((l) => l.name);
     const topNames = result.priorities
       .slice(0, 5)
-      .map((p) => `$${p.ticker} (${p.role}, score ${p.score})`);
+      .map((p) => (zh ? `$${p.ticker}（${p.role}，${p.score} 分）` : `$${p.ticker} (${p.role}, score ${p.score})`));
     return {
       ...base,
       kind: "theme",
       situation: trim(
-        `Theme "${result.title}". System change: ${result.systemChange}` +
-          (topNames.length ? ` Ranked candidates: ${topNames.join("; ")}.` : ""),
+        zh
+          ? `主题「${result.title}」。${result.systemChange}` +
+              (topNames.length ? ` 候选排序：${topNames.join("；")}。` : "")
+          : `Theme "${result.title}". System change: ${result.systemChange}` +
+              (topNames.length ? ` Ranked candidates: ${topNames.join("; ")}.` : ""),
         900,
       ),
       scarceLayers: topLayers,
@@ -49,19 +55,26 @@ export function buildSeed(
   if (result.kind === "comparison") {
     const ranked = result.ranked
       .slice(0, 5)
-      .map((r) => `$${r.ticker} ${r.companyName}: ${r.finalScore}/100 (${r.verdict})`);
+      .map((r) =>
+        isScored(r)
+          ? `$${r.ticker} ${r.companyName}: ${r.finalScore}/100 (${r.verdict})`
+          : `$${r.ticker}: ${zh ? "未评分" : "not scored"}`,
+      );
     const lead = result.ranked[0];
     return {
       ...base,
       kind: "comparison",
       situation: trim(
-        `Comparison of ${result.ranked.length} companies, ranked by the Serenity ` +
-          `bottleneck scorecard: ${ranked.join("; ")}.` +
-          (lead ? ` Top-ranked: ${lead.whatItConstrains}` : ""),
+        zh
+          ? `${result.ranked.length} 家公司按卡点评分排序：${ranked.join("；")}。` +
+              (lead ? ` 排名第一：${lead.whatItConstrains}` : "")
+          : `Comparison of ${result.ranked.length} companies, ranked by the Serenity ` +
+              `bottleneck scorecard: ${ranked.join("; ")}.` +
+              (lead ? ` Top-ranked: ${lead.whatItConstrains}` : ""),
         900,
       ),
-      bottleneckScore: lead?.finalScore,
-      verdict: lead?.verdict,
+      bottleneckScore: lead && isScored(lead) ? lead.finalScore : undefined,
+      verdict: lead && isScored(lead) ? lead.verdict : undefined,
       scarceLayers: lead?.scarceLayers ?? [],
       evidence: (lead?.evidence ?? [])
         .slice(0, 3)
@@ -71,18 +84,22 @@ export function buildSeed(
     };
   }
 
-  // Single company.
+  // Single company. Unresearched names carry no score into the simulation.
+  const scored = result.mode === undefined || isScored(result);
   return {
     ...base,
     kind: "ticker",
     situation: trim(
-      `$${result.ticker} (${result.companyName}). What it constrains: ` +
-        `${result.whatItConstrains} Chain position: ${result.chainPosition}` +
-        (result.marketMayMiss ? ` What the market may miss: ${result.marketMayMiss}` : ""),
+      zh
+        ? `$${result.ticker}（${result.companyName}）。${result.whatItConstrains} ${result.chainPosition}` +
+            (result.marketMayMiss ? ` 市场可能没看清：${result.marketMayMiss}` : "")
+        : `$${result.ticker} (${result.companyName}). What it constrains: ` +
+            `${result.whatItConstrains} Chain position: ${result.chainPosition}` +
+            (result.marketMayMiss ? ` What the market may miss: ${result.marketMayMiss}` : ""),
       900,
     ),
-    bottleneckScore: result.finalScore,
-    verdict: result.verdict,
+    bottleneckScore: scored ? result.finalScore : undefined,
+    verdict: scored ? result.verdict : undefined,
     scarceLayers: result.scarceLayers,
     evidence: result.evidence.slice(0, 3).map((e) => `${e.claim} [${e.strength}]`),
     weakeners: result.weakeners.slice(0, 4),

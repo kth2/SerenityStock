@@ -32,7 +32,7 @@ const tooltipStyle: React.CSSProperties = {
 
 /** Daily mention volume across all tickers. */
 export function MentionFrequencyChart({ data }: { data: MentionsData }) {
-  const { t } = useI18n();
+  const { t, tx } = useI18n();
   const series = useMemo(() => {
     const byDay = new Map<string, number>();
     for (const m of data.mentions) {
@@ -70,7 +70,7 @@ export function MentionFrequencyChart({ data }: { data: MentionsData }) {
             <Tooltip
               contentStyle={tooltipStyle}
               cursor={{ stroke: INK_MUTED, strokeDasharray: "3 3" }}
-              formatter={(v: number) => [v, "mentions"]}
+              formatter={(v: number) => [v, tx("次提及", "mentions")]}
             />
             <Area
               type="monotone"
@@ -95,14 +95,13 @@ export function TopTickersChart({
   data: MentionsData;
   onSelect?: (ticker: string) => void;
 }) {
-  const { t } = useI18n();
+  const { t, tx } = useI18n();
   const rows = useMemo(
     () =>
       data.tickers.slice(0, 8).map((t) => ({
         ticker: `$${t.ticker}`,
         raw: t.ticker,
         count: t.count,
-        sentiment: t.sentimentLabel,
       })),
     [data],
   );
@@ -141,10 +140,7 @@ export function TopTickersChart({
             <Tooltip
               contentStyle={tooltipStyle}
               cursor={{ fill: "rgba(148,163,184,0.06)" }}
-              formatter={(v: number, _n, item) => [
-                `${v} mentions · ${(item.payload as { sentiment: string }).sentiment}`,
-                "",
-              ]}
+              formatter={(v: number) => [v, tx("次提及", "mentions")]}
             />
             <Bar
               dataKey="count"
@@ -171,6 +167,7 @@ export function TickerSparkline({
 }: {
   history: { date: string; count: number; avgSentiment: number }[];
 }) {
+  const { tx } = useI18n();
   const rows = history.map((h) => ({ ...h, date: h.date.slice(5) }));
   return (
     <ResponsiveContainer width="100%" height={120}>
@@ -192,9 +189,7 @@ export function TickerSparkline({
         <Tooltip
           contentStyle={tooltipStyle}
           cursor={{ stroke: INK_MUTED, strokeDasharray: "3 3" }}
-          formatter={(v: number, name: string) =>
-            name === "count" ? [v, "mentions"] : [v, "avg sentiment"]
-          }
+          formatter={(v: number) => [v, tx("次提及", "mentions")]}
         />
         <Area
           type="monotone"

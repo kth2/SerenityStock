@@ -1,13 +1,9 @@
 import { ExternalLink, Heart, Repeat2 } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
+import { SentimentBadge } from "@/components/Signals";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { useI18n } from "@/lib/i18n";
 import { formatCompact } from "@/lib/utils";
 import type { Mention } from "@/types";
-
-function sentimentVariant(label: string): "bullish" | "bearish" | "secondary" {
-  return label === "bullish" ? "bullish" : label === "bearish" ? "bearish" : "secondary";
-}
 
 /** Highlight $TICKER tokens inside tweet text. */
 function TweetText({ text }: { text: string }) {
@@ -50,9 +46,7 @@ export function MentionFeed({ mentions, limit = 8 }: { mentions: Mention[]; limi
             className="rounded-lg border border-border/70 bg-background/40 p-3"
           >
             <div className="mb-2 flex flex-wrap items-center gap-2">
-              <Badge variant={sentimentVariant(m.sentiment.label)}>
-                {m.sentiment.label}
-              </Badge>
+              <SentimentBadge label={m.sentiment.label} />
               <time className="text-xs text-muted-foreground">
                 {new Date(m.createdAt).toLocaleString(undefined, {
                   month: "short",
@@ -71,14 +65,15 @@ export function MentionFeed({ mentions, limit = 8 }: { mentions: Mention[]; limi
               </a>
             </div>
             <TweetText text={m.text} />
-            <div className="mt-2 flex items-center gap-4 text-xs text-muted-foreground">
+            {/* The source site does not report engagement; do not show it as zero. */}
+            {m.stats.likes + m.stats.reposts > 0 && <div className="mt-2 flex items-center gap-4 text-xs text-muted-foreground">
               <span className="inline-flex items-center gap-1">
                 <Heart className="h-3 w-3" /> {formatCompact(m.stats.likes)}
               </span>
               <span className="inline-flex items-center gap-1">
                 <Repeat2 className="h-3 w-3" /> {formatCompact(m.stats.reposts)}
               </span>
-            </div>
+            </div>}
           </article>
         ))}
       </CardContent>

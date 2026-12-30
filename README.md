@@ -23,9 +23,22 @@ Recharts**, deployed as a static site to **GitHub Pages**, refreshed daily by a
 
 ## Features
 
+Five tabs, fully available in Chinese and English:
+
+- **Today**: a plain-language briefing on the latest week with enough posts, what to
+  read first, one idea a day, and the raw posts and charts on request.
+- **Analyze**: company, comparison or theme (below).
+- **Tickers**: every company mentioned, by attention or count.
+- **What if** (MarketMind): six simulated market participants react to a situation.
+- **Learn**: six short lessons, a map of the AI supply chain, a glossary, and how
+  the score works. Dotted-underlined terms anywhere in the app open the glossary.
+
+Two rules keep the numbers honest: a company outside the knowledge base gets **no
+score**, and mention counts never affect the bottleneck score.
+
 ### Analyze — the primary feature
 
-The default tab is an on-demand Serenity Skill runner. Type:
+An on-demand Serenity Skill runner. Type:
 
 - **A ticker** (`AAOI`, `$WULF`) → single-company challenge: value-chain
   breakdown, scarce-layer flags, bottleneck scorecard, graded evidence, what
@@ -75,10 +88,8 @@ Curated names always use the vetted deterministic engine — AI only fills the g
 
 ### Background: tweet tracking
 
-- **Dashboard** — stat cards, mention-frequency chart, top-tickers chart,
-  latest-mentions feed, weekly digest.
-- **Ticker tracker** — searchable table with sentiment history sparklines and
-  the same deep analysis per row.
+- Site furniture is removed before counting: quote cards and timestamp-only entries
+  are not treated as posts (`authoredText` in `scripts/lib/text.mjs`).
 - Fed by a daily scraper that is **best-effort by design** — X actively resists
   scraping (see reliability notes below); the Analyze tab works regardless.
 - **Optional Claude-API analyses** — with an `ANTHROPIC_API_KEY` secret the
@@ -207,6 +218,8 @@ CI. For a custom domain or a root site, build with `BASE_PATH=/ npm run build`.
 | Scrape depth / retention | `SCROLL_ROUNDS`, `MAX_TWEETS` env vars |
 | Ticker blacklist & sentiment lexicon | `scripts/lib/text.mjs` |
 | Analysis knowledge base | `src/lib/serenity/knowledge.ts` — add tickers with layer, factors (0–5), penalties, evidence, risks |
+| Chinese edition | `src/lib/serenity/knowledge.zh.ts` (`npm test` fails if it falls behind the English) |
+| Lessons & glossary | `src/lib/learn/` |
 | Theme scans | `src/lib/serenity/themes.ts` — add themes with keywords, ranked layers, candidates, risks |
 | Scorecard weights | `src/lib/serenity/scorecard.ts` (keep in sync with `skill/scripts/serenity_scorecard.py`) |
 | How many tickers get API analysis | `ANALYZE_TOP_N` env var for `scripts/analyze.mjs` |
@@ -239,8 +252,7 @@ The complete skill lives in [`skill/`](skill/) (MIT license, attribution in
 2. **Claude API runner** — `scripts/analyze.mjs` loads `SKILL.md` plus the
    evidence-ladder and deep-research references as the system prompt and asks
    Claude for a structured single-company challenge per top ticker.
-3. **Reference UI** — the *Skill* tab documents the workflow, bundled files,
-   weights, and the skill's risk boundary.
+3. **Learn tab** — teaches the method and shows the scorecard weights.
 
 ## License
 

@@ -5,7 +5,7 @@ import { formatCompact } from "@/lib/utils";
 import type { MentionsData } from "@/types";
 
 export function StatCards({ data }: { data: MentionsData }) {
-  const { t } = useI18n();
+  const { t, tx } = useI18n();
   const top = data.tickers[0];
   const stats = [
     {
@@ -32,7 +32,7 @@ export function StatCards({ data }: { data: MentionsData }) {
       icon: Crown,
       label: t("stat.top"),
       value: top ? `$${top.ticker}` : "—",
-      sub: top ? `${top.count} · ${top.sentimentLabel}` : "",
+      sub: top ? tx(`${top.count} 次`, `${top.count} mentions`) : "",
     },
   ];
 

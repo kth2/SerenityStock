@@ -16,25 +16,10 @@ import type {
 } from "@/types";
 import { KNOWLEDGE, buildAiInfraChain, type TickerKnowledge } from "./knowledge";
 import { scoreCard } from "./scorecard";
-import { matchTheme, type ThemeDef } from "./themes";
-
-/** Deterministic hash so unknown tickers always get the same profile. */
-function hash(str: string): number {
-  let h = 2166136261;
-  for (let i = 0; i < str.length; i++) {
-    h ^= str.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  return h >>> 0;
-}
+import { matchTheme, THEMES, type ThemeDef } from "./themes";
 
 /** Conservative generic profile for tickers outside the knowledge base. */
 function genericKnowledge(ticker: string, agg?: TickerAggregate): TickerKnowledge {
-  const seed = hash(ticker);
-  const pick = (n: number, lo: number, hi: number) =>
-    lo + ((seed >> (n * 3)) % (hi - lo + 1));
-  const mentionBoost = Math.min(2, Math.floor((agg?.count ?? 0) / 3));
-
   return {
     name: ticker,
     theme: "Uncatalogued — first-pass scan",
@@ -48,27 +33,11 @@ function genericKnowledge(ticker: string, agg?: TickerAggregate): TickerKnowledg
       "layer / supplies the scarce layer / benefits from the trend / weak " +
       "control / mainly a story.",
     scarceLayers: [],
-    factors: {
-      demand_inflection: pick(0, 1, 3) + mentionBoost > 5 ? 5 : pick(0, 1, 3) + mentionBoost,
-      architecture_coupling: pick(1, 1, 3),
-      chokepoint_severity: pick(2, 1, 2),
-      supplier_concentration: pick(3, 1, 3),
-      expansion_difficulty: pick(4, 1, 3),
-      evidence_quality: 1,
-      valuation_disconnect: pick(5, 1, 3),
-      catalyst_timing: pick(6, 1, 3),
-    },
-    factorNotes: {
-      evidence_quality:
-        "Only social-tier signals so far — evidence ladder requires filings or primary sources before this rises",
-    },
-    penalties: {
-      hype_risk: 2,
-      liquidity: pick(7, 0, 2),
-      cyclicality: pick(8, 0, 2),
-      dilution_financing: 0, governance: 0, geopolitics: 0,
-      accounting_quality: 0, alternative_design_risk: 1,
-    },
+    // No ratings: nobody has researched this name, and a number here would look
+    // like a judgment. isScored() keeps the UI from showing a score.
+    factors: {},
+    factorNotes: {},
+    penalties: {},
     marketMayMiss:
       "Unknown — the mention pattern is the only signal. Treat social posts as " +
       "lead generation (evidence ladder tier 4) and verify with primary sources.",
@@ -95,17 +64,12 @@ export function runSerenityAnalysis(
   ticker: string,
   agg?: TickerAggregate,
 ): SerenityAnalysis {
-  const known = KNOWLEDGE[ticker];
+  const known = isCurated(ticker) ? KNOWLEDGE[ticker] : undefined;
   const k = known ?? genericKnowledge(ticker, agg);
 
-  // Mention momentum nudges catalyst timing (recent activity = nearer catalysts
-  // to verify), capped so the curated judgment still dominates.
-  const factors = { ...k.factors };
-  if (agg && agg.count >= 3) {
-    factors.catalyst_timing = Math.min(5, (factors.catalyst_timing ?? 0) + 0.5);
-  }
-
-  const sc = scoreCard(factors, k.penalties, k.factorNotes);
+  // The score deliberately ignores how often a name is mentioned: attention is
+  // reported separately (signalScore) and must not leak into this one.
+  const sc = scoreCard(k.factors, k.penalties, k.factorNotes);
 
   return {
     ticker,
@@ -125,7 +89,18 @@ export function runSerenityAnalysis(
 }
 
 export function isCurated(ticker: string): boolean {
-  return ticker in KNOWLEDGE;
+  return Object.prototype.hasOwnProperty.call(KNOWLEDGE, ticker);
+}
+
+/** Does this analysis carry a real bottleneck score? Built-in results for names
+ *  outside the knowledge base are a research checklist, not a rating. */
+export function isScored(a: Pick<SerenityAnalysis, "mode" | "ticker">): boolean {
+  return a.mode === "ai" || isCurated(a.ticker);
+}
+
+/** Highest score first; names without a score always last. */
+export function byScore(a: SerenityAnalysis, b: SerenityAnalysis): number {
+  return Number(isScored(b)) - Number(isScored(a)) || b.finalScore - a.finalScore;
 }
 
 /* ------------------------------------------------------------------------- */
@@ -171,12 +146,21 @@ export function parseQuery(raw: string): ParsedQuery {
     };
   };
 
+  // "AI CPO", "HBM" and "HPC" are ticker-shaped but name a theme. An acronym
+  // that is itself a theme keyword wins unless the user typed a cashtag or a
+  // company we know.
+  const namesTheme =
+    allTickerShaped &&
+    tokens.every((t) => !t.startsWith("$") && !isCurated(t.toUpperCase())) &&
+    tokens.some((t) => THEMES.some((d) => d.keywords.includes(t.toLowerCase())));
+  if (namesTheme) return { kind: "theme", tickers: [], raw: trimmed };
+
   if (allTickerShaped) {
     const unambiguous = tokens.every(
       (t) =>
         t.startsWith("$") ||
         t === t.toUpperCase() ||
-        t.toUpperCase() in KNOWLEDGE,
+        isCurated(t.toUpperCase()),
     );
     if (unambiguous) return asTickers();
   }
@@ -194,7 +178,7 @@ export function runComparison(
 ): ComparisonAnalysis {
   const ranked = tickers
     .map((t) => runSerenityAnalysis(t, aggs.get(t)))
-    .sort((a, b) => b.finalScore - a.finalScore);
+    .sort(byScore);
   return {
     kind: "comparison",
     query: tickers.join(", "),
@@ -226,6 +210,7 @@ function themeFromDef(
     kind: "theme",
     query,
     title: def.title,
+    themeId: def.id,
     generatedAt: new Date().toISOString(),
     isInitialPass: true,
     systemChange: def.systemChange,

@@ -1,7 +1,8 @@
 import { TrendingDown, TrendingUp } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
-import type { Quote, SignalBand } from "@/types";
+import { Badge } from "@/components/ui/badge";
+import type { Quote, SentimentLabel, SignalBand } from "@/types";
 
 const BAND_STYLE: Record<SignalBand, string> = {
   high: "border-bullish/40 bg-bullish/10 text-bullish",
@@ -35,7 +36,7 @@ export function SignalBadge({
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-1.5 rounded-md border px-1.5 py-0.5 text-xs font-medium tabular-nums",
+        "inline-flex items-center gap-1.5 rounded-md border px-2 py-0.5 text-sm font-medium tabular-nums",
         BAND_STYLE[b],
         className,
       )}
@@ -45,6 +46,19 @@ export function SignalBadge({
       {showBand && <span className="font-normal">{t(`signal.band.${b}`)}</span>}
     </span>
   );
+}
+
+const SENTIMENT = {
+  bullish: { zh: "语气偏乐观", en: "upbeat tone", variant: "bullish" },
+  bearish: { zh: "语气偏悲观", en: "downbeat tone", variant: "bearish" },
+  neutral: { zh: "语气中性", en: "neutral tone", variant: "secondary" },
+} as const;
+
+/** Word-list sentiment of the posts, not a view on the stock. */
+export function SentimentBadge({ label }: { label: SentimentLabel }) {
+  const { lang } = useI18n();
+  const s = SENTIMENT[label] ?? SENTIMENT.neutral;
+  return <Badge variant={s.variant}>{s[lang]}</Badge>;
 }
 
 /** Indicative live price + intraday change, from quotes.json. */

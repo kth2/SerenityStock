@@ -22,7 +22,7 @@ export const THEMES: ThemeDef[] = [
   {
     id: "neocloud",
     title: "Neocloud / GPU cloud & HPC conversions",
-    keywords: ["neocloud", "neo cloud", "gpu cloud", "neoclouds", "bitcoin miner", "miner", "hpc"],
+    keywords: ["neocloud", "neo cloud", "gpu cloud", "neoclouds", "bitcoin miner", "miner", "hpc", "新云", "矿企", "矿场", "矿工", "算力"],
     systemChange:
       "AI labs need compute faster than hyperscalers can energize new campuses, so demand spills into anyone holding grid-connected, powered capacity today — including bitcoin miners converting sites to HPC hosting. The binding constraint moved from GPUs to megawatts.",
     layers: [
@@ -65,7 +65,7 @@ export const THEMES: ThemeDef[] = [
   {
     id: "optics",
     title: "AI optical interconnect / CPO",
-    keywords: ["cpo", "optic", "photonic", "transceiver", "interconnect", "800g", "1.6t", "co-packaged"],
+    keywords: ["cpo", "optic", "photonic", "transceiver", "interconnect", "800g", "1.6t", "co-packaged", "光互连", "光模块", "光通信", "硅光", "激光"],
     systemChange:
       "Cluster scale-out makes the network the bottleneck: every GPU generation doubles link speeds, forcing 800G→1.6T transitions and pulling co-packaged optics from research into roadmaps. Laser capacity and qualification cycles gate the ramp.",
     layers: [
@@ -106,7 +106,7 @@ export const THEMES: ThemeDef[] = [
   {
     id: "power",
     title: "AI data-center power & grid",
-    keywords: ["power", "grid", "electric", "switchgear", "transformer", "energy", "datacenter power", "data center power"],
+    keywords: ["power", "grid", "electric", "switchgear", "transformer", "energy", "datacenter power", "data center power", "电力", "电网", "供电", "变压器"],
     systemChange:
       "Gigawatt-scale AI campuses hit a grid built for slower growth: interconnection queues, transformer and switchgear lead times, and on-site power gear are now the longest lead-time items in the entire AI supply chain.",
     layers: [
@@ -143,7 +143,7 @@ export const THEMES: ThemeDef[] = [
   {
     id: "memory",
     title: "HBM / memory bandwidth",
-    keywords: ["hbm", "memory", "dram", "bandwidth"],
+    keywords: ["hbm", "memory", "dram", "bandwidth", "内存", "存储"],
     systemChange:
       "Accelerator performance is bound by memory bandwidth, not FLOPs. HBM consumes ~3x wafer capacity per bit, has three qualified suppliers, and capacity is reserved years ahead — a structural tightening of the whole memory complex.",
     layers: [
@@ -179,7 +179,7 @@ export const THEMES: ThemeDef[] = [
   {
     id: "cooling",
     title: "Liquid cooling / thermal",
-    keywords: ["cooling", "thermal", "liquid cooling", "cdu"],
+    keywords: ["cooling", "thermal", "liquid cooling", "cdu", "液冷", "散热", "冷却"],
     systemChange:
       "Next-gen rack power density makes air cooling physically insufficient — liquid cooling transitions from optional to required, creating a new attach market with tight near-term capacity.",
     layers: [
@@ -213,7 +213,7 @@ export const THEMES: ThemeDef[] = [
   {
     id: "networking",
     title: "AI networking / Ethernet",
-    keywords: ["networking", "switch", "ethernet", "network", "infiniband"],
+    keywords: ["networking", "switch", "ethernet", "network", "infiniband", "以太网", "交换机", "网络"],
     systemChange:
       "GPU fleet utilization is set by the network fabric. Ethernet is taking AI back-end share from InfiniBand, and each cluster generation raises switching content per GPU.",
     layers: [
@@ -249,7 +249,7 @@ export const THEMES: ThemeDef[] = [
   {
     id: "robotics",
     title: "Robotics / humanoids",
-    keywords: ["robot", "robotics", "humanoid", "actuator"],
+    keywords: ["robot", "robotics", "humanoid", "actuator", "机器人", "人形"],
     systemChange:
       "If humanoid/general robotics scales, demand concentrates in precision motion components with automotive-grade reliability — the layers with decades of process know-how and few qualified suppliers.",
     layers: [

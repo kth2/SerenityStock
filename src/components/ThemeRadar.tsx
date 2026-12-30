@@ -1,13 +1,16 @@
 import { useEffect, useMemo, useState } from "react";
 import { Activity, AlertTriangle, Compass, Loader2, Sparkles, TrendingDown, TrendingUp } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { useI18n } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import { buildPriorityBoard, latestPeriod, type PriorityRow } from "@/lib/insights/priorities";
+import { rangeLabel } from "@/lib/insights/briefing";
 import { generatePeriodInsight, type PeriodInsight } from "@/lib/insights/digest";
-import { aiConfigured, loadAiConfig, type AiConfig } from "@/lib/serenity/ai";
+import { aiConfigured } from "@/lib/serenity/ai";
+import { useAiConfig } from "@/hooks/useAiConfig";
+import { themeTitle } from "@/lib/serenity/localize";
+import { humanMessage } from "@/lib/messages";
 import type { MentionsData, ThemeTrend } from "@/types";
 
 const TREND_STYLE: Record<ThemeTrend, string> = {
@@ -23,7 +26,7 @@ function TrendChip({ trend }: { trend: ThemeTrend }) {
   return (
     <span
       className={cn(
-        "inline-flex shrink-0 items-center gap-1 rounded-md border px-1.5 py-0.5 text-[10px] font-medium",
+        "inline-flex shrink-0 items-center gap-1 rounded-md border px-1.5 py-0.5 text-xs font-medium",
         TREND_STYLE[trend],
       )}
     >
@@ -34,17 +37,17 @@ function TrendChip({ trend }: { trend: ThemeTrend }) {
   );
 }
 
-function TickerRow({ r }: { r: PriorityRow }) {
+function TickerRow({ r, onSelect }: { r: PriorityRow; onSelect: (ticker: string) => void }) {
   const { t } = useI18n();
   return (
-    <li className="flex min-w-0 flex-wrap items-baseline gap-x-2 gap-y-0.5 rounded-md border border-border/60 bg-background/30 px-2.5 py-1.5">
+    <li><button onClick={() => onSelect(r.ticker)} className="flex min-h-11 w-full min-w-0 flex-wrap items-center gap-x-2 gap-y-0.5 rounded-lg border border-border/60 bg-background/30 px-3 py-2 text-left hover:border-accent/60">
       <span className="font-semibold text-accent">${r.ticker}</span>
-      <span className="min-w-0 flex-1 truncate text-xs text-muted-foreground">{r.companyName}</span>
-      <span className="shrink-0 text-[11px] tabular-nums text-muted-foreground">
+      <span className="min-w-0 flex-1 truncate text-xs text-muted-foreground">{r.companyName === r.ticker ? "" : r.companyName}</span>
+      <span className="shrink-0 text-[13px] tabular-nums text-muted-foreground">
         {t("prio.attention")} {Math.round(r.signalScore)}
         {r.curated && <> · {t("prio.bottleneck")} {Math.round(r.bottleneckScore)}</>}
       </span>
-    </li>
+    </button></li>
   );
 }
 
@@ -53,45 +56,40 @@ function Bucket({
   why,
   rows,
   tone,
+  onSelect,
 }: {
   title: string;
   why: string;
   rows: PriorityRow[];
   tone: "good" | "warn" | "muted";
+  onSelect: (ticker: string) => void;
 }) {
   const { t } = useI18n();
   const border =
     tone === "good" ? "border-bullish/30" : tone === "warn" ? "border-yellow-500/30" : "border-border/60";
   return (
     <div className={cn("min-w-0 rounded-lg border p-3", border)}>
-      <div className="mb-0.5 text-xs font-semibold">{title}</div>
-      <p className="mb-2 break-words text-[11px] leading-snug text-muted-foreground">{why}</p>
+      <div className="mb-0.5 text-[15px] font-semibold">{title}</div>
+      <p className="mb-2 break-words text-[13px] leading-snug text-muted-foreground">{why}</p>
       {rows.length ? (
         <ul className="space-y-1">
           {rows.slice(0, 5).map((r) => (
-            <TickerRow key={r.ticker} r={r} />
+            <TickerRow key={r.ticker} r={r} onSelect={onSelect} />
           ))}
         </ul>
       ) : (
-        <p className="text-[11px] text-muted-foreground">{t("prio.empty")}</p>
+        <p className="text-[13px] text-muted-foreground">{t("prio.empty")}</p>
       )}
     </div>
   );
 }
 
-export function ThemeRadar({ data }: { data: MentionsData }) {
-  const { t, lang } = useI18n();
+export function ThemeRadar({ data, onSelect }: { data: MentionsData; onSelect: (ticker: string) => void }) {
+  const { t, tx, lang } = useI18n();
   const [granularity, setGranularity] = useState<"weekly" | "monthly">("weekly");
-  const [aiConfig, setAiConfig] = useState<AiConfig | null>(null);
+  const aiConfig = useAiConfig();
   const [insight, setInsight] = useState<PeriodInsight | null>(null);
   const [running, setRunning] = useState(false);
-
-  useEffect(() => {
-    const sync = () => setAiConfig(loadAiConfig());
-    sync();
-    window.addEventListener("focus", sync);
-    return () => window.removeEventListener("focus", sync);
-  }, []);
 
   const period = useMemo(() => latestPeriod(data, granularity), [data, granularity]);
   const board = useMemo(() => buildPriorityBoard(data, period), [data, period]);
@@ -137,13 +135,13 @@ export function ThemeRadar({ data }: { data: MentionsData }) {
             </div>
             <CardDescription className="break-words">{t("radar.sub")}</CardDescription>
           </div>
-          <div className="inline-flex shrink-0 overflow-hidden rounded-lg border border-border/70 text-xs">
+          <div className="inline-flex shrink-0 overflow-hidden rounded-lg border border-border/70 text-sm">
             {(["weekly", "monthly"] as const).map((g) => (
               <button
                 key={g}
                 onClick={() => setGranularity(g)}
                 className={cn(
-                  "px-2.5 py-1.5 font-medium transition-colors",
+                  "min-h-10 px-3 py-1.5 font-medium transition-colors",
                   granularity === g
                     ? "bg-primary/15 text-foreground"
                     : "text-muted-foreground hover:text-foreground",
@@ -159,29 +157,32 @@ export function ThemeRadar({ data }: { data: MentionsData }) {
       <CardContent className="space-y-4">
         {/* Period header + sample size */}
         <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
-          <Badge variant="secondary">{period.key}</Badge>
-          <span>
-            {period.from} → {period.to}
-          </span>
+          <span>{rangeLabel(period, lang)}</span>
           <span>·</span>
           <span>{t("radar.sample", { posts: period.posts, mentions: period.mentions })}</span>
         </div>
 
         {period.thin && (
-          <div className="flex items-start gap-2 rounded-lg border border-yellow-500/30 bg-yellow-500/10 px-3 py-2 text-[11px] leading-relaxed text-yellow-100/90">
+          <div className="flex items-start gap-2 rounded-lg border border-yellow-500/30 bg-yellow-500/10 px-3 py-2 text-[13px] leading-relaxed text-yellow-200">
             <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0 text-yellow-400" />
             <span className="min-w-0 break-words">{t("radar.thin")}</span>
           </div>
         )}
 
+        {!period.thin && period.themes.every((x) => x.trend === "thin") && (
+          <p className="text-[13px] text-muted-foreground">
+            {tx("上一期的帖子太少，这次不判断升温还是降温。", "Too few posts in the previous period to say what is rising or cooling.")}
+          </p>
+        )}
+
         {/* Theme shares */}
         <div className="space-y-1.5">
-          {period.themes.map((th) => (
+          {period.themes.filter((th) => th.posts > 0).map((th) => (
             <div key={th.id} className="min-w-0">
               <div className="mb-0.5 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
-                <span className="min-w-0 flex-1 truncate text-xs font-medium">{th.title}</span>
-                <TrendChip trend={th.trend} />
-                <span className="shrink-0 text-[11px] tabular-nums text-muted-foreground">
+                <span className="min-w-0 flex-1 truncate text-sm font-medium">{themeTitle(th.id, th.title, lang)}</span>
+                {th.trend !== "thin" && <TrendChip trend={th.trend} />}
+                <span className="shrink-0 text-[13px] tabular-nums text-muted-foreground">
                   {th.posts} · {Math.round(th.share * 100)}%
                   {th.trend !== "thin" && th.deltaShare !== 0 && (
                     <span className={th.deltaShare > 0 ? "text-bullish" : "text-bearish"}>
@@ -201,7 +202,7 @@ export function ThemeRadar({ data }: { data: MentionsData }) {
             </div>
           ))}
           {period.unclassified > 0 && (
-            <p className="pt-1 text-[11px] text-muted-foreground">
+            <p className="pt-1 text-[13px] text-muted-foreground">
               {t("radar.unclassified", { n: period.unclassified })}
             </p>
           )}
@@ -211,20 +212,21 @@ export function ThemeRadar({ data }: { data: MentionsData }) {
         <div className="border-t border-border/60 pt-4">
           <div className="mb-1 flex items-center gap-2">
             <Activity className="h-4 w-4 shrink-0 text-primary" />
-            <h4 className="text-sm font-semibold">{t("prio.title")}</h4>
+            <h4 className="text-base font-semibold">{t("prio.title")}</h4>
           </div>
-          <p className="mb-3 break-words text-[11px] leading-snug text-muted-foreground">
+          <p className="mb-3 break-words text-[13px] leading-snug text-muted-foreground">
             {t("prio.sub")}
           </p>
           <div className="grid gap-2 lg:grid-cols-2">
-            <Bucket title={t("prio.priority")} why={t("prio.priorityWhy")} rows={board.priority} tone="good" />
-            <Bucket title={t("prio.crowded")} why={t("prio.crowdedWhy")} rows={board.crowded} tone="warn" />
-            <Bucket title={t("prio.quiet")} why={t("prio.quietWhy")} rows={board.quiet} tone="muted" />
+            <Bucket title={t("prio.priority")} why={t("prio.priorityWhy")} rows={board.priority} tone="good" onSelect={onSelect} />
+            <Bucket title={t("prio.crowded")} why={t("prio.crowdedWhy")} rows={board.crowded} tone="warn" onSelect={onSelect} />
+            <Bucket title={t("prio.quiet")} why={t("prio.quietWhy")} rows={board.quiet} tone="muted" onSelect={onSelect} />
             <Bucket
               title={t("prio.needsResearch")}
               why={t("prio.needsResearchWhy")}
               rows={board.needsResearch}
               tone="muted"
+              onSelect={onSelect}
             />
           </div>
         </div>
@@ -244,7 +246,7 @@ export function ThemeRadar({ data }: { data: MentionsData }) {
             <div className="mt-3 space-y-3">
               <p className="break-words text-sm font-medium leading-relaxed">{insight.headline}</p>
               {insight.degraded ? (
-                <p className="break-words text-xs text-bearish">{insight.attentionShift}</p>
+                <p className="break-words text-xs text-bearish">{humanMessage(insight.attentionShift, lang)}</p>
               ) : (
                 <>
                   <Field label={t("insight.shift")} value={insight.attentionShift} />
@@ -270,7 +272,7 @@ export function ThemeRadar({ data }: { data: MentionsData }) {
                   <ListField label={t("insight.warnings")} items={insight.crowdedWarnings} />
                   <Field label={t("insight.contrarian")} value={insight.contrarian} />
                   <ListField label={t("insight.falsifiers")} items={insight.falsifiers} />
-                  <p className="border-t border-border/60 pt-2 text-[11px] leading-relaxed text-muted-foreground">
+                  <p className="border-t border-border/60 pt-2 text-[13px] leading-relaxed text-muted-foreground">
                     {t("insight.disclaimer")} · {insight.model}
                   </p>
                 </>
@@ -285,7 +287,7 @@ export function ThemeRadar({ data }: { data: MentionsData }) {
 
 function Label({ children }: { children: React.ReactNode }) {
   return (
-    <div className="mb-0.5 text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
+    <div className="mb-0.5 text-[13px] font-semibold text-muted-foreground">
       {children}
     </div>
   );

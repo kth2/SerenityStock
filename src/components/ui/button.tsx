@@ -7,15 +7,15 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground hover:bg-primary/85",
+        default: "bg-primary font-semibold text-background hover:bg-primary/85",
         secondary: "bg-muted text-foreground hover:bg-muted/70",
         outline: "border border-border bg-transparent hover:bg-muted/50",
         ghost: "hover:bg-muted/60",
       },
       size: {
         default: "h-9 px-4 py-2",
-        sm: "h-8 px-3 text-xs",
-        lg: "h-10 px-6",
+        sm: "h-10 px-4 text-sm",
+        lg: "h-12 px-6 text-base",
         icon: "h-9 w-9",
       },
     },

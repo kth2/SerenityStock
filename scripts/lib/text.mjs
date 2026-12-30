@@ -10,6 +10,33 @@ const TICKER_BLACKLIST = new Set([
 
 const TICKER_RE = /\$([A-Za-z]{1,5})(?:\.[A-Za-z]{1,2})?\b/g;
 
+// trackserenity appends live quote cards to a post's text, e.g.
+// "… $COHR $COHR COHR $252.40 $0.40 (+0.16%) … Open on X". They always start
+// with a doubled cashtag and run to the end. They are site furniture, not the
+// author's words, so they must not count as mentions, sentiment or themes.
+const QUOTE_CARD_RE = /\$([A-Za-z]{1,6}) \$\1\b[\s\S]*$/i;
+const POST_PREFIX_RE = /^\s*Serenity\s+@\w+\s+\d{4}-\d{2}-\d{2}(?:\s+\d{1,2}:\d{2})?\s*/i;
+
+/** The author's own words: quote cards and the site's header prefix removed.
+ *  Returns "" when a scraped "post" was nothing but quote cards. */
+export function authoredText(text) {
+  const raw = text ?? "";
+  // Only strip a card block that the site actually closed ("Open on X"), so a
+  // post that merely repeats a cashtag keeps its words.
+  const body = /Open on X\s*$/i.test(raw) ? raw.replace(QUOTE_CARD_RE, "") : raw;
+  return body.replace(POST_PREFIX_RE, "").replace(/\s*Open on X\s*$/i, "").trim();
+}
+
+/** Match a keyword at the start of a word; short ones must be whole words, so
+ *  "ban" no longer fires on "bandwidth" nor "nic" on "electronics". */
+export function keywordRegex(keyword, flags = "i") {
+  const k = keyword.trim();
+  const esc = k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+");
+  const head = /^\w/.test(k) ? "(?<![A-Za-z0-9])" : "";
+  const tail = k.length <= 4 && /\w$/.test(k) ? "(?:s|es)?(?![A-Za-z0-9])" : "";
+  return new RegExp(head + esc + tail, flags);
+}
+
 /** Extract unique uppercase tickers from a tweet's text. */
 export function extractTickers(text) {
   const out = new Set();

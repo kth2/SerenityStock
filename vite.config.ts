@@ -18,10 +18,10 @@ export default defineConfig({
       registerType: "autoUpdate",
       includeAssets: ["icons/favicon.svg"],
       manifest: {
-        name: "Serenity Stock Tracker",
+        name: "Serenity Stock",
         short_name: "SerenityStock",
         description:
-          "Tracks @aleabitoreddit stock mentions with supply-chain bottleneck analysis powered by the Serenity Skill",
+          "Learn where a supply chain is really stuck, company by company",
         theme_color: "#0b0f1a",
         background_color: "#0b0f1a",
         display: "standalone",
