@@ -6,7 +6,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import { extractTickers, scoreSentiment, dayKey } from "./lib/text.mjs";
+import { authoredText, extractTickers, scoreSentiment, dayKey } from "./lib/text.mjs";
 import { serenitySignalScore, signalBandKey } from "./lib/signal.mjs";
 import { buildPeriodDigests } from "./lib/themes.mjs";
 
@@ -16,7 +16,11 @@ const OUT_FILE = path.join(root, "public", "data", "mentions.json");
 
 async function main() {
   const raw = JSON.parse(await readFile(TWEETS_FILE, "utf8"));
-  const tweets = raw.tweets ?? [];
+  const scraped = raw.tweets ?? [];
+  // Keep only what the author wrote; entries that were just quote cards go.
+  const tweets = scraped
+    .map((t) => ({ ...t, text: authoredText(t.text) }))
+    .filter((t) => t.text.length > 0);
   const isSample = raw.source === "seed";
 
   const mentions = [];
@@ -143,7 +147,7 @@ async function main() {
   await mkdir(path.dirname(OUT_FILE), { recursive: true });
   await writeFile(OUT_FILE, JSON.stringify(output, null, 2));
   console.log(
-    `Processed ${tweets.length} tweets → ${mentions.length} mentions across ${tickers.length} tickers.`,
+    `Processed ${tweets.length} authored posts (${scraped.length - tweets.length} quote-card entries skipped) → ${mentions.length} mentions across ${tickers.length} tickers.`,
   );
 }
 

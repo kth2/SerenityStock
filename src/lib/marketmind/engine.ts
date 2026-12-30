@@ -18,6 +18,7 @@ import { parseQuery } from "@/lib/serenity/engine";
 import { AGENTS } from "./agents";
 import { aggregate, hasConverged, summaryToPrompt } from "./aggregate";
 import { MAX_CALLS, SimulationCallBudget, TARGET_CALLS } from "./budget";
+import { localizeResult } from "@/lib/serenity/localize";
 import { buildSeed, seedToPrompt } from "./seed";
 import type {
   AgentPersona,
@@ -249,7 +250,7 @@ export class LocalMarketMindEngine implements SimulationEngine {
       budget.recorder("serenity"),
     );
     if (serenityOutcome.warning) warnings.push(serenityOutcome.warning);
-    const serenity: AnalysisResult = serenityOutcome.result;
+    const serenity: AnalysisResult = localizeResult(serenityOutcome.result, lang);
     abortIfNeeded();
 
     /* --- live price context (free, no LLM) --- */
@@ -265,7 +266,7 @@ export class LocalMarketMindEngine implements SimulationEngine {
       /* live data is optional */
     }
 
-    const seed = buildSeed(input.query, serenity, serenityOutcome.usedAi, priceContext);
+    const seed = buildSeed(input.query, serenity, serenityOutcome.usedAi, priceContext, lang);
     const seedBlock = seedToPrompt(seed);
 
     /* --- 2. Stage 1: six agents react independently --- */

@@ -16,7 +16,7 @@
     "icons": "node scripts/generate-icons.mjs",
     "test:marketmind": "node scripts/run-ts-test.mjs marketmind",
     "test:themes": "node scripts/tests/themes.test.mjs",
-    "test": "node scripts/tests/themes.test.mjs && node scripts/run-ts-test.mjs marketmind && node scripts/run-ts-test.mjs digest",
+    "test": "node scripts/tests/themes.test.mjs && node scripts/run-ts-test.mjs marketmind && node scripts/run-ts-test.mjs digest && node scripts/run-ts-test.mjs zh",
     "test:digest": "node scripts/run-ts-test.mjs digest"
   },
   "dependencies": {

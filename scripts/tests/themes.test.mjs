@@ -2,6 +2,7 @@
 // Tests for the deterministic period digest (scripts/lib/themes.mjs).
 // Pure functions over synthetic posts — no network, no LLM.
 
+import { authoredText, extractTickers } from "../lib/text.mjs";
 import { classifyPost, isoWeekKey, monthKey, buildPeriodDigests, THEMES } from "../lib/themes.mjs";
 
 let pass = 0, fail = 0;
@@ -104,6 +105,22 @@ console.log("\n== 'rising' requires presence in BOTH periods ==");
   ok("share loss in both periods -> cooling", power && power.trend === "cooling", JSON.stringify(power));
   ok("shares sum to ~1", Math.abs(last.themes.reduce((s, t) => s + t.share, 0) - 1) < 0.01);
 }
+
+console.log("\n== quote cards are not the author's words ==");
+{
+  const card = "$CVX $CVX CVX $215.64 $2.43 (+1.14%) $S $S S $35.40 $0.57 (+1.64%) Open on X";
+  ok("card-only entry becomes empty", authoredText(card) === "");
+  const mixed = `Serenity @x 2026-12-26 14:11 $NVDA is a "frontier" company ${card}`;
+  ok("prose survives", authoredText(mixed) === '$NVDA is a "frontier" company', authoredText(mixed));
+  ok("card tickers not extracted", extractTickers(authoredText(mixed)).join() === "NVDA");
+  ok("repeated cashtag without a card is kept", authoredText("$AAOI $AAOI to the moon").includes("moon"));
+}
+
+console.log("\n== keywords match words, not fragments ==");
+ok("bandwidth is not a ban", !classifyPost("HBM bandwidth").includes("policy"));
+ok("electronics is not a NIC", !classifyPost("consumer electronics").includes("networking"));
+ok("export ban still counts", classifyPost("a new export ban").includes("policy"));
+ok("plural acronym counts", classifyPost("100G NICs").includes("networking"));
 
 console.log(`\n${pass} passed, ${fail} failed\n`);
 if (fail) process.exit(1);

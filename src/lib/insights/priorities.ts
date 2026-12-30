@@ -109,11 +109,12 @@ export function buildPriorityBoard(
   };
 }
 
-/** Latest period of a granularity, or null when there is no data. */
+/** Newest period with enough classified posts to read; a week that has only just
+ *  begun must not replace a full one. Falls back to the newest when all are thin. */
 export function latestPeriod(
   data: MentionsData | null,
   granularity: "weekly" | "monthly",
 ): PeriodDigest | null {
   const list = data?.periods?.[granularity] ?? [];
-  return list.length ? list[list.length - 1] : null;
+  return [...list].reverse().find((p) => !p.thin) ?? list[list.length - 1] ?? null;
 }

@@ -21,9 +21,20 @@ const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
   "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
 
+// Cashtags whose bare symbol is missing on Yahoo or belongs to something else.
+const YAHOO_SYMBOL = {
+  BTC: "BTC-USD", // bare BTC is an ETF
+  SIVE: "SIVE.ST", // Sivers, Stockholm
+  IQE: "IQE.L", // London
+  SOI: "SOI.PA", // Soitec, Paris
+  AIXA: "AIXA.DE", // Aixtron, Xetra
+  ALRIB: "ALRIB.PA", // Riber, Paris
+};
+
 async function fromYahoo(ticker) {
+  const symbol = YAHOO_SYMBOL[ticker] ?? ticker;
   const url =
-    `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(ticker)}` +
+    `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}` +
     `?interval=1d&range=1d`;
   const res = await fetch(url, { headers: { "User-Agent": UA } });
   if (!res.ok) return null;
@@ -43,6 +54,7 @@ async function fromYahoo(ticker) {
 }
 
 async function fromStooq(ticker) {
+  if (YAHOO_SYMBOL[ticker]) return null; // the .us symbol would be another security
   const url =
     `https://stooq.com/q/l/?s=${encodeURIComponent(ticker.toLowerCase())}.us&f=sd2t2ohlcv&h&e=csv`;
   const res = await fetch(url, { headers: { "User-Agent": UA } });

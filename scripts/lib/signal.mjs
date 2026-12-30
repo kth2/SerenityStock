@@ -7,9 +7,12 @@
 // question ("how strong is the social signal?") than the bottleneck scorecard
 // ("how good is the supply-chain thesis?"), so the two run side by side.
 //
-// Exact weights, caps and lexicons mirror the upstream script. The seven topic
+// Exact weights, caps and lexicons mirror the upstream script; matching is on
+// word boundaries (see occ) where upstream counts raw substrings. The seven topic
 // groups are named upstream; their member keywords are adapted here to the same
 // categories (upstream ships them in a data file we reproduce below).
+
+import { keywordRegex } from "./text.mjs";
 
 const CONVICTION = [
   "went long", "long $", "own ", "position", "positions", "started",
@@ -67,10 +70,13 @@ const TOPICS = {
 
 const DAY = 86_400_000;
 
-/** Count non-overlapping occurrences of a phrase in a lowercased corpus. */
+/** Count occurrences of a phrase on word boundaries. The upstream script counts
+ *  raw substrings, which scores "said" as "ai" and "down" as "own". */
+const REGEX_CACHE = new Map();
 function occ(corpus, phrase) {
   if (!phrase) return 0;
-  return corpus.split(phrase).length - 1;
+  if (!REGEX_CACHE.has(phrase)) REGEX_CACHE.set(phrase, keywordRegex(phrase, "gi"));
+  return (corpus.match(REGEX_CACHE.get(phrase)) ?? []).length;
 }
 /** Total occurrences across a lexicon. */
 function hits(corpus, lexicon) {

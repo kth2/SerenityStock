@@ -10,7 +10,7 @@ import {
   Users,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
-import { Progress } from "@/components/ui/progress";
+import { humanMessage } from "@/lib/messages";
 import { useI18n } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import type {
@@ -43,7 +43,7 @@ function Section({
 }) {
   return (
     <section className="min-w-0">
-      <h4 className="mb-2 flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+      <h4 className="mb-2 flex items-center gap-2 text-base font-semibold">
         <Icon className="h-3.5 w-3.5 shrink-0" /> {title}
       </h4>
       {children}
@@ -52,8 +52,10 @@ function Section({
 }
 
 /** One participant's reaction card. */
+const HORIZON_ZH: Record<AgentReaction["horizon"], string> = { intraday: "当天", days: "几天", weeks: "几周", months: "几个月" };
+
 function AgentCard({ r }: { r: AgentReaction }) {
-  const { t } = useI18n();
+  const { t, tx, lang } = useI18n();
   return (
     <div
       className={cn(
@@ -65,7 +67,7 @@ function AgentCard({ r }: { r: AgentReaction }) {
         <span className="text-sm font-semibold">{t(`mm.agent.${r.agent}`)}</span>
         <span
           className={cn(
-            "inline-flex items-center gap-1 rounded-md border px-1.5 py-0.5 text-[11px] font-medium",
+            "inline-flex items-center gap-1 rounded-md border px-1.5 py-0.5 text-[13px] font-medium",
             STANCE_STYLE[r.stance],
           )}
         >
@@ -75,12 +77,12 @@ function AgentCard({ r }: { r: AgentReaction }) {
         {r.degraded ? (
           <Badge variant="warning">{t("mm.degraded")}</Badge>
         ) : (
-          <span className="text-[11px] tabular-nums text-muted-foreground">
-            {t("mm.conviction")} {r.conviction}/5 · {r.horizon}
+          <span className="text-[13px] tabular-nums text-muted-foreground">
+            {t("mm.conviction")} {r.conviction}/5{tx("，", ", ")}{tx(HORIZON_ZH[r.horizon], r.horizon)}
           </span>
         )}
       </div>
-      <p className="break-words text-sm leading-relaxed text-foreground/90">{r.rationale}</p>
+      <p className="break-words text-[15px] leading-relaxed text-foreground/90">{r.degraded ? humanMessage(r.rationale, lang) : r.rationale}</p>
       {!r.degraded && (
         <p className="mt-1.5 break-words text-xs text-muted-foreground">
           <span className="font-medium text-foreground/70">→</span> {r.action}
@@ -90,7 +92,7 @@ function AgentCard({ r }: { r: AgentReaction }) {
         <div className="mt-2 grid gap-2 sm:grid-cols-2">
           {r.triggers.length > 0 && (
             <div className="min-w-0">
-              <div className="text-[11px] font-medium uppercase tracking-wide text-bullish/80">
+              <div className="text-[13px] font-medium text-bullish/80">
                 {t("mm.triggers")}
               </div>
               <ul className="list-inside list-disc text-xs text-muted-foreground">
@@ -102,7 +104,7 @@ function AgentCard({ r }: { r: AgentReaction }) {
           )}
           {r.risks.length > 0 && (
             <div className="min-w-0">
-              <div className="text-[11px] font-medium uppercase tracking-wide text-bearish/80">
+              <div className="text-[13px] font-medium text-bearish/80">
                 {t("mm.risks")}
               </div>
               <ul className="list-inside list-disc text-xs text-muted-foreground">
@@ -120,15 +122,22 @@ function AgentCard({ r }: { r: AgentReaction }) {
 
 /** Deterministic round summary bar. */
 function RoundBar({ summary }: { summary: RoundSummary }) {
+  const { tx } = useI18n();
   const total = Math.max(
     1,
     summary.stanceCounts.bullish + summary.stanceCounts.neutral + summary.stanceCounts.bearish,
   );
   const pct = (n: number) => (n / total) * 100;
+  const lean = summary.netBias > 0.15 ? tx("整体偏乐观", "leans bullish") : summary.netBias < -0.15 ? tx("整体偏悲观", "leans bearish") : tx("看法分歧", "is split");
+  const c = summary.stanceCounts;
+  const headline = tx(
+    `${lean}：${c.bullish} 位看多，${c.neutral} 位中性，${c.bearish} 位看空，平均信念 ${summary.avgConviction}/5。`,
+    `The simulated market ${lean}: ${c.bullish} bullish, ${c.neutral} neutral, ${c.bearish} bearish, average conviction ${summary.avgConviction}/5.`,
+  );
   return (
     <div className="mb-3 rounded-lg border border-border/60 bg-background/40 p-3">
       <p className="mb-2 break-words text-xs leading-relaxed text-foreground/80">
-        {summary.headline}
+        {headline}
       </p>
       <div className="flex h-2 w-full overflow-hidden rounded-full bg-muted">
         <div className="bg-bullish" style={{ width: `${pct(summary.stanceCounts.bullish)}%` }} />
@@ -136,7 +145,7 @@ function RoundBar({ summary }: { summary: RoundSummary }) {
         <div className="bg-bearish" style={{ width: `${pct(summary.stanceCounts.bearish)}%` }} />
       </div>
       {(summary.topTriggers.length > 0 || summary.topRisks.length > 0) && (
-        <div className="mt-2 space-y-1 text-[11px] text-muted-foreground">
+        <div className="mt-2 space-y-1 text-[13px] text-muted-foreground">
           {summary.topTriggers.length > 0 && (
             <p className="break-words">
               <span className="text-bullish/80">▲</span> {summary.topTriggers.join(" · ")}
@@ -175,13 +184,13 @@ function ScenarioCard({
     tone === "bull" ? "text-bullish" : tone === "bear" ? "text-bearish" : "text-muted-foreground";
   return (
     <div className={cn("min-w-0 rounded-lg border p-3", style)}>
-      <div className={cn("mb-1 text-xs font-semibold uppercase tracking-wide", labelStyle)}>
+      <div className={cn("mb-1 text-xs font-semibold", labelStyle)}>
         {label}
       </div>
-      <p className="break-words text-sm leading-relaxed">{narrative}</p>
+      <p className="break-words text-[15px] leading-relaxed">{narrative}</p>
       {conditions.length > 0 && (
         <>
-          <div className="mt-2 text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
+          <div className="mt-2 text-[13px] font-medium text-muted-foreground">
             {t("mm.conditions")}
           </div>
           <ul className="list-inside list-disc text-xs text-muted-foreground">
@@ -196,16 +205,15 @@ function ScenarioCard({
 }
 
 export function MarketMindReportView({ report }: { report: Report }) {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const s = report.synthesis;
-  const budgetPct = (report.budget.totalCalls / Math.max(1, report.budget.maximumCalls)) * 100;
 
   return (
     <div className="min-w-0 space-y-5">
       {/* Headline */}
       <div className="rounded-lg border border-primary/30 bg-primary/5 p-4">
         <p className="break-words text-sm font-medium leading-relaxed">{s.headline}</p>
-        <div className="mt-2 flex flex-wrap items-center gap-2 text-[11px] text-muted-foreground">
+        <div className="mt-2 flex flex-wrap items-center gap-2 text-[13px] text-muted-foreground">
           <Badge variant="secondary">
             {report.budget.totalCalls} {t("mm.calls")}
           </Badge>
@@ -217,16 +225,15 @@ export function MarketMindReportView({ report }: { report: Report }) {
             <Badge variant="accent">{t("mm.converged")}</Badge>
           )}
         </div>
-        <Progress value={budgetPct} className="mt-2 h-1" />
       </div>
 
       {/* Warnings */}
       {report.warnings.length > 0 && (
-        <div className="flex items-start gap-2 rounded-lg border border-yellow-500/30 bg-yellow-500/10 px-3 py-2 text-xs leading-relaxed text-yellow-100/90">
+        <div className="flex items-start gap-2 rounded-lg border border-yellow-500/30 bg-yellow-500/10 px-3 py-2 text-xs leading-relaxed text-yellow-200">
           <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0 text-yellow-400" />
           <div className="min-w-0 space-y-0.5">
             {report.warnings.map((w, i) => (
-              <p key={i} className="break-words">{w}</p>
+              <p key={i} className="break-words">{humanMessage(w, lang)}</p>
             ))}
           </div>
         </div>
@@ -234,7 +241,7 @@ export function MarketMindReportView({ report }: { report: Report }) {
 
       {/* Serenity situation */}
       <Section icon={Eye} title={t("mm.sec.serenity")}>
-        <p className="break-words text-sm leading-relaxed text-foreground/90">
+        <p className="break-words text-[15px] leading-relaxed text-foreground/90">
           {report.seed.situation}
         </p>
         {typeof report.seed.bottleneckScore === "number" && (
@@ -278,7 +285,7 @@ export function MarketMindReportView({ report }: { report: Report }) {
                 key={c.step}
                 className="flex min-w-0 items-start gap-2 rounded-md border border-border/60 bg-background/30 px-3 py-2 text-sm"
               >
-                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-muted text-[11px] font-semibold text-muted-foreground">
+                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-muted text-[13px] font-semibold text-muted-foreground">
                   {c.step}
                 </span>
                 <span className="min-w-0 break-words">
@@ -327,7 +334,7 @@ export function MarketMindReportView({ report }: { report: Report }) {
 
       {s.reflexivity && s.reflexivity !== "—" && (
         <Section icon={Repeat} title={t("mm.sec.reflexivity")}>
-          <p className="break-words text-sm leading-relaxed">{s.reflexivity}</p>
+          <p className="break-words text-[15px] leading-relaxed">{s.reflexivity}</p>
         </Section>
       )}
 

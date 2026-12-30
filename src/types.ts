@@ -184,6 +184,8 @@ export interface ThemeAnalysis {
   kind: "theme";
   query: string;
   title: string;
+  /** Set for built-in themes; keys the Chinese edition. */
+  themeId?: string;
   generatedAt: string;
   isInitialPass: boolean; // no live tools → always labeled per the skill
   systemChange: string;

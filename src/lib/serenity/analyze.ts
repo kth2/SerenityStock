@@ -9,6 +9,7 @@ import type {
   TickerAggregate,
 } from "@/types";
 import {
+  byScore,
   isCurated,
   parseQuery,
   runQuery,
@@ -95,7 +96,7 @@ export async function analyzeQuery(
       kind: "comparison",
       query: parsed.tickers.join(", "),
       generatedAt: new Date().toISOString(),
-      ranked: parts.map((p) => p.a).sort((a, b) => b.finalScore - a.finalScore),
+      ranked: parts.map((p) => p.a).sort(byScore),
     };
     const warnings = parts.map((p) => p.warn).filter(Boolean) as string[];
     return {
