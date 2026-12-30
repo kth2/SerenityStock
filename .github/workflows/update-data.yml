@@ -46,7 +46,7 @@ jobs:
 
       - name: Fetch company filings (SEC, best-effort)
         env:
-          EXTRA_TICKERS: AXTI SNDK GOOGL SPCX SIVE SOI SMTC MTSI AMKR ASTS RKLB MP
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
         run: npm run filings
 
       - name: Deep analysis (Claude API, optional)

@@ -33,6 +33,18 @@ Five tabs, fully available in Chinese and English:
 - **Learn**: six short lessons, a map of the AI supply chain, a glossary, and how
   the score works. Dotted-underlined terms anywhere in the app open the glossary.
 
+Following companies over time:
+
+- **Sources and dates**: checked profiles link every claim to its document. Profiles
+  not yet checked against current results say so in yellow (`reviewed` in
+  `knowledge.ts`).
+- **Reported figures and results calendar**: `npm run filings` reads the SEC's public
+  API daily. It needs a repository secret `SEC_CONTACT_EMAIL` with a real address,
+  because the SEC refuses requests without one. Until then the calendar uses rough
+  dates from the last check.
+- **Watch notes and simulation reviews**: stored only in the browser, with export and
+  import for notes. The Today tab reminds you after results or 30 days.
+
 Two rules keep the numbers honest: a company outside the knowledge base gets **no
 score**, and mention counts never affect the bottleneck score.
 
@@ -219,7 +231,7 @@ CI. For a custom domain or a root site, build with `BASE_PATH=/ npm run build`.
 | Ticker blacklist & sentiment lexicon | `scripts/lib/text.mjs` |
 | Analysis knowledge base | `src/lib/serenity/knowledge.ts` — add tickers with layer, factors (0–5), penalties, evidence, risks |
 | Chinese edition | `src/lib/serenity/knowledge.zh.ts` (`npm test` fails if it falls behind the English) |
-| Lessons & glossary | `src/lib/learn/` |
+| Lessons, glossary, filing walkthrough, cases | `src/lib/learn/` |
 | Theme scans | `src/lib/serenity/themes.ts` — add themes with keywords, ranked layers, candidates, risks |
 | Scorecard weights | `src/lib/serenity/scorecard.ts` (keep in sync with `skill/scripts/serenity_scorecard.py`) |
 | How many tickers get API analysis | `ANALYZE_TOP_N` env var for `scripts/analyze.mjs` |

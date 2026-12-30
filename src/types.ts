@@ -58,6 +58,36 @@ export interface QuotesData {
   quotes: Record<string, Quote>;
 }
 
+export interface FilingRef {
+  form: string;
+  filed: string;
+  period: string | null;
+  url: string;
+}
+export interface CompanyFilings {
+  ticker: string;
+  name: string | null;
+  annual: FilingRef | null;
+  quarterly: FilingRef | null;
+  lastResults: string | null;
+  /** Estimated from the same quarter a year earlier. */
+  nextResults: string | null;
+  checked: string;
+  figures: {
+    currency: string;
+    revenue: { value: number; end: string; span: "quarter" | "year"; yoy: number | null } | null;
+    grossMargin: { value: number; end: string; prior: number | null } | null;
+    shares: { value: number; end: string; yoy: number | null } | null;
+    rpo: { value: number; end: string; yoy: number | null } | null;
+    capex: { value: number; end: string; span: "year" } | null;
+  } | null;
+}
+/** public/data/filings.json, written by scripts/filings.mjs. */
+export interface FilingsData {
+  updatedAt: string;
+  companies: Record<string, CompanyFilings>;
+}
+
 export interface Digest {
   date: string | null;
   window: { from: string | null; to: string | null };
@@ -161,6 +191,10 @@ export interface PenaltyScore {
 export interface EvidenceItem {
   claim: string;
   source: string;
+  /** Period or day the source describes (ISO date). */
+  asOf?: string;
+  /** The document itself, when we have checked it. */
+  url?: string;
   strength: "primary" | "media" | "analysis" | "social" | "rumor";
 }
 

@@ -35,7 +35,7 @@ export const THEMES: ThemeDef[] = [
     candidates: [
       { ticker: "IREN", role: "controls the scarce layer", whyRanked: "Owns energized sites + interconnect pipeline outright; conversion optionality per contract" },
       { ticker: "CRWV", role: "controls scale in the operating layer", whyRanked: "Largest contracted GPU fleet; backlog quality vs leverage is the debate" },
-      { ticker: "NBIS", role: "supplies the scarce layer, self-funded", whyRanked: "Cash-funded buildout avoids the sector's refinancing risk" },
+      { ticker: "NBIS", role: "supplies the scarce layer", whyRanked: "Customers now prepay for much of the buildout, but debt grew quickly in 2026" },
       { ticker: "CIFR", role: "supplies the scarce layer", whyRanked: "Anchor hyperscaler hosting deal validates the site pipeline" },
       { ticker: "WULF", role: "supplies the scarce layer", whyRanked: "Very large announced TCV vs size; contract quality is the verification job" },
       { ticker: "APLD", role: "supplies the scarce layer", whyRanked: "Build-to-suit campuses; each signed lease de-risks, financing is the constraint" },
@@ -78,10 +78,14 @@ export const THEMES: ThemeDef[] = [
     candidates: [
       { ticker: "COHR", role: "controls the scarce layer", whyRanked: "Vertical integration down to InP lasers — the hard-to-replicate piece" },
       { ticker: "FN", role: "controls the manufacturing layer", whyRanked: "Standard-agnostic: builds for every vendor, wins regardless of which module maker wins" },
-      { ticker: "LITE", role: "supplies the scarce layer", whyRanked: "Laser chips + hyperscaler supply agreements shifting it toward captive capacity" },
+      { ticker: "LITE", role: "controls the scarce layer", whyRanked: "Its own indium phosphide laser fabs, with output already being allocated" },
+      { ticker: "AXTI", role: "supplies the scarce layer", whyRanked: "The wafers those lasers are grown on; export permits decide what ships" },
+      { ticker: "SOI", role: "supplies the scarce layer", whyRanked: "Starting wafers for silicon photonics, backed by customer deposits" },
+      { ticker: "MTSI", role: "supplies an adjacent layer", whyRanked: "Analog chips and photodetectors in most module designs; steadier than pure optics" },
+      { ticker: "SMTC", role: "supplies an adjacent layer", whyRanked: "Signal chips for both light and copper, in a field with many designers" },
       { ticker: "CRDO", role: "controls an adjacent chokepoint", whyRanked: "Copper reach at low power — the sweet spot widens with every speed bump" },
       { ticker: "ALAB", role: "supplies an adjacent layer", whyRanked: "Connectivity silicon with superlinear content growth, but concentration + multiple risk" },
-      { ticker: "AAOI", role: "benefits from the trend", whyRanked: "Re-qualification story into a tight market — needs order evidence before ranking higher" },
+      { ticker: "AAOI", role: "benefits from the trend", whyRanked: "Growing fast into a tight market, but three customers are about 92% of revenue" },
     ],
     popularButLower: [
       { name: "Module-assembly pure plays", why: "The most visible layer but the least defensible — pricing compresses there first every cycle" },
@@ -249,7 +253,7 @@ export const THEMES: ThemeDef[] = [
   {
     id: "robotics",
     title: "Robotics / humanoids",
-    keywords: ["robot", "robotics", "humanoid", "actuator", "机器人", "人形"],
+    keywords: ["robot", "robotics", "rare earth", "magnet", "稀土", "磁体", "humanoid", "actuator", "机器人", "人形"],
     systemChange:
       "If humanoid/general robotics scales, demand concentrates in precision motion components with automotive-grade reliability — the layers with decades of process know-how and few qualified suppliers.",
     layers: [
@@ -259,7 +263,9 @@ export const THEMES: ThemeDef[] = [
       { name: "Force/torque & vision sensors", rationale: "Growing supplier base; differentiated at the high end", scarcity: 1 },
       { name: "Robot integrators / humanoid OEMs", rationale: "The visible layer — crowded, capital-hungry, story-rich", scarcity: 0 },
     ],
-    candidates: [],
+    candidates: [
+      { ticker: "MP", role: "supplies the scarce layer", whyRanked: "Rare-earth magnets outside China; robots are a small, later part of demand" },
+    ],
     popularButLower: [
       { name: "Humanoid OEM story stocks", why: "The integrator layer is where the hype concentrates and the least scarce link in the chain — rank the reducers and magnets first" },
     ],
@@ -274,8 +280,118 @@ export const THEMES: ThemeDef[] = [
       "Export controls on magnets re-routing the chain",
     ],
     nextChecks: [
-      "This theme's candidate universe is mostly non-US-listed — build it from the skill's market-source playbook (Japan/Korea/Taiwan filings) before ranking companies",
+      "Only one candidate here is US-listed; the reducer makers that matter most file in Japan, so read their reports before ranking further",
       "Track one reducer maker's monthly orders as the theme's demand proxy",
+    ],
+  },
+  {
+    id: "packaging",
+    title: "Advanced packaging",
+    keywords: ["packaging", "cowos", "osat", "soic", "封装", "封测"],
+    systemChange:
+      "One chip can no longer do the job, so AI processors are assembled from several chips and memory stacks placed side by side. Joining them became as hard as making them, and packaging lines now decide how many accelerators ship.",
+    layers: [
+      { name: "Leading-edge packaging (CoWoS class)", rationale: "Concentrated at TSMC; new lines take a year or more and yields are learned slowly", scarcity: 3 },
+      { name: "Inspection & metrology", rationale: "A flaw found late ruins several expensive chips at once, so checks multiply with every layer", scarcity: 2 },
+      { name: "Substrates", rationale: "Large, flat, many-layered boards with few qualified makers", scarcity: 2 },
+      { name: "Outsourced packaging & test", rationale: "Takes the overflow; more suppliers and lower margins", scarcity: 1 },
+    ],
+    candidates: [
+      { ticker: "TSM", role: "controls the scarce layer", whyRanked: "Its packaging schedule is everyone else's shipping schedule" },
+      { ticker: "ONTO", role: "supplies the scarce layer", whyRanked: "Inspection steps grow with every stacked layer" },
+      { ticker: "CAMT", role: "supplies the scarce layer", whyRanked: "Same niche as ONTO, more exposed to memory makers" },
+      { ticker: "AMKR", role: "benefits from the trend", whyRanked: "Overflow work and a US plant, but margins near 18% show limited control" },
+      { ticker: "INTC", role: "benefits from the trend", whyRanked: "A possible second source for customers who want one outside Taiwan" },
+    ],
+    popularButLower: [
+      { name: "Packaging companies without AI customers", why: "Ordinary packaging has spare capacity; the shortage is only at the leading edge" },
+    ],
+    evidencePaths: [
+      "TSMC quarterly calls: packaging capacity added this year and next",
+      "Amkor 10-Q: capex, customer advances and gross margin",
+      "Order announcements from inspection-tool makers",
+    ],
+    risks: [
+      "TSMC catches up and the overflow disappears",
+      "Panel or glass-based methods change who is qualified",
+      "Accelerator demand pauses while new lines are still opening",
+    ],
+    nextChecks: [
+      "Compare planned packaging capacity with accelerator shipment forecasts",
+      "See whether Amkor's gross margin rises above 20%",
+      "Track lead times for inspection tools",
+    ],
+  },
+  {
+    id: "materials",
+    title: "Semiconductor materials & substrates",
+    keywords: ["material", "substrate", "indium", "gallium", "glass core", "材料", "衬底", "磷化铟", "砷化镓", "玻璃基板"],
+    systemChange:
+      "Light-based links and larger packages need materials that were niche products a few years ago. The makers are small and slow to expand, and some rely on minerals under export control, so a cheap wafer can hold up a very expensive system.",
+    layers: [
+      { name: "Indium phosphide wafers", rationale: "Few makers, long crystal-growth learning, and Chinese export permits on top", scarcity: 3 },
+      { name: "Photonics-SOI wafers", rationale: "One dominant supplier; customers now pay deposits to reserve capacity", scarcity: 3 },
+      { name: "Refined indium, gallium and germanium", rationale: "By-products of other metals, refined mostly in China, so supply does not follow price", scarcity: 2 },
+      { name: "Glass-core substrates", rationale: "Promising but early; little revenue to check yet", scarcity: 1 },
+    ],
+    candidates: [
+      { ticker: "SOI", role: "controls the scarce layer", whyRanked: "Leading maker of photonics wafers with about $1.2B in customer commitments" },
+      { ticker: "AXTI", role: "supplies the scarce layer", whyRanked: "Indium phosphide sales are surging; permits are the open question" },
+      { ticker: "GLW", role: "supplies an adjacent layer", whyRanked: "Fiber demand is real today; glass substrates are still a possibility" },
+    ],
+    popularButLower: [
+      { name: "Small miners that mention gallium or germanium", why: "The constraint is refining and permits, not finding ore" },
+    ],
+    evidencePaths: [
+      "AXT filings: export permits, prepayments and capacity",
+      "Soitec half-year report: reservation agreements and deposits",
+      "Chinese Ministry of Commerce export-control notices",
+    ],
+    risks: [
+      "Several makers expand together and prices fall",
+      "Export rules change overnight in either direction",
+      "Customers reserve more than they need, then cancel",
+    ],
+    nextChecks: [
+      "Follow indium phosphide wafer prices each quarter",
+      "Compare announced expansions with their completion dates",
+      "Check who paid deposits and whether they can be refunded",
+    ],
+  },
+  {
+    id: "space",
+    title: "Space, satellites & spectrum",
+    keywords: ["space", "satellite", "spectrum", "rocket", "starlink", "orbit", "太空", "卫星", "频谱", "火箭", "航天"],
+    systemChange:
+      "Satellites are moving from serving dishes to serving ordinary phones. That needs many large satellites, frequent launches and, above all, the legal right to use radio frequencies that phones already understand.",
+    layers: [
+      { name: "Usable spectrum", rationale: "Finite, licensed country by country, and mostly already owned", scarcity: 3 },
+      { name: "Frequent, affordable launch", rationale: "One company flies most missions, and rivals must buy from it", scarcity: 3 },
+      { name: "Satellite manufacturing at volume", rationale: "Building one a week is a different skill from building one a year", scarcity: 2 },
+      { name: "Ground stations & user devices", rationale: "More suppliers and standard parts", scarcity: 1 },
+    ],
+    candidates: [
+      { ticker: "SPCX", role: "controls the scarce layer", whyRanked: "Launch leader that also runs the largest network; AI compute now outweighs both" },
+      { ticker: "RKLB", role: "supplies the scarce layer", whyRanked: "The best-placed alternative if its larger rocket flies" },
+      { ticker: "ASTS", role: "benefits from the trend", whyRanked: "Bold phone service with little revenue so far, and it depends on others for launch" },
+    ],
+    popularButLower: [
+      { name: "Space tourism and lunar story stocks", why: "Exciting, but nobody downstream is waiting for them" },
+    ],
+    evidencePaths: [
+      "FCC filings: spectrum licences and transfers",
+      "Company reports: satellites in orbit against the plan",
+      "Backlog split between firm contracts and options",
+    ],
+    risks: [
+      "Launch failures stop a whole fleet for months",
+      "Regulators limit power levels or refuse licences",
+      "Companies sell shares repeatedly before earning money",
+    ],
+    nextChecks: [
+      "Count satellites launched, not satellites announced",
+      "Read who owns each frequency band and until when",
+      "Watch the first flight of Rocket Lab's Neutron in 2027",
     ],
   },
 ];

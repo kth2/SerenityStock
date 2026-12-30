@@ -13,7 +13,10 @@ import { cik10, summarize } from "./lib/filings.mjs";
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const OUT = path.join(root, "public", "data", "filings.json");
 const KNOWLEDGE = path.join(root, "src", "lib", "serenity", "knowledge.ts");
-const UA = process.env.SEC_USER_AGENT || "SerenityStock research app (https://github.com/kth2/SerenityStock)";
+// The SEC refuses requests that do not name a contact address. It must be a
+// real one, so it comes from a repository secret and this step waits for it.
+const CONTACT = process.env.SEC_CONTACT_EMAIL?.trim();
+const UA = `SerenityStock ${CONTACT}`;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function get(url) {
@@ -27,9 +30,12 @@ async function get(url) {
 }
 
 async function main() {
+  if (!CONTACT) {
+    console.log("SEC_CONTACT_EMAIL is not set; skipping filings (the app falls back to its checked sources).");
+    return;
+  }
   const source = await readFile(KNOWLEDGE, "utf8");
   const tickers = [...source.matchAll(/^ {2}([A-Z]{1,5}): \{$/gm)].map((m) => m[1]);
-  for (const t of (process.env.EXTRA_TICKERS ?? "").split(/\s+/)) if (t && !tickers.includes(t)) tickers.push(t);
   if (!tickers.length) throw new Error("no tickers found in knowledge.ts");
 
   let previous = {};

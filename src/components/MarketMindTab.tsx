@@ -3,15 +3,17 @@ import { AlertTriangle, Trash2, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
+import { SimReviewCard } from "@/components/SimReviewCard";
 import { MarketMindReportView } from "@/components/MarketMindReport";
 import { useSimulationHistory } from "@/hooks/useSimulationHistory";
 import { LocalMarketMindEngine, TARGET_CALLS } from "@/lib/marketmind/engine";
 import type { MarketMindReport, SimulationProgress } from "@/lib/marketmind/types";
+import { loadReviews, reviewDue, tally } from "@/lib/marketmind/review";
 import { aiConfigured } from "@/lib/serenity/ai";
 import { useAiConfig } from "@/hooks/useAiConfig";
 import { humanMessage } from "@/lib/messages";
 import { useI18n } from "@/lib/i18n";
-import type { MentionsData, TickerAggregate } from "@/types";
+import type { MentionsData, QuotesData, TickerAggregate } from "@/types";
 
 const PHASE_ZH: Partial<Record<SimulationProgress["phase"], string>> = {
   serenity: "先弄清楚情况…",
@@ -33,10 +35,11 @@ const VOICES = [
 
 interface MarketMindTabProps {
   data: MentionsData | null;
+  quotes: QuotesData | null;
   onOpenAiSettings: () => void;
 }
 
-export function MarketMindTab({ data, onOpenAiSettings }: MarketMindTabProps) {
+export function MarketMindTab({ data, quotes, onOpenAiSettings }: MarketMindTabProps) {
   const { t, tx, lang } = useI18n();
   const [query, setQuery] = useState("");
   const [running, setRunning] = useState(false);
@@ -54,6 +57,12 @@ export function MarketMindTab({ data, onOpenAiSettings }: MarketMindTabProps) {
   }, [data]);
 
   const aiOn = aiConfigured(aiConfig);
+
+  const priceOf = (r: MarketMindReport) =>
+    r.serenity.kind === "theme" || r.serenity.kind === "comparison" ? undefined : quotes?.quotes?.[r.serenity.ticker];
+  const [reviews, setReviews] = useState(loadReviews);
+  const done = tally(history.map((h) => reviews[h.id]).filter(Boolean));
+  const doneCount = done.bull + done.base + done.bear + done.none;
 
   async function run(raw: string) {
     const q = raw.trim();
@@ -78,7 +87,8 @@ export function MarketMindTab({ data, onOpenAiSettings }: MarketMindTabProps) {
       );
       if (controller.signal.aborted) return;
       setReport(result);
-      save(result);
+      const q0 = priceOf(result);
+      save(result, q0 ? { price: q0.price, currency: q0.currency } : undefined);
     } catch (err) {
       if ((err as Error)?.name === "AbortError") return;
       setError(err instanceof Error ? err.message : "Simulation failed.");
@@ -167,6 +177,14 @@ export function MarketMindTab({ data, onOpenAiSettings }: MarketMindTabProps) {
                 <X className="h-5 w-5" />
               </button>
             </div>
+            <SimReviewCard
+              key={report.id}
+              report={report}
+              mark={history.find((h) => h.id === report.id)?.mark}
+              quote={priceOf(report)}
+              review={reviews[report.id]}
+              onSaved={setReviews}
+            />
             <MarketMindReportView report={report} />
           </CardContent>
         </Card>
@@ -189,6 +207,14 @@ export function MarketMindTab({ data, onOpenAiSettings }: MarketMindTabProps) {
       {history.length > 0 && (
         <section>
           <h3 className="mb-2 text-base font-semibold">{t("mm.history")}</h3>
+          {doneCount > 0 && (
+            <p className="mb-3 text-sm leading-relaxed text-muted-foreground">
+              {tx(
+                `复盘过 ${doneCount} 次：最接近乐观 ${done.bull} 次，中性 ${done.base} 次，悲观 ${done.bear} 次，都不像 ${done.none} 次。${doneCount < 5 ? "次数还少，先别下结论。" : ""}`,
+                `${doneCount} reviewed: closest to bull ${done.bull}, base ${done.base}, bear ${done.bear}, none ${done.none}. ${doneCount < 5 ? "Too few to conclude anything yet." : ""}`,
+              )}
+            </p>
+          )}
           <ul className="divide-y divide-border/70 rounded-xl border border-border">
             {history.map((h) => (
               <li key={h.id} className="flex items-center">
@@ -204,6 +230,8 @@ export function MarketMindTab({ data, onOpenAiSettings }: MarketMindTabProps) {
                   <span className="block truncate text-[15px]">{h.query}</span>
                   <span className="block text-[13px] text-muted-foreground">
                     {new Date(h.createdAt).toLocaleDateString(lang === "zh" ? "zh-CN" : "en-GB", { month: "short", day: "numeric" })}
+                    {reviewDue(h.createdAt, h.id in reviews, Date.now()) && <span className="text-yellow-300">{tx("，可以复盘了", ", ready to review")}</span>}
+                    {h.id in reviews && tx("，已复盘", ", reviewed")}
                   </span>
                 </button>
                 <button

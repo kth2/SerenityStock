@@ -14,7 +14,7 @@ import type {
   ThemeAnalysis,
   TickerAggregate,
 } from "@/types";
-import { KNOWLEDGE, buildAiInfraChain, type TickerKnowledge } from "./knowledge";
+import { KNOWLEDGE, buildChain, type TickerKnowledge } from "./knowledge";
 import { scoreCard } from "./scorecard";
 import { matchTheme, THEMES, type ThemeDef } from "./themes";
 
@@ -78,7 +78,7 @@ export function runSerenityAnalysis(
     mode: "simulated",
     whatItConstrains: k.whatItConstrains,
     chainPosition: k.chainPosition,
-    chain: buildAiInfraChain(k.layer, k.scarceLayers),
+    chain: buildChain(k.chain ?? "ai", k.layer, k.scarceLayers),
     scarceLayers: k.scarceLayers,
     ...sc,
     marketMayMiss: k.marketMayMiss,

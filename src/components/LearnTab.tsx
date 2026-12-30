@@ -2,12 +2,13 @@ import { useMemo, useState } from "react";
 import { ArrowRight, Check, ChevronDown, Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { CaseStudies, FilingWalkthrough } from "@/components/AdvancedLessons";
 import { Term, TermBody } from "@/components/Term";
 import { useStoredSet } from "@/hooks/useStoredSet";
 import { GLOSSARY, type TermGroup } from "@/lib/learn/glossary";
 import { LESSONS, type Lesson } from "@/lib/learn/lessons";
 import { runSerenityAnalysis } from "@/lib/serenity/engine";
-import { buildAiInfraChain, KNOWLEDGE } from "@/lib/serenity/knowledge";
+import { buildChain, KNOWLEDGE } from "@/lib/serenity/knowledge";
 import { layerName } from "@/lib/serenity/localize";
 import { FACTOR_LABELS, FACTOR_WEIGHTS, FACTOR_ZH } from "@/lib/serenity/scorecard";
 import { useI18n } from "@/lib/i18n";
@@ -97,18 +98,27 @@ function LessonCard({
 /** The chain from demand down to power, with the companies we cover in each. */
 function ChainMap({ onTry }: { onTry: (q: string) => void }) {
   const { lang, tx } = useI18n();
+  const [kind, setKind] = useState<"ai" | "space" | "robotics">("ai");
   const rows = useMemo(
     () =>
-      buildAiInfraChain("", []).map((l) => ({
+      buildChain(kind, "", []).map((l) => ({
         ...l,
         tickers: Object.entries(KNOWLEDGE)
-          .filter(([, k]) => k.layer === l.layer)
+          .filter(([, k]) => (k.chain ?? "ai") === kind && k.layer === l.layer)
           .map(([ticker]) => ({ ticker, score: runSerenityAnalysis(ticker).finalScore }))
           .sort((a, b) => b.score - a.score),
       })),
-    [],
+    [kind],
   );
   return (
+    <>
+    <div role="group" aria-label={tx("选择产业链", "Choose a chain")} className="mb-5 grid grid-cols-3 rounded-lg bg-muted/60 p-1 text-sm">
+      {([["ai", "AI", "AI"], ["space", "太空", "Space"], ["robotics", "机器人", "Robotics"]] as const).map(([id, zh, en]) => (
+        <button key={id} onClick={() => setKind(id)} aria-pressed={kind === id} className={cn("min-h-10 rounded-md font-medium", kind === id ? "bg-background text-foreground" : "text-muted-foreground")}>
+          {tx(zh, en)}
+        </button>
+      ))}
+    </div>
     <ol className="relative space-y-4 border-l-2 border-border pl-5">
       {rows.map((r) => {
         const [name, role] = layerName(r.layer, lang);
@@ -131,12 +141,13 @@ function ChainMap({ onTry }: { onTry: (q: string) => void }) {
                 ))}
               </div>
             ) : (
-              <p className="mt-1 text-[13px] text-muted-foreground">{tx("需求的起点，知识库未收录公司", "Where demand starts. No companies covered here.")}</p>
+              <p className="mt-1 text-[13px] text-muted-foreground">{tx("知识库还没有收录这一层的公司", "No companies covered in this layer yet")}</p>
             )}
           </li>
         );
       })}
     </ol>
+    </>
   );
 }
 
@@ -223,8 +234,8 @@ function Method() {
       <p>{tx("风险每 1 分扣 2 分。85 分以上是首要研究对象，70 以上优先研究，55 以上值得跟踪，其余算早期线索。", "Each risk point costs 2. Above 85 is a top research priority, above 70 high, above 55 worth tracking, and the rest are early leads.")}</p>
       <p>
         {tx(
-          "内置公司的评分来自人工整理的静态知识库，不会随新闻自动更新，请用列出的原始文件核实。方法改编自开源的 ",
-          "Scores for built-in companies come from a hand-curated knowledge base that does not update with the news, so check the filings listed. The method is adapted from the open-source ",
+          "评分是人工判断，不会随新闻自动更新。每家公司都标了核实日期，标黄的表示还没对照最新财报。方法改编自开源的 ",
+          "Scores are curated judgments that do not update with the news. Each company shows when it was last checked, and yellow means not yet checked against the latest results. The method is adapted from the open-source ",
         )}
         <a className="text-accent underline underline-offset-4" href="https://github.com/muxuuu/serenity-skill" target="_blank" rel="noreferrer noopener">
           serenity-skill
@@ -266,9 +277,20 @@ export function LearnTab({ onAnalyze }: { onAnalyze: (q: string) => void }) {
       </section>
 
       <section>
-        <h2 className="text-xl font-semibold tracking-tight">{tx("AI 产业链地图", "Map of the AI supply chain")}</h2>
+        <h2 className="mb-1 text-xl font-semibold tracking-tight">{tx("进阶：读一份真的财报", "Next: read a real filing")}</h2>
+        <FilingWalkthrough />
+      </section>
+
+      <section>
+        <h2 className="mb-1 text-xl font-semibold tracking-tight">{tx("聪明人是怎么看走眼的", "How clever people got it wrong")}</h2>
+        <p className="mb-4 text-[15px] leading-relaxed text-muted-foreground">{tx("三个真实案例。当时的理由，听起来都很有道理。", "Three real cases. At the time, each argument sounded sensible.")}</p>
+        <CaseStudies />
+      </section>
+
+      <section>
+        <h2 className="text-xl font-semibold tracking-tight">{tx("产业链地图", "Supply-chain maps")}</h2>
         <p className="mb-5 mt-1 text-[15px] leading-relaxed text-muted-foreground">
-          {tx("从需求一路往下看到电力。数字是", "From demand down to power. The number is the ")}
+          {tx("从需求一路往下看到源头。数字是", "From demand down to the source. The number is the ")}
           <Term id="score">{tx("卡点评分", "bottleneck score")}</Term>
           {tx("，点公司可以看拆解。", ". Tap a company for the full breakdown.")}
         </p>
