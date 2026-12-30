@@ -48,6 +48,8 @@ ok("url drops dashes and leading zeros", filingUrl("0000123", "0001-26-000009", 
     RevenueFromContractWithCustomerExcludingAssessedTax: { units: { USD: [f("2026-07-01", "2026-09-30", 200), f("2025-07-01", "2025-09-30", 7)] } },
     Revenues: { units: { USD: [f("2026-07-01", "2026-09-30", 300), f("2025-07-01", "2025-09-30", 240)] } } });
   ok("total revenue beats one line of business", keyFigures(part, "2026-12-30").revenue.yoy === 25, keyFigures(part, "2026-12-30").revenue);
+  part.facts["us-gaap"].CostOfRevenue = { units: { USD: [f("2026-07-01", "2026-09-30", 100)] } };
+  ok("no margin from a partial cost", keyFigures(part, "2026-12-30").grossMargin === null);
   const q4 = g({ Revenues: { units: { USD: [f("2025-10-01", "2026-09-30", 1000), f("2025-10-01", "2026-06-30", 650), f("2026-04-01", "2026-06-30", 250)] } } });
   const r = keyFigures(q4, "2026-12-30").revenue;
   ok("fourth quarter derived from the year", r.value === 350 && r.end === "2026-09-30" && r.span === "quarter", r);

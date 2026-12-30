@@ -142,11 +142,20 @@ export function keyFigures(facts, today) {
 
     const gp = flow(facts, ["GrossProfit"], currency).list;
     const cost = flow(facts, ["CostOfRevenue", "CostOfGoodsAndServicesSold", "CostOfSales"], currency).list;
+    // A company that reports revenue in parts usually reports cost in parts too,
+    // and one part's cost against all revenue would overstate the margin.
+    const split = REVENUE.some((name) =>
+      ["us-gaap", "ifrs-full"].some((tx) =>
+        (facts?.facts?.[tx]?.[name]?.units?.[currency] ?? []).some(
+          (x) => x.start === r0.start && x.end === r0.end && x.val < r0.val * 0.98,
+        ),
+      ),
+    );
     const marginAt = (x) => {
       if (!x || !x.val) return null;
       const same = (y) => y.end === x.end && y.start === x.start;
       const g = gp.find(same);
-      const c = cost.find(same);
+      const c = split ? null : cost.find(same);
       const v = g ? g.val / x.val : c ? 1 - c.val / x.val : null;
       return v == null ? null : Number((v * 100).toFixed(1));
     };
