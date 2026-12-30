@@ -13,10 +13,13 @@ const F = (o: any) => ({ updatedAt: "", companies: { COHR: { lastResults: null, 
 
 ok("SEC pattern date wins", nextResults("COHR", F({ nextResults: "2027-02-03", lastResults: "2026-11-04" }), today)?.basis === "pattern");
 ok("rough fallback from last results", nextResults("AAOI", null, today)?.date === "2027-02-11", nextResults("AAOI", null, today));
-ok("no data, no date", nextResults("VRT", null, today) === null);
+ok("no data, no date", nextResults("ZZZZ", null, today) === null);
+ok("no rough guess where the pattern is unreliable", nextResults("ASML", null, today) === null && nextResults("CAMT", null, today) === null && nextResults("TSM", null, today) === null);
 ok("past dates disappear", nextResults("AAOI", null, "2027-04-01") === null);
 ok("rough label is not a day", resultsLabel(nextResults("AAOI", null, today)!, "zh") === "约 2027年2月中旬", resultsLabel(nextResults("AAOI", null, today)!, "zh"));
-ok("unchecked profile flagged", profileFreshness("VRT", null, today)!.unchecked);
+ok("every profile checked", Object.keys(KNOWLEDGE).every((t) => !profileFreshness(t, null, today)!.unchecked));
+for (const [t, k] of Object.entries(KNOWLEDGE)) for (const e of k.evidence)
+  ok(`${t} evidence is sourced and dated`, !!e.url?.startsWith("https://") && /^\d{4}-\d{2}-\d{2}$/.test(e.asOf ?? "") && e.strength !== "social", e.claim);
 ok("checked profile is fresh", !profileFreshness("NBIS", null, today)!.outdated);
 ok("newer results make it outdated", profileFreshness("NBIS", { updatedAt: "", companies: { NBIS: { lastResults: "2027-02-12" } } } as any, "2027-02-13")!.outdated);
 

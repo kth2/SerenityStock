@@ -33,12 +33,12 @@ export const THEMES: ThemeDef[] = [
       { name: "Compute reselling / brokerage", rationale: "Lowest-moat layer; spot GPU rental commoditizes first as supply catches up", scarcity: 0 },
     ],
     candidates: [
-      { ticker: "IREN", role: "controls the scarce layer", whyRanked: "Owns energized sites + interconnect pipeline outright; conversion optionality per contract" },
-      { ticker: "CRWV", role: "controls scale in the operating layer", whyRanked: "Largest contracted GPU fleet; backlog quality vs leverage is the debate" },
+      { ticker: "IREN", role: "controls the scarce layer", whyRanked: "Owns powered sites and now earns 88% of revenue from AI; about $15B still to fund this fiscal year" },
+      { ticker: "CRWV", role: "controls scale in the operating layer", whyRanked: "The largest contracted backlog here at about $132B, but interest is four times operating profit" },
       { ticker: "NBIS", role: "supplies the scarce layer", whyRanked: "Customers now prepay for much of the buildout, but debt grew quickly in 2026" },
-      { ticker: "CIFR", role: "supplies the scarce layer", whyRanked: "Anchor hyperscaler hosting deal validates the site pipeline" },
-      { ticker: "WULF", role: "supplies the scarce layer", whyRanked: "Very large announced TCV vs size; contract quality is the verification job" },
-      { ticker: "APLD", role: "supplies the scarce layer", whyRanked: "Build-to-suit campuses; each signed lease de-risks, financing is the constraint" },
+      { ticker: "CIFR", role: "supplies the scarce layer", whyRanked: "Long leases signed, first rent just recorded; current revenue is still small" },
+      { ticker: "WULF", role: "supplies the scarce layer", whyRanked: "Rent is now most of revenue and Anthropic has signed, but shares grew about 43% in a year" },
+      { ticker: "APLD", role: "supplies the scarce layer", whyRanked: "About $36B of leases, with 250 MW running out of about 1,410 MW" },
     ],
     popularButLower: [
       { name: "Pure GPU-rental marketplaces / compute brokers", why: "No control of power or contracts — the layer commoditizes first when supply normalizes" },
@@ -67,7 +67,7 @@ export const THEMES: ThemeDef[] = [
     title: "AI optical interconnect / CPO",
     keywords: ["cpo", "optic", "photonic", "transceiver", "interconnect", "800g", "1.6t", "co-packaged", "光互连", "光模块", "光通信", "硅光", "激光"],
     systemChange:
-      "Cluster scale-out makes the network the bottleneck: every GPU generation doubles link speeds, forcing 800G→1.6T transitions and pulling co-packaged optics from research into roadmaps. Laser capacity and qualification cycles gate the ramp.",
+      "Cluster scale-out makes the network the bottleneck: each GPU generation needs faster links, forcing the move from 800G to 1.6T and pulling co-packaged optics from research into roadmaps. Laser capacity and qualification cycles gate the ramp.",
     layers: [
       { name: "Laser dies & InP capacity", rationale: "Slowest to expand, yield-sensitive, few qualified fabs — the scarce layer", scarcity: 3 },
       { name: "Qualification slots at hyperscalers", rationale: "First to qualify at each speed grade locks sockets for years", scarcity: 2 },
@@ -76,15 +76,15 @@ export const THEMES: ThemeDef[] = [
       { name: "Copper alternatives (AEC/retimers)", rationale: "Adjacent layer that wins where optics are overkill — complements, not substitutes", scarcity: 1 },
     ],
     candidates: [
-      { ticker: "COHR", role: "controls the scarce layer", whyRanked: "Vertical integration down to InP lasers — the hard-to-replicate piece" },
-      { ticker: "FN", role: "controls the manufacturing layer", whyRanked: "Standard-agnostic: builds for every vendor, wins regardless of which module maker wins" },
+      { ticker: "COHR", role: "controls the scarce layer", whyRanked: "Makes its own lasers and doubled that capacity in a year, yet still buys some outside" },
+      { ticker: "FN", role: "controls the manufacturing layer", whyRanked: "Builds for many optics companies; a volume business at about 12% gross margin" },
       { ticker: "LITE", role: "controls the scarce layer", whyRanked: "Its own indium phosphide laser fabs, with output already being allocated" },
       { ticker: "AXTI", role: "supplies the scarce layer", whyRanked: "The wafers those lasers are grown on; export permits decide what ships" },
       { ticker: "SOI", role: "supplies the scarce layer", whyRanked: "Starting wafers for silicon photonics, backed by customer deposits" },
       { ticker: "MTSI", role: "supplies an adjacent layer", whyRanked: "Analog chips and photodetectors in most module designs; steadier than pure optics" },
       { ticker: "SMTC", role: "supplies an adjacent layer", whyRanked: "Signal chips for both light and copper, in a field with many designers" },
-      { ticker: "CRDO", role: "controls an adjacent chokepoint", whyRanked: "Copper reach at low power — the sweet spot widens with every speed bump" },
-      { ticker: "ALAB", role: "supplies an adjacent layer", whyRanked: "Connectivity silicon with superlinear content growth, but concentration + multiple risk" },
+      { ticker: "CRDO", role: "controls an adjacent chokepoint", whyRanked: "Copper cables with chips inside; revenue doubled, with one customer near half" },
+      { ticker: "ALAB", role: "supplies an adjacent layer", whyRanked: "Switch chips now lead its growth, and 53% of revenue comes from one direct customer" },
       { ticker: "AAOI", role: "benefits from the trend", whyRanked: "Growing fast into a tight market, but three customers are about 92% of revenue" },
     ],
     popularButLower: [
@@ -115,15 +115,15 @@ export const THEMES: ThemeDef[] = [
       "Gigawatt-scale AI campuses hit a grid built for slower growth: interconnection queues, transformer and switchgear lead times, and on-site power gear are now the longest lead-time items in the entire AI supply chain.",
     layers: [
       { name: "Grid interconnection & utility capacity", rationale: "Multi-year queues; nothing downstream matters until energization — the scarce layer", scarcity: 3 },
-      { name: "Transformers & switchgear", rationale: "60+ week lead times, few qualified manufacturers, slow capacity response", scarcity: 3 },
+      { name: "Transformers & switchgear", rationale: "Built to order, few qualified manufacturers, slow capacity response", scarcity: 3 },
       { name: "Power distribution & UPS inside the DC", rationale: "Tight and growing with rack density, but more suppliers than the grid layer", scarcity: 2 },
       { name: "Thermal management", rationale: "Liquid cooling shifting from optional to required; capacity tight", scarcity: 2 },
       { name: "Generation (nuclear/gas deals)", rationale: "Headline-heavy but long-dated; announcements outrun megawatts", scarcity: 1 },
     ],
     candidates: [
-      { ticker: "POWL", role: "controls the scarce layer", whyRanked: "Engineered-to-order switchgear with structural backlog re-rating" },
-      { ticker: "VRT", role: "controls the distribution/thermal layer", whyRanked: "Power + cooling with contracted backlog and a service-network moat" },
-      { ticker: "MOD", role: "benefits from the trend", whyRanked: "Cooling exposure, but does not control the tight layer — evidence quality gap vs VRT" },
+      { ticker: "POWL", role: "controls the scarce layer", whyRanked: "Backlog of $2.7B, nearly double a year ago; gas projects matter as much as data centers" },
+      { ticker: "VRT", role: "controls the distribution/thermal layer", whyRanked: "Power and cooling together; organic orders more than doubled, but the dollar backlog is disclosed only once a year" },
+      { ticker: "MOD", role: "benefits from the trend", whyRanked: "Data-center sales nearly doubled while margin fell, so it benefits without control" },
     ],
     popularButLower: [
       { name: "Nuclear/SMR story stocks", why: "The generation layer is real but decade-dated; announcements price in megawatts that don't exist yet" },
@@ -139,7 +139,7 @@ export const THEMES: ThemeDef[] = [
       "Grid constraints redirecting buildouts to other regions",
     ],
     nextChecks: [
-      "Book-to-bill for POWL/VRT next quarter",
+      "POWL's new orders against revenue, and VRT's year-end backlog in February",
       "Transformer lead-time trend in trade press",
       "Any hyperscaler commentary on energization as the gating item",
     ],
@@ -157,9 +157,9 @@ export const THEMES: ThemeDef[] = [
       { name: "Commodity DRAM/NAND", rationale: "Tightened indirectly as wafers shift to HBM — cyclical but supported", scarcity: 1 },
     ],
     candidates: [
-      { ticker: "MU", role: "controls the scarce layer", whyRanked: "One of three HBM suppliers; sold-out capacity with filing-grade evidence" },
-      { ticker: "ONTO", role: "supplies the scarce layer", whyRanked: "Packaging process control rides HBM capex regardless of which memory maker wins" },
-      { ticker: "CAMT", role: "supplies the scarce layer", whyRanked: "Same layer as ONTO; announced-order aggregation is a leading indicator" },
+      { ticker: "MU", role: "controls the scarce layer", whyRanked: "One of three HBM suppliers; 2027 output is sold out with price settled" },
+      { ticker: "ONTO", role: "supplies the scarce layer", whyRanked: "Inspection tools for both HBM and processor packaging, half and half" },
+      { ticker: "CAMT", role: "supplies the scarce layer", whyRanked: "About 80% of revenue is advanced packaging, with orders covering about a year" },
     ],
     popularButLower: [
       { name: "Pure compute/GPU names as a memory play", why: "They consume the scarce layer rather than control it — the pricing power sits upstream" },
@@ -192,9 +192,9 @@ export const THEMES: ThemeDef[] = [
       { name: "Cold plates & manifolds", rationale: "Component layer scaling fast; more suppliers emerging", scarcity: 1 },
     ],
     candidates: [
-      { ticker: "VRT", role: "controls the layer", whyRanked: "Contracted backlog + global service footprint — the evidence-quality leader" },
-      { ticker: "MOD", role: "benefits from the trend", whyRanked: "Converted legacy capacity; re-rating depends on data-center mix continuing to climb" },
-      { ticker: "CLS", role: "adjacent integrator", whyRanked: "Liquid-cooled rack integration know-how rides the transition" },
+      { ticker: "VRT", role: "controls the layer", whyRanked: "The broadest supplier here, with sales up 61%" },
+      { ticker: "MOD", role: "benefits from the trend", whyRanked: "Now focused on cooling after shedding vehicle parts; margin has to recover" },
+      { ticker: "CLS", role: "adjacent integrator", whyRanked: "Builds complete AI racks, so it meets the cooling change as an assembler" },
     ],
     popularButLower: [
       { name: "Small-cap cooling story stocks", why: "The transition is real but the skill demands contracted-backlog evidence — most have narrative only" },
@@ -209,7 +209,7 @@ export const THEMES: ThemeDef[] = [
       "A rack-architecture shift changing the cooling bill of materials",
     ],
     nextChecks: [
-      "VRT thermal orders next quarter",
+      "VRT's organic order growth next quarter (it does not publish the amount)",
       "MOD data-center segment mix trajectory",
       "New entrants' capacity announcements",
     ],
@@ -227,10 +227,10 @@ export const THEMES: ThemeDef[] = [
       { name: "White-box assembly", rationale: "Commodity layer hyperscalers use for leverage", scarcity: 0 },
     ],
     candidates: [
-      { ticker: "AVGO", role: "controls the silicon layer", whyRanked: "Merchant switch silicon + custom XPU — wins both outcomes" },
-      { ticker: "ANET", role: "controls the systems layer", whyRanked: "EOS + hyperscaler design wins; white-box is the standing debate" },
-      { ticker: "CRDO", role: "supplies the attach layer", whyRanked: "AECs/retimers scale with port speeds" },
-      { ticker: "CLS", role: "supplies the build layer", whyRanked: "Hyperscaler networking programs with margin evidence" },
+      { ticker: "AVGO", role: "controls the silicon layer", whyRanked: "Sells both switch chips and custom AI processors; AI is 63% of revenue" },
+      { ticker: "ANET", role: "controls the systems layer", whyRanked: "Fastest growth since listing; two customers were 42% of 2025 revenue" },
+      { ticker: "CRDO", role: "supplies the attach layer", whyRanked: "Short-distance cables inside AI racks; dependent on a few customers" },
+      { ticker: "CLS", role: "supplies the build layer", whyRanked: "Builds switches for cloud companies; three customers are 66% of revenue" },
     ],
     popularButLower: [
       { name: "White-box assemblers", why: "Volume without pricing power — the classic 'benefits but doesn't control' profile" },
@@ -297,11 +297,11 @@ export const THEMES: ThemeDef[] = [
       { name: "Outsourced packaging & test", rationale: "Takes the overflow; more suppliers and lower margins", scarcity: 1 },
     ],
     candidates: [
-      { ticker: "TSM", role: "controls the scarce layer", whyRanked: "Its packaging schedule is everyone else's shipping schedule" },
-      { ticker: "ONTO", role: "supplies the scarce layer", whyRanked: "Inspection steps grow with every stacked layer" },
-      { ticker: "CAMT", role: "supplies the scarce layer", whyRanked: "Same niche as ONTO, more exposed to memory makers" },
+      { ticker: "TSM", role: "controls the scarce layer", whyRanked: "Makes most leading AI chips and packages them; its capacity sets the pace for others" },
+      { ticker: "ONTO", role: "supplies the scarce layer", whyRanked: "Packaging is about half of revenue, expected to grow over 80% in 2026" },
+      { ticker: "CAMT", role: "supplies the scarce layer", whyRanked: "More concentrated in packaging than Onto, at about 80% of revenue" },
       { ticker: "AMKR", role: "benefits from the trend", whyRanked: "Overflow work and a US plant, but margins near 18% show limited control" },
-      { ticker: "INTC", role: "benefits from the trend", whyRanked: "A possible second source for customers who want one outside Taiwan" },
+      { ticker: "INTC", role: "benefits from the trend", whyRanked: "A US second source on paper; outside customers are still a small part of foundry revenue" },
     ],
     popularButLower: [
       { name: "Packaging companies without AI customers", why: "Ordinary packaging has spare capacity; the shortage is only at the leading edge" },
