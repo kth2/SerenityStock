@@ -246,6 +246,10 @@ export function AnalyzeTab({ data, analyses, quotes, request, onOpenAiSettings }
                 <button
                   onClick={() => {
                     cancel();
+                    // Built-in answers are recomputed so an old visit cannot
+                    // show a profile we have since corrected. AI answers cost a
+                    // call and are kept as they were.
+                    if (!wouldUseAi(h.query)) return void analyze(h.query);
                     setQuery(h.query);
                     setWarning(null);
                     setCurrent({ query: h.query, result: h.result });

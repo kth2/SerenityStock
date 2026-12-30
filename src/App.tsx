@@ -5,11 +5,12 @@ import { AnalyzeTab } from "@/components/AnalyzeTab";
 import { Header } from "@/components/Header";
 import { LearnTab } from "@/components/LearnTab";
 import { MarketMindTab } from "@/components/MarketMindTab";
-import { TickerTable } from "@/components/TickerTable";
+import { CompaniesTab } from "@/components/TickerTable";
 import { TodayTab } from "@/components/TodayTab";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { FilingsContext } from "@/lib/filingsContext";
 import { announceAiConfig } from "@/hooks/useAiConfig";
 import { useData } from "@/hooks/useData";
 import { useI18n } from "@/lib/i18n";
@@ -26,11 +27,12 @@ type TabId = (typeof TABS)[number]["id"];
 const tabFromHash = (): TabId => TABS.find((t) => `#${t.id}` === window.location.hash)?.id ?? "today";
 
 export default function App() {
-  const { data, analyses, quotes, loading, error, offline, refreshing, refresh } = useData();
+  const { data, analyses, quotes, filings, loading, error, offline, refreshing, refresh } = useData();
   const { t, tx } = useI18n();
   const [tab, setTabState] = useState<TabId>(tabFromHash);
   const [ticker, setTicker] = useState<string | null>(null);
   const [request, setRequest] = useState<{ query: string; n: number } | null>(null);
+  const [companiesView, setCompaniesView] = useState<"talk" | "notes" | "dates">("talk");
   const [aiOpen, setAiOpen] = useState(false);
 
   // The tab lives in the address, so Back works and a tab can be bookmarked.
@@ -52,8 +54,17 @@ export default function App() {
     },
     [setTab],
   );
+  const openCompanies = useCallback(
+    (view: "notes" | "dates") => {
+      setTicker(null);
+      setCompaniesView(view);
+      setTab("tickers");
+    },
+    [setTab],
+  );
   const openTicker = useCallback(
     (id: string) => {
+      setCompaniesView("talk");
       setTicker(id);
       setTab("tickers");
     },
@@ -78,6 +89,7 @@ export default function App() {
   );
 
   return (
+    <FilingsContext.Provider value={filings}>
     <div className="flex min-h-[100dvh] flex-col">
       <Header offline={offline} onOpenAi={openAi} />
 
@@ -112,6 +124,8 @@ export default function App() {
               onAnalyze={analyze}
               onTicker={openTicker}
               onLearn={() => setTab("learn")}
+              onCompanies={openCompanies}
+              onWhatIf={() => setTab("whatif")}
             />
           ) : (
             missing
@@ -123,12 +137,12 @@ export default function App() {
           <AnalyzeTab data={data} analyses={analyses} quotes={quotes} request={request} onOpenAiSettings={openAi} />
         </TabsContent>
         <TabsContent value="whatif" keepMounted>
-          <MarketMindTab data={data} onOpenAiSettings={openAi} />
+          <MarketMindTab data={data} quotes={quotes} onOpenAiSettings={openAi} />
         </TabsContent>
 
         <TabsContent value="tickers">
           {data ? (
-            <TickerTable data={data} quotes={quotes} selected={ticker} onSelect={setTicker} onAnalyze={analyze} />
+            <CompaniesTab data={data} quotes={quotes} selected={ticker} onSelect={setTicker} onAnalyze={analyze} initialView={companiesView} />
           ) : (
             missing
           )}
@@ -141,5 +155,6 @@ export default function App() {
 
       <AiSettings open={aiOpen} onClose={() => setAiOpen(false)} onSaved={announceAiConfig} />
     </div>
+    </FilingsContext.Provider>
   );
 }

@@ -1,12 +1,17 @@
 import { useState } from "react";
-import { BookOpenCheck, Check, ChevronDown, ExternalLink } from "lucide-react";
+import { BookOpenCheck, Check, ChevronDown, ExternalLink, NotebookPen } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
+import { Button } from "@/components/ui/button";
+import { ReportedFigures, ReviewStamp } from "@/components/CompanyFacts";
+import { NoteEditor } from "@/components/Notes";
 import { Term } from "@/components/Term";
+import { useNotes } from "@/hooks/useNotes";
+import { dayLabel } from "@/lib/company/calendar";
 import { useStoredSet } from "@/hooks/useStoredSet";
 import { useI18n } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
-import { isScored } from "@/lib/serenity/engine";
+import { isCurated, isScored } from "@/lib/serenity/engine";
 import { localizeResult } from "@/lib/serenity/localize";
 import {
   FACTOR_LABELS,
@@ -112,6 +117,9 @@ export function StructuredAnalysis({ analysis: raw }: { analysis: SerenityAnalys
   const penaltyName = (k: string) => (zh ? PENALTY_ZH[k] : PENALTY_LABELS[k]) ?? k;
   const strong = [...analysis.factors].sort((a, b) => b.rating - a.rating || b.weight - a.weight).slice(0, 2);
   const risks = analysis.penalties.filter((p) => p.rating > 0).sort((a, b) => b.rating - a.rating);
+  const [noting, setNoting] = useState(false);
+  const { notes } = useNotes();
+  const noted = notes.some((n) => n.ticker === analysis.ticker);
 
   return (
     <div className="space-y-7">
@@ -162,7 +170,15 @@ export function StructuredAnalysis({ analysis: raw }: { analysis: SerenityAnalys
             )}
           </p>
         )}
+        {analysis.mode !== "ai" && scored && <ReviewStamp ticker={analysis.ticker} />}
+        <Button variant="outline" className="mt-4 h-11 w-full sm:w-auto" onClick={() => setNoting(true)}>
+          <NotebookPen className="h-4 w-4" />
+          {noted ? tx("看看我写的想法", "See my note") : tx("记下我的想法", "Note my view")}
+        </Button>
+        {noting && <NoteEditor ticker={analysis.ticker} suggestions={analysis.weakeners} onClose={() => setNoting(false)} />}
       </header>
+
+      {isCurated(analysis.ticker) && <ReportedFigures ticker={analysis.ticker} />}
 
       <Section title={t("sec.marketMiss")}>
         <p className="max-w-[62ch] text-[15px] leading-[1.75]">{analysis.marketMayMiss}</p>
@@ -199,7 +215,17 @@ export function StructuredAnalysis({ analysis: raw }: { analysis: SerenityAnalys
                 </Badge>
                 <div className="min-w-0">
                   <p className="break-words leading-relaxed">{e.claim}</p>
-                  <p className="break-words text-[13px] text-muted-foreground">{e.source}</p>
+                  <p className="break-words text-[13px] text-muted-foreground">
+                    {e.url ? (
+                      <a href={e.url} target="_blank" rel="noreferrer noopener" className="inline-flex min-h-8 items-center gap-1 text-accent underline-offset-4 hover:underline">
+                        {e.source}
+                        <ExternalLink className="h-3 w-3" />
+                      </a>
+                    ) : (
+                      <>{e.source}{analysis.mode !== "ai" && scored && tx("（尚未附上原文）", " (document not linked yet)")}</>
+                    )}
+                    {e.asOf && <span className="ml-2">{tx("资料截至 ", "as of ")}{dayLabel(e.asOf, lang)}</span>}
+                  </p>
                 </div>
               </li>
             ))}
@@ -269,7 +295,7 @@ export function StructuredAnalysis({ analysis: raw }: { analysis: SerenityAnalys
       </div>
 
       <p className="text-[13px] leading-relaxed text-muted-foreground">
-        {analysis.mode !== "ai" && scored && tx("内容来自人工整理的静态知识库，不会随新闻自动更新。", "From a hand-curated knowledge base that does not update with the news. ")}
+        {analysis.mode !== "ai" && scored && tx("评分与文字是人工整理的判断，不会随新闻自动改变。", "The score and text are curated judgments and do not change with the news. ")}
         {t("disc.research")}
       </p>
     </div>

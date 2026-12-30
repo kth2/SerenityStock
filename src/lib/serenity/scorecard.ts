@@ -112,12 +112,12 @@ export function scorePlain(score: number, lang: "en" | "zh" = "en"): string {
     if (score >= 85) return "很像真正的卡点，值得最先研究。";
     if (score >= 70) return "控制力较强，值得花时间细读。";
     if (score >= 55) return "有意思，可以放进观察名单。";
-    return "目前信号偏弱，当作早期线索就好。";
+    return "控制力还不够强，或风险扣分较多。先看风险那一节。";
   }
   if (score >= 85) return "Looks like a strong bottleneck worth researching first.";
   if (score >= 70) return "A high-priority name to dig into.";
   if (score >= 55) return "Interesting enough to keep on the watchlist.";
-  return "Weak signal so far — treat it as an early lead, not a thesis.";
+  return "Its hold is not strong enough yet, or risks cost it many points. Read the risks first.";
 }
 
 export interface ScorecardResult {

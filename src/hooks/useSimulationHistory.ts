@@ -37,17 +37,24 @@ export function useSimulationHistory() {
     setHistory(load());
   }, []);
 
-  const save = useCallback((report: MarketMindReport) => {
+  const save = useCallback((report: MarketMindReport, mark?: StoredSimulation["mark"]) => {
     const entry: StoredSimulation = {
       id: report.id,
       query: report.query,
       createdAt: report.createdAt,
       report,
+      mark,
     };
     setHistory((prev) => {
       const next = [
         entry,
-        ...prev.filter((e) => e.query.toLowerCase() !== report.query.toLowerCase()),
+        // Re-running a query replaces today's attempt but keeps older ones: a
+        // month-old simulation is still needed for its review.
+        ...prev.filter(
+          (e) =>
+            e.query.toLowerCase() !== report.query.toLowerCase() ||
+            Date.parse(report.createdAt) - Date.parse(e.createdAt) > 7 * 864e5,
+        ),
       ].slice(0, MAX_ENTRIES);
       persist(next);
       return next;

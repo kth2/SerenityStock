@@ -67,9 +67,19 @@ export const THEMES = [
     id: "semicap",
     title: "Semis, packaging & equipment",
     keywords: [
-      "wafer", "foundry", "lithography", "packaging", "cowos", "substrate",
+      "wafer", "foundry", "lithography", "packaging", "cowos",
       "semiconductor", "fab ", "etch", "deposition", "node ", "yield",
     ],
+  },
+  {
+    id: "materials",
+    title: "Semiconductor materials & substrates",
+    keywords: ["substrate", "indium phosphide", "inp", "gallium arsenide", "gaas", "soi"],
+  },
+  {
+    id: "space",
+    title: "Space, satellites & spectrum",
+    keywords: ["satellite", "starlink", "spacex", "spectrum", "rocket", "orbital", "space sector", "space bottleneck"],
   },
   {
     id: "policy",

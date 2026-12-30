@@ -6,6 +6,12 @@ import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { PriceChip, SentimentBadge, SignalBadge } from "@/components/Signals";
 import { Term } from "@/components/Term";
+import { NotesList } from "@/components/Notes";
+import { ResultsCalendar } from "@/components/ResultsCalendar";
+import { useNotes } from "@/hooks/useNotes";
+import { isoDay, lastResults } from "@/lib/company/calendar";
+import { noteDue } from "@/lib/company/notes";
+import { useFilings } from "@/lib/filingsContext";
 import { isCurated } from "@/lib/serenity/engine";
 import { constraintOf } from "@/lib/serenity/localize";
 import { useI18n } from "@/lib/i18n";
@@ -23,9 +29,56 @@ interface TickerTableProps {
   selected: string | null;
   onSelect: (ticker: string | null) => void;
   onAnalyze: (ticker: string) => void;
+  initialView?: "talk" | "notes" | "dates";
 }
 
-export function TickerTable({ data, quotes, selected, onSelect, onAnalyze }: TickerTableProps) {
+type View = "talk" | "notes" | "dates";
+
+/** Three ways to follow companies: what is discussed, my notes, results dates. */
+export function CompaniesTab(props: TickerTableProps) {
+  const { tx } = useI18n();
+  const filings = useFilings();
+  const { notes } = useNotes();
+  const today = isoDay(new Date());
+  const due = notes.filter((n) => noteDue(n, lastResults(n.ticker, filings), today)).length;
+  const [view, setView] = useState<View>(props.initialView ?? "talk");
+  useEffect(() => {
+    if (props.selected) setView("talk");
+  }, [props.selected]);
+  const views: { id: View; label: string }[] = [
+    { id: "talk", label: tx("被提到的", "Discussed") },
+    { id: "notes", label: due ? tx(`我的笔记（${due}）`, `My notes (${due})`) : tx("我的笔记", "My notes") },
+    { id: "dates", label: tx("财报日历", "Results") },
+  ];
+  return (
+    <div>
+      <div role="group" aria-label={tx("个股页面", "Company views")} className="mb-5 grid grid-cols-3 rounded-lg bg-muted/60 p-1 text-sm">
+        {views.map((v) => (
+          <button key={v.id} onClick={() => setView(v.id)} aria-pressed={view === v.id} className={cn("min-h-10 rounded-md px-1 font-medium", view === v.id ? "bg-background text-foreground" : "text-muted-foreground")}>
+            {v.label}
+          </button>
+        ))}
+      </div>
+      {view === "talk" && <TickerTable {...props} />}
+      {view === "notes" && (
+        <>
+          <h2 className="text-[22px] font-semibold leading-snug tracking-tight">{tx("我的观察笔记", "My watch notes")}</h2>
+          <p className="mb-4 mt-1 text-[15px] leading-relaxed text-muted-foreground">{tx("先写下理由和认错条件，财报后再回来对照。", "Write your reason and what would prove it wrong, then compare after results.")}</p>
+          <NotesList onAnalyze={props.onAnalyze} />
+        </>
+      )}
+      {view === "dates" && (
+        <>
+          <h2 className="text-[22px] font-semibold leading-snug tracking-tight">{tx("接下来的财报", "Coming results")}</h2>
+          <p className="mb-4 mt-1 text-[15px] leading-relaxed text-muted-foreground">{tx("每家只看一两件事，比看完整份财报更有用。", "One or two things to look for beats reading everything.")}</p>
+          <ResultsCalendar onAnalyze={props.onAnalyze} />
+        </>
+      )}
+    </div>
+  );
+}
+
+function TickerTable({ data, quotes, selected, onSelect, onAnalyze }: TickerTableProps) {
   const { t, tx, lang } = useI18n();
   const [query, setQuery] = useState("");
   const [sortBy, setSortBy] = useState<SortKey>("signal");

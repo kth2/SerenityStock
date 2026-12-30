@@ -6,7 +6,14 @@ import { MentionFeed } from "@/components/MentionFeed";
 import { ScrapeButton } from "@/components/ScrapeButton";
 import { StatCards } from "@/components/StatCards";
 import { ThemeRadar } from "@/components/ThemeRadar";
+import { ResultsCalendar, useUpcoming } from "@/components/ResultsCalendar";
 import { TermBody } from "@/components/Term";
+import { useNotes } from "@/hooks/useNotes";
+import { useSimulationHistory } from "@/hooks/useSimulationHistory";
+import { isoDay, lastResults } from "@/lib/company/calendar";
+import { noteDue } from "@/lib/company/notes";
+import { useFilings } from "@/lib/filingsContext";
+import { loadReviews, reviewDue } from "@/lib/marketmind/review";
 import { briefing, freshness, pickOfDay, rangeLabel } from "@/lib/insights/briefing";
 import { buildPriorityBoard, latestPeriod } from "@/lib/insights/priorities";
 import { GLOSSARY } from "@/lib/learn/glossary";
@@ -23,9 +30,11 @@ interface TodayTabProps {
   onAnalyze: (query: string) => void;
   onTicker: (ticker: string) => void;
   onLearn: () => void;
+  onCompanies: (view: "notes" | "dates") => void;
+  onWhatIf: () => void;
 }
 
-export function TodayTab({ data, refresh, refreshing, onAnalyze, onTicker, onLearn }: TodayTabProps) {
+export function TodayTab({ data, refresh, refreshing, onAnalyze, onTicker, onLearn, onCompanies, onWhatIf }: TodayTabProps) {
   const { lang, tx, t } = useI18n();
   const [now, setNow] = useState(() => new Date());
   const [showData, setShowData] = useState(false);
@@ -42,6 +51,13 @@ export function TodayTab({ data, refresh, refreshing, onAnalyze, onTicker, onLea
   const lines = useMemo(() => (period ? briefing(period, board, lang) : []), [period, board, lang]);
   const fresh = freshness(data, now.getTime());
   const word = pickOfDay(GLOSSARY, now);
+  const filings = useFilings();
+  const { notes } = useNotes();
+  const upcoming = useUpcoming();
+  const notesDue = notes.filter((n) => noteDue(n, lastResults(n.ticker, filings), isoDay(now)));
+  const { history: sims } = useSimulationHistory();
+  const reviews = loadReviews();
+  const simsDue = sims.filter((s) => reviewDue(s.createdAt, s.id in reviews, now.getTime())).length;
   const reads = [...board.priority, ...board.quiet].slice(0, 3);
   const h = now.getHours();
   const hello =
@@ -85,6 +101,24 @@ export function TodayTab({ data, refresh, refreshing, onAnalyze, onTicker, onLea
         ) : null}
       </section>
 
+      {(notesDue.length > 0 || simsDue > 0) && (
+        <section className="rounded-xl border border-yellow-500/50 p-4">
+          <h3 className="text-base font-semibold">{tx("该回来看看了", "Time to look back")}</h3>
+          {notesDue.length > 0 && (
+            <button onClick={() => onCompanies("notes")} className="flex min-h-11 w-full items-center justify-between gap-3 text-left text-[15px]">
+              {tx(`你写过想法的 ${notesDue.map((n) => `$${n.ticker}`).join("、")} 可以对照了`, `Your notes on ${notesDue.map((n) => `$${n.ticker}`).join(", ")} are ready to compare`)}
+              <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground" />
+            </button>
+          )}
+          {simsDue > 0 && (
+            <button onClick={onWhatIf} className="flex min-h-11 w-full items-center justify-between gap-3 text-left text-[15px]">
+              {tx(`${simsDue} 次推演满 30 天，可以复盘`, `${simsDue} simulation${simsDue > 1 ? "s are" : " is"} 30 days old and ready to review`)}
+              <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground" />
+            </button>
+          )}
+        </section>
+      )}
+
       {reads.length > 0 && (
         <section>
           <h3 className="mb-2 text-base font-semibold">{tx("想多了解一点，从这里开始", "Go a little deeper")}</h3>
@@ -109,6 +143,17 @@ export function TodayTab({ data, refresh, refreshing, onAnalyze, onTicker, onLea
               </li>
             ))}
           </ul>
+        </section>
+      )}
+
+      {upcoming.length > 0 && (
+        <section>
+          <h3 className="mb-2 text-base font-semibold">{tx("接下来的财报", "Coming results")}</h3>
+          <ResultsCalendar onAnalyze={onAnalyze} limit={3} />
+          <button onClick={() => onCompanies("dates")} className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-accent hover:underline">
+            {tx("看全部日期", "See all dates")}
+            <ArrowRight className="h-4 w-4" />
+          </button>
         </section>
       )}
 

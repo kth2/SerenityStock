@@ -69,7 +69,7 @@ export function briefing(period: PeriodDigest, board: PriorityBoard, lang: Lang)
     const names = board.needsResearch.slice(0, 3).map((r) => `$${r.ticker}`).join(zh ? "、" : ", ");
     out.push(
       zh
-        ? `${names}${board.needsResearch.length > 3 ? " 等" : ""}还没有人研究过，所以没有卡点评分。`
+        ? `${names}${board.needsResearch.length > 3 ? " 等" : " "}还没有研究过，所以没有卡点评分。`
         : `${names}${board.needsResearch.length > 3 ? " and others" : ""} have not been researched, so they carry no bottleneck score.`,
     );
   }

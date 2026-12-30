@@ -206,4 +206,6 @@ export interface StoredSimulation {
   query: string;
   createdAt: string;
   report: MarketMindReport;
+  /** Price when it ran (single companies only), for the 30-day review. */
+  mark?: { price: number; currency: string | null };
 }
