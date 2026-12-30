@@ -1,4 +1,1700 @@
 {
- "updatedAt": null,
- "companies": {}
+ "updatedAt": "2026-12-30T06:49:55.179Z",
+ "companies": {
+  "VRT": {
+   "ticker": "VRT",
+   "cik": 1674101,
+   "name": "Vertiv Holdings Co",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-13",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-10-28",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm"
+   },
+   "lastResults": "2026-10-28",
+   "nextResults": "2027-02-10",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 4312800000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 61.2
+    },
+    "grossMargin": {
+     "value": 38.1,
+     "end": "2026-09-30",
+     "prior": 37.8
+    },
+    "shares": {
+     "value": 392682064,
+     "end": "2026-09-30",
+     "yoy": 0.4
+    },
+    "rpo": null,
+    "capex": {
+     "value": 220000000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "POWL": {
+   "ticker": "POWL",
+   "cik": 80420,
+   "name": "POWELL INDUSTRIES INC",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-11-17",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000143/powl-20260930.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-08-04",
+    "period": "2026-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000107/powl-20260630.htm"
+   },
+   "lastResults": "2026-11-16",
+   "nextResults": "2027-02-02",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 311740000,
+     "end": "2026-06-30",
+     "span": "quarter",
+     "yoy": 8.9
+    },
+    "grossMargin": {
+     "value": 30.6,
+     "end": "2026-06-30",
+     "prior": 30.7
+    },
+    "shares": {
+     "value": 36604000,
+     "end": "2026-06-30",
+     "yoy": 0.2
+    },
+    "rpo": {
+     "value": 2700000000,
+     "end": "2026-09-30",
+     "yoy": 92.9
+    },
+    "capex": {
+     "value": 18461000,
+     "end": "2026-09-30",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "MU": {
+   "ticker": "MU",
+   "cik": 723125,
+   "name": "MICRON TECHNOLOGY INC",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-10-09",
+    "period": "2026-09-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-12-18",
+    "period": "2026-12-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+   },
+   "lastResults": "2026-12-17",
+   "nextResults": "2027-03-17",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 63613000000,
+     "end": "2026-12-03",
+     "span": "quarter",
+     "yoy": 366.3
+    },
+    "grossMargin": {
+     "value": 86.7,
+     "end": "2026-12-03",
+     "prior": 56
+    },
+    "shares": {
+     "value": 1146000000,
+     "end": "2026-12-03",
+     "yoy": 0.7
+    },
+    "rpo": {
+     "value": 172000000000,
+     "end": "2026-12-03",
+     "yoy": null
+    },
+    "capex": {
+     "value": 30712000000,
+     "end": "2026-09-03",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "ANET": {
+   "ticker": "ANET",
+   "cik": 1596532,
+   "name": "Arista Networks, Inc.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-17",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-04",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm"
+   },
+   "lastResults": "2026-11-03",
+   "nextResults": "2027-02-11",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 3657600000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 58.5
+    },
+    "grossMargin": {
+     "value": 63.6,
+     "end": "2026-09-30",
+     "prior": 64.6
+    },
+    "shares": {
+     "value": 1278200000,
+     "end": "2026-09-30",
+     "yoy": 0.1
+    },
+    "rpo": null,
+    "capex": null
+   },
+   "checked": "2026-12-30"
+  },
+  "COHR": {
+   "ticker": "COHR",
+   "cik": 820318,
+   "name": "COHERENT CORP.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-08-14",
+    "period": "2026-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-04",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm"
+   },
+   "lastResults": "2026-11-04",
+   "nextResults": "2027-02-03",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 2370324000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 49.9
+    },
+    "grossMargin": {
+     "value": 39.1,
+     "end": "2026-09-30",
+     "prior": 36.6
+    },
+    "shares": {
+     "value": 202026000,
+     "end": "2026-09-30",
+     "yoy": 5.9
+    },
+    "rpo": null,
+    "capex": {
+     "value": 1102909000,
+     "end": "2026-06-30",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "FN": {
+   "ticker": "FN",
+   "cik": 1408710,
+   "name": "Fabrinet",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-08-18",
+    "period": "2026-06-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000028/fn-20260626.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-03",
+    "period": "2026-09-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000041/fn-20260925.htm"
+   },
+   "lastResults": "2026-11-02",
+   "nextResults": "2027-02-01",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 1474459000,
+     "end": "2026-09-25",
+     "span": "quarter",
+     "yoy": 50.7
+    },
+    "grossMargin": {
+     "value": 11.8,
+     "end": "2026-09-25",
+     "prior": 11.9
+    },
+    "shares": {
+     "value": 36233000,
+     "end": "2026-09-25",
+     "yoy": 0.4
+    },
+    "rpo": null,
+    "capex": {
+     "value": 252503000,
+     "end": "2026-06-26",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "CRDO": {
+   "ticker": "CRDO",
+   "cik": 1807794,
+   "name": "Credo Technology Group Holding Ltd",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-06-15",
+    "period": "2026-05-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-12-02",
+    "period": "2026-10-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm"
+   },
+   "lastResults": "2026-12-01",
+   "nextResults": "2027-03-01",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 540189000,
+     "end": "2026-10-31",
+     "span": "quarter",
+     "yoy": 101.5
+    },
+    "grossMargin": {
+     "value": 63.9,
+     "end": "2026-10-31",
+     "prior": 67.5
+    },
+    "shares": {
+     "value": 195283000,
+     "end": "2026-10-31",
+     "yoy": 4.1
+    },
+    "rpo": null,
+    "capex": {
+     "value": 57296000,
+     "end": "2026-05-02",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "ALAB": {
+   "ticker": "ALAB",
+   "cik": 1736297,
+   "name": "Astera Labs, Inc.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-20",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000010/alab-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-04",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm"
+   },
+   "lastResults": "2026-11-03",
+   "nextResults": "2027-02-09",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 584899000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 153.7
+    },
+    "grossMargin": {
+     "value": 72.3,
+     "end": "2026-09-30",
+     "prior": 76.2
+    },
+    "shares": {
+     "value": 184077000,
+     "end": "2026-09-30",
+     "yoy": 1.9
+    },
+    "rpo": null,
+    "capex": {
+     "value": 37544000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "MOD": {
+   "ticker": "MOD",
+   "cik": 67347,
+   "name": "MODEXUS SOLUTIONS, INC.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-05-27",
+    "period": "2026-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926066795/mod-20260331x10k.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-04",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926122523/mod-20260930x10q.htm"
+   },
+   "lastResults": "2026-11-03",
+   "nextResults": "2027-02-03",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 994400000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 34.6
+    },
+    "grossMargin": {
+     "value": 20.7,
+     "end": "2026-09-30",
+     "prior": 22.3
+    },
+    "shares": {
+     "value": 53900000,
+     "end": "2026-09-30",
+     "yoy": 0.2
+    },
+    "rpo": null,
+    "capex": {
+     "value": 143300000,
+     "end": "2026-03-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "CLS": {
+   "ticker": "CLS",
+   "cik": 1030894,
+   "name": "CELESTICA INC",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-27",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000011/cls-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-10-26",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/cls-20260930.htm"
+   },
+   "lastResults": "2026-10-26",
+   "nextResults": "2027-01-27",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 5829700000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 82.5
+    },
+    "grossMargin": {
+     "value": 11,
+     "end": "2026-09-30",
+     "prior": 13
+    },
+    "shares": {
+     "value": 121800000,
+     "end": "2026-09-30",
+     "yoy": 5.1
+    },
+    "rpo": null,
+    "capex": {
+     "value": 201200000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "ONTO": {
+   "ticker": "ONTO",
+   "cik": 704532,
+   "name": "ONTO INNOVATION INC.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-24",
+    "period": "2026-01-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-09",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526453859/onto-20260930.htm"
+   },
+   "lastResults": "2026-11-09",
+   "nextResults": "2027-02-18",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 409748000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 87.8
+    },
+    "grossMargin": {
+     "value": 54.8,
+     "end": "2026-09-30",
+     "prior": 50.7
+    },
+    "shares": {
+     "value": 49256000,
+     "end": "2026-09-30",
+     "yoy": 0.3
+    },
+    "rpo": null,
+    "capex": {
+     "value": 28513000,
+     "end": "2026-01-03",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "CAMT": {
+   "ticker": "CAMT",
+   "cik": 1109138,
+   "name": "CAMTEK LTD",
+   "annual": {
+    "form": "20-F",
+    "filed": "2026-03-19",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm"
+   },
+   "quarterly": null,
+   "lastResults": null,
+   "nextResults": null,
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 496072000,
+     "end": "2025-12-31",
+     "span": "year",
+     "yoy": 15.6
+    },
+    "grossMargin": {
+     "value": 50.5,
+     "end": "2025-12-31",
+     "prior": 48.9
+    },
+    "shares": {
+     "value": 49970,
+     "end": "2025-12-31",
+     "yoy": 1.2
+    },
+    "rpo": null,
+    "capex": {
+     "value": 14396000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "AVGO": {
+   "ticker": "AVGO",
+   "cik": 1730168,
+   "name": "Broadcom Inc.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-12-16",
+    "period": "2026-11-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-09-10",
+    "period": "2026-08-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+   },
+   "lastResults": "2026-12-09",
+   "nextResults": "2027-03-03",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 29591000000,
+     "end": "2026-08-02",
+     "span": "quarter",
+     "yoy": 85.5
+    },
+    "grossMargin": {
+     "value": 69.1,
+     "end": "2026-08-02",
+     "prior": 67.1
+    },
+    "shares": {
+     "value": 4887000000,
+     "end": "2026-08-02",
+     "yoy": 0.6
+    },
+    "rpo": {
+     "value": 186000000000,
+     "end": "2026-11-01",
+     "yoy": 458.6
+    },
+    "capex": {
+     "value": 1958000000,
+     "end": "2026-11-01",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "GLW": {
+   "ticker": "GLW",
+   "cik": 24741,
+   "name": "CORNING INC /NY",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-12",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-10-29",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000279/glw-20260930.htm"
+   },
+   "lastResults": "2026-10-27",
+   "nextResults": "2027-01-27",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 4855000000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 18.4
+    },
+    "grossMargin": {
+     "value": 37.3,
+     "end": "2026-09-30",
+     "prior": 37.1
+    },
+    "shares": {
+     "value": 871000000,
+     "end": "2026-09-30",
+     "yoy": 0.3
+    },
+    "rpo": null,
+    "capex": null
+   },
+   "checked": "2026-12-30"
+  },
+  "SMCI": {
+   "ticker": "SMCI",
+   "cik": 1375365,
+   "name": "Super Micro Computer, Inc.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-08-31",
+    "period": "2026-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-06",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm"
+   },
+   "lastResults": "2026-11-03",
+   "nextResults": "2027-02-02",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 19945832000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 297.5
+    },
+    "grossMargin": {
+     "value": 12.7,
+     "end": "2026-09-30",
+     "prior": 9.3
+    },
+    "shares": {
+     "value": 749351000,
+     "end": "2026-09-30",
+     "yoy": 13
+    },
+    "rpo": {
+     "value": 5665700000,
+     "end": "2026-09-30",
+     "yoy": 451.1
+    },
+    "capex": {
+     "value": 161999000,
+     "end": "2026-06-30",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "INTC": {
+   "ticker": "INTC",
+   "cik": 50863,
+   "name": "INTEL CORP",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-01-23",
+    "period": "2025-12-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-10-30",
+    "period": "2026-09-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm"
+   },
+   "lastResults": "2026-10-29",
+   "nextResults": "2027-01-21",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 16513000000,
+     "end": "2026-09-26",
+     "span": "quarter",
+     "yoy": 20.9
+    },
+    "grossMargin": {
+     "value": 43,
+     "end": "2026-09-26",
+     "prior": 38.2
+    },
+    "shares": {
+     "value": 5307000000,
+     "end": "2026-09-26",
+     "yoy": 17.1
+    },
+    "rpo": null,
+    "capex": {
+     "value": 14646000000,
+     "end": "2025-12-27",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "AMD": {
+   "ticker": "AMD",
+   "cik": 2488,
+   "name": "ADVANCED MICRO DEVICES INC",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-04",
+    "period": "2025-12-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-04",
+    "period": "2026-09-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+   },
+   "lastResults": "2026-11-03",
+   "nextResults": "2027-02-02",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 13377000000,
+     "end": "2026-09-26",
+     "span": "quarter",
+     "yoy": 44.7
+    },
+    "grossMargin": {
+     "value": 53.9,
+     "end": "2026-09-26",
+     "prior": 51.7
+    },
+    "shares": {
+     "value": 1661000000,
+     "end": "2026-09-26",
+     "yoy": 1.2
+    },
+    "rpo": {
+     "value": 246000000,
+     "end": "2026-09-26",
+     "yoy": -11.8
+    },
+    "capex": {
+     "value": 974000000,
+     "end": "2025-12-27",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "TSM": {
+   "ticker": "TSM",
+   "cik": 1046179,
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "annual": {
+    "form": "20-F",
+    "filed": "2026-04-16",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+   },
+   "quarterly": null,
+   "lastResults": null,
+   "nextResults": null,
+   "figures": {
+    "currency": "TWD",
+    "revenue": null,
+    "grossMargin": null,
+    "shares": {
+     "value": 25932524521,
+     "end": "2025-12-31",
+     "yoy": 0
+    },
+    "rpo": null,
+    "capex": null
+   },
+   "checked": "2026-12-30"
+  },
+  "ASML": {
+   "ticker": "ASML",
+   "cik": 937966,
+   "name": "ASML HOLDING NV",
+   "annual": {
+    "form": "20-F",
+    "filed": "2026-02-25",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm"
+   },
+   "quarterly": null,
+   "lastResults": null,
+   "nextResults": null,
+   "figures": {
+    "currency": "USD",
+    "revenue": null,
+    "grossMargin": null,
+    "shares": {
+     "value": 388900000,
+     "end": "2025-12-31",
+     "yoy": -1.2
+    },
+    "rpo": null,
+    "capex": null
+   },
+   "checked": "2026-12-30"
+  },
+  "CRWV": {
+   "ticker": "CRWV",
+   "cik": 1769628,
+   "name": "CoreWeave, Inc.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-03-02",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-12",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+   },
+   "lastResults": "2026-11-10",
+   "nextResults": "2027-02-25",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 3661000000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 168.2
+    },
+    "grossMargin": {
+     "value": 67.7,
+     "end": "2026-09-30",
+     "prior": 73
+    },
+    "shares": {
+     "value": 559000000,
+     "end": "2026-09-30",
+     "yoy": 12.2
+    },
+    "rpo": {
+     "value": 132300000000,
+     "end": "2026-09-30",
+     "yoy": 164.6
+    },
+    "capex": {
+     "value": 10309000000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "IREN": {
+   "ticker": "IREN",
+   "cik": 1878848,
+   "name": "IREN Ltd",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-08-27",
+    "period": "2026-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-05",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
+   },
+   "lastResults": "2026-11-05",
+   "nextResults": "2027-02-04",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 200000000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 2757.1
+    },
+    "grossMargin": {
+     "value": 77,
+     "end": "2026-09-30",
+     "prior": -1057.1
+    },
+    "shares": {
+     "value": 398557846,
+     "end": "2026-09-30",
+     "yoy": 10.2
+    },
+    "rpo": {
+     "value": 6347000000,
+     "end": "2026-09-30",
+     "yoy": 3154.4
+    },
+    "capex": {
+     "value": 2998006000,
+     "end": "2026-06-30",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "APLD": {
+   "ticker": "APLD",
+   "cik": 1144879,
+   "name": "Applied Digital Corp.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-07-29",
+    "period": "2026-05-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-10-07",
+    "period": "2026-08-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm"
+   },
+   "lastResults": "2026-10-07",
+   "nextResults": "2027-01-06",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 262755000,
+     "end": "2026-08-31",
+     "span": "quarter",
+     "yoy": 224.7
+    },
+    "grossMargin": {
+     "value": 6.5,
+     "end": "2026-08-31",
+     "prior": 27.3
+    },
+    "shares": {
+     "value": 291557618,
+     "end": "2026-08-31",
+     "yoy": 13.9
+    },
+    "rpo": null,
+    "capex": {
+     "value": 2865765000,
+     "end": "2026-05-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "CIFR": {
+   "ticker": "CIFR",
+   "cik": 1819989,
+   "name": "Cipher Digital Inc.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-24",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-02",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000050/cifr-20260930.htm"
+   },
+   "lastResults": "2026-11-02",
+   "nextResults": "2027-02-23",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 26701000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": -62.8
+    },
+    "grossMargin": {
+     "value": 42.5,
+     "end": "2026-09-30",
+     "prior": 62.7
+    },
+    "shares": {
+     "value": 439694022,
+     "end": "2026-09-30",
+     "yoy": 11.8
+    },
+    "rpo": null,
+    "capex": {
+     "value": 487921000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "WULF": {
+   "ticker": "WULF",
+   "cik": 1083301,
+   "name": "TERAWULF INC.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-27",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-06",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm"
+   },
+   "lastResults": "2026-11-06",
+   "nextResults": "2027-02-25",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 76230000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 50.7
+    },
+    "grossMargin": {
+     "value": 15.2,
+     "end": "2026-09-30",
+     "prior": 57.2
+    },
+    "shares": {
+     "value": 573606743,
+     "end": "2026-09-30",
+     "yoy": 42.8
+    },
+    "rpo": null,
+    "capex": {
+     "value": 1060189000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "AXTI": {
+   "ticker": "AXTI",
+   "cik": 1051627,
+   "name": "AXT INC",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-03-17",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-12",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm"
+   },
+   "lastResults": "2026-10-29",
+   "nextResults": "2027-02-18",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 73410000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 162.6
+    },
+    "grossMargin": {
+     "value": 56,
+     "end": "2026-09-30",
+     "prior": 22.3
+    },
+    "shares": {
+     "value": 65862000,
+     "end": "2026-09-30",
+     "yoy": 50.2
+    },
+    "rpo": {
+     "value": 293500000,
+     "end": "2026-09-30",
+     "yoy": null
+    },
+    "capex": {
+     "value": 5995000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "SNDK": {
+   "ticker": "SNDK",
+   "cik": 2023554,
+   "name": "Sandisk Corp",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-08-17",
+    "period": "2026-07-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-10-30",
+    "period": "2026-10-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm"
+   },
+   "lastResults": "2026-10-29",
+   "nextResults": "2027-01-28",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 11031000000,
+     "end": "2026-10-02",
+     "span": "quarter",
+     "yoy": 377.9
+    },
+    "grossMargin": {
+     "value": 85,
+     "end": "2026-10-02",
+     "prior": 29.8
+    },
+    "shares": {
+     "value": 154000000,
+     "end": "2026-10-02",
+     "yoy": 3.4
+    },
+    "rpo": {
+     "value": 88900000000,
+     "end": "2026-10-02",
+     "yoy": null
+    },
+    "capex": {
+     "value": 177000000,
+     "end": "2026-07-03",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "GOOGL": {
+   "ticker": "GOOGL",
+   "cik": 1652044,
+   "name": "Alphabet Inc.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-05",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-10-29",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+   },
+   "lastResults": "2026-10-28",
+   "nextResults": "2027-02-03",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 127577000000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 24.7
+    },
+    "grossMargin": {
+     "value": 59.7,
+     "end": "2026-09-30",
+     "prior": 59.6
+    },
+    "shares": {
+     "value": 12368000000,
+     "end": "2026-09-30",
+     "yoy": 1.4
+    },
+    "rpo": {
+     "value": 567700000000,
+     "end": "2026-09-30",
+     "yoy": 260
+    },
+    "capex": {
+     "value": 91447000000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "SPCX": {
+   "ticker": "SPCX",
+   "cik": 1181412,
+   "name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "annual": null,
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-10-22",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+   },
+   "lastResults": "2026-10-20",
+   "nextResults": null,
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 14575000000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 161.4
+    },
+    "grossMargin": {
+     "value": 62.4,
+     "end": "2026-09-30",
+     "prior": 51.5
+    },
+    "shares": {
+     "value": 12475000000,
+     "end": "2026-09-30",
+     "yoy": 324.2
+    },
+    "rpo": {
+     "value": 62959000000,
+     "end": "2026-09-30",
+     "yoy": null
+    },
+    "capex": null
+   },
+   "checked": "2026-12-30"
+  },
+  "SMTC": {
+   "ticker": "SMTC",
+   "cik": 88941,
+   "name": "SEMTECH CORP",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-03-23",
+    "period": "2026-01-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/88941/000008894126000005/smtc-20260125.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-24",
+    "period": "2026-10-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/88941/000008894126000048/smtc-20261025.htm"
+   },
+   "lastResults": "2026-11-23",
+   "nextResults": "2027-03-15",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 422965000,
+     "end": "2026-10-25",
+     "span": "quarter",
+     "yoy": 58.4
+    },
+    "grossMargin": {
+     "value": 58.6,
+     "end": "2026-10-25",
+     "prior": 51.9
+    },
+    "shares": {
+     "value": 101236000,
+     "end": "2026-10-25",
+     "yoy": 15.5
+    },
+    "rpo": null,
+    "capex": {
+     "value": 9783000,
+     "end": "2026-01-25",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "MTSI": {
+   "ticker": "MTSI",
+   "cik": 1493594,
+   "name": "MACOM Technology Solutions Holdings, Inc.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-11-12",
+    "period": "2026-10-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-08-06",
+    "period": "2026-07-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000038/mtsi-20260703.htm"
+   },
+   "lastResults": "2026-11-05",
+   "nextResults": "2027-02-04",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 342237000,
+     "end": "2026-07-03",
+     "span": "quarter",
+     "yoy": 35.8
+    },
+    "grossMargin": {
+     "value": 58.3,
+     "end": "2026-07-03",
+     "prior": 55.3
+    },
+    "shares": {
+     "value": 78409000,
+     "end": "2026-07-03",
+     "yoy": 3.4
+    },
+    "rpo": null,
+    "capex": {
+     "value": 64420000,
+     "end": "2026-10-02",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "AMKR": {
+   "ticker": "AMKR",
+   "cik": 1047127,
+   "name": "AMKOR TECHNOLOGY, INC.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-20",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-10-27",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000052/amkr-20260930.htm"
+   },
+   "lastResults": "2026-10-26",
+   "nextResults": "2027-02-08",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 1990557000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 0.2
+    },
+    "grossMargin": {
+     "value": 18.3,
+     "end": "2026-09-30",
+     "prior": 14.3
+    },
+    "shares": {
+     "value": 249526000,
+     "end": "2026-09-30",
+     "yoy": 0.5
+    },
+    "rpo": null,
+    "capex": {
+     "value": 904614000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "ASTS": {
+   "ticker": "ASTS",
+   "cik": 1780312,
+   "name": "AST SpaceMobile, Inc.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-03-02",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-09",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm"
+   },
+   "lastResults": "2026-11-09",
+   "nextResults": "2027-03-01",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 42321000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 187.1
+    },
+    "grossMargin": null,
+    "shares": {
+     "value": 300131014,
+     "end": "2026-09-30",
+     "yoy": 10
+    },
+    "rpo": null,
+    "capex": {
+     "value": 1064741000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "RKLB": {
+   "ticker": "RKLB",
+   "cik": 1819994,
+   "name": "Rocket Lab Corp",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-09",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+   },
+   "lastResults": "2026-11-09",
+   "nextResults": "2027-02-25",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 267834000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 72.7
+    },
+    "grossMargin": {
+     "value": 33.6,
+     "end": "2026-09-30",
+     "prior": 37
+    },
+    "shares": {
+     "value": 652263684,
+     "end": "2026-09-30",
+     "yoy": 23.4
+    },
+    "rpo": {
+     "value": 3572965000,
+     "end": "2026-09-30",
+     "yoy": 226
+    },
+    "capex": {
+     "value": 156285000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "MP": {
+   "ticker": "MP",
+   "cik": 1801368,
+   "name": "MP Materials Corp. / DE",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-06",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm"
+   },
+   "lastResults": "2026-11-05",
+   "nextResults": "2027-02-25",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 147655000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 175.7
+    },
+    "grossMargin": null,
+    "shares": {
+     "value": 178501272,
+     "end": "2026-09-30",
+     "yoy": 2
+    },
+    "rpo": {
+     "value": 179500000,
+     "end": "2026-09-30",
+     "yoy": null
+    },
+    "capex": {
+     "value": 172375000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "NBIS": {
+   "ticker": "NBIS",
+   "cik": 1513845,
+   "name": "Nebius Group N.V.",
+   "annual": {
+    "form": "20-F",
+    "filed": "2026-04-30",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm"
+   },
+   "quarterly": null,
+   "lastResults": null,
+   "nextResults": null,
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 529800000,
+     "end": "2025-12-31",
+     "span": "year",
+     "yoy": 479
+    },
+    "grossMargin": {
+     "value": 68.6,
+     "end": "2025-12-31",
+     "prior": 52.2
+    },
+    "shares": {
+     "value": 247679946,
+     "end": "2025-12-31",
+     "yoy": -11.9
+    },
+    "rpo": null,
+    "capex": {
+     "value": 4066000000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "LITE": {
+   "ticker": "LITE",
+   "cik": 1633978,
+   "name": "Lumentum Holdings Inc.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-08-17",
+    "period": "2026-06-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-03",
+    "period": "2026-09-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm"
+   },
+   "lastResults": "2026-11-02",
+   "nextResults": "2027-02-02",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 1262600000,
+     "end": "2026-09-26",
+     "span": "quarter",
+     "yoy": 136.5
+    },
+    "grossMargin": {
+     "value": 51,
+     "end": "2026-09-26",
+     "prior": 34
+    },
+    "shares": {
+     "value": 101700000,
+     "end": "2026-09-26",
+     "yoy": 29.9
+    },
+    "rpo": null,
+    "capex": {
+     "value": 451300000,
+     "end": "2026-06-27",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "AAOI": {
+   "ticker": "AAOI",
+   "cik": 1158114,
+   "name": "APPLIED OPTOELECTRONICS, INC.",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158114/000143774926005875/aaoi20251231_10k.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-11-05",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm"
+   },
+   "lastResults": "2026-11-05",
+   "nextResults": "2027-02-25",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 269875000,
+     "end": "2026-09-30",
+     "span": "quarter",
+     "yoy": 127.5
+    },
+    "grossMargin": {
+     "value": 28.2,
+     "end": "2026-09-30",
+     "prior": 28
+    },
+    "shares": {
+     "value": 87835000,
+     "end": "2026-09-30",
+     "yoy": 38.7
+    },
+    "rpo": null,
+    "capex": {
+     "value": 179148000,
+     "end": "2025-12-31",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  },
+  "NVDA": {
+   "ticker": "NVDA",
+   "cik": 1045810,
+   "name": "NVIDIA CORP",
+   "annual": {
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "period": "2026-01-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "quarterly": {
+    "form": "10-Q",
+    "filed": "2026-12-09",
+    "period": "2026-10-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+   },
+   "lastResults": "2026-11-17",
+   "nextResults": "2027-02-24",
+   "figures": {
+    "currency": "USD",
+    "revenue": {
+     "value": 115844000000,
+     "end": "2026-10-25",
+     "span": "quarter",
+     "yoy": 103.2
+    },
+    "grossMargin": {
+     "value": 74.8,
+     "end": "2026-10-25",
+     "prior": 73.4
+    },
+    "shares": {
+     "value": 24186000000,
+     "end": "2026-10-25",
+     "yoy": -1.2
+    },
+    "rpo": {
+     "value": 3900000000,
+     "end": "2026-10-25",
+     "yoy": 56
+    },
+    "capex": {
+     "value": 6042000000,
+     "end": "2026-01-25",
+     "span": "year"
+    }
+   },
+   "checked": "2026-12-30"
+  }
+ }
 }
