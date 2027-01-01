@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T14:48:54.776Z",
+  "updatedAt": "2027-01-01T15:14:35.192Z",
   "isSample": false,
   "handle": "aleabitoreddit",
-  "totalTweets": 308,
+  "totalTweets": 310,
   "totalMentions": 212,
   "mentions": [
     {
@@ -6883,100 +6883,100 @@
       {
         "key": "2026-W53",
         "from": "2026-12-28",
-        "to": "2026-12-30",
-        "posts": 14,
+        "to": "2026-12-31",
+        "posts": 16,
         "mentions": 16,
-        "unclassified": 6,
+        "unclassified": 7,
         "thin": false,
         "themes": [
           {
             "id": "optics",
             "title": "AI optical interconnect / CPO",
             "posts": 5,
-            "share": 0.294,
+            "share": 0.278,
             "prevPosts": 3,
-            "deltaShare": 0.127,
+            "deltaShare": 0.111,
             "trend": "rising"
           },
           {
             "id": "neocloud",
             "title": "Neocloud / GPU cloud & HPC",
             "posts": 3,
-            "share": 0.176,
+            "share": 0.167,
             "prevPosts": 6,
-            "deltaShare": -0.157,
+            "deltaShare": -0.167,
             "trend": "cooling"
+          },
+          {
+            "id": "robotics",
+            "title": "Robotics / humanoids",
+            "posts": 2,
+            "share": 0.111,
+            "prevPosts": 3,
+            "deltaShare": -0.056,
+            "trend": "steady"
           },
           {
             "id": "materials",
             "title": "Semiconductor materials & substrates",
             "posts": 2,
-            "share": 0.118,
+            "share": 0.111,
             "prevPosts": 1,
-            "deltaShare": 0.062,
-            "trend": "rising"
+            "deltaShare": 0.056,
+            "trend": "steady"
           },
           {
             "id": "power",
             "title": "Data-center power & grid",
             "posts": 1,
-            "share": 0.059,
+            "share": 0.056,
             "prevPosts": 1,
-            "deltaShare": 0.003,
+            "deltaShare": 0,
             "trend": "steady"
           },
           {
             "id": "memory",
             "title": "HBM / memory & storage",
             "posts": 1,
-            "share": 0.059,
+            "share": 0.056,
             "prevPosts": 0,
-            "deltaShare": 0.059,
+            "deltaShare": 0.056,
             "trend": "new"
           },
           {
             "id": "networking",
             "title": "AI networking / Ethernet",
             "posts": 1,
-            "share": 0.059,
+            "share": 0.056,
             "prevPosts": 0,
-            "deltaShare": 0.059,
+            "deltaShare": 0.056,
             "trend": "new"
-          },
-          {
-            "id": "robotics",
-            "title": "Robotics / humanoids",
-            "posts": 1,
-            "share": 0.059,
-            "prevPosts": 3,
-            "deltaShare": -0.108,
-            "trend": "cooling"
           },
           {
             "id": "semicap",
             "title": "Semis, packaging & equipment",
             "posts": 1,
-            "share": 0.059,
+            "share": 0.056,
             "prevPosts": 1,
-            "deltaShare": 0.003,
+            "deltaShare": 0,
             "trend": "steady"
           },
           {
             "id": "space",
             "title": "Space, satellites & spectrum",
             "posts": 1,
-            "share": 0.059,
+            "share": 0.056,
             "prevPosts": 2,
-            "deltaShare": -0.052,
+            "deltaShare": -0.056,
             "trend": "steady"
           },
           {
             "id": "policy",
             "title": "Policy, export controls & tariffs",
             "posts": 1,
-            "share": 0.059,
+            "share": 0.056,
             "prevPosts": 0,
-            "deltaShare": 0.059,
+            "deltaShare": 0.056,
             "trend": "new"
           },
           {
@@ -7263,80 +7263,80 @@
       {
         "key": "2026-12",
         "from": "2026-12-01",
-        "to": "2026-12-30",
-        "posts": 91,
+        "to": "2026-12-31",
+        "posts": 93,
         "mentions": 76,
-        "unclassified": 51,
+        "unclassified": 52,
         "thin": false,
         "themes": [
           {
             "id": "optics",
             "title": "AI optical interconnect / CPO",
             "posts": 21,
-            "share": 0.3,
+            "share": 0.296,
             "prevPosts": 24,
-            "deltaShare": 0.058,
+            "deltaShare": 0.053,
             "trend": "steady"
           },
           {
             "id": "neocloud",
             "title": "Neocloud / GPU cloud & HPC",
             "posts": 15,
-            "share": 0.214,
+            "share": 0.211,
             "prevPosts": 32,
-            "deltaShare": -0.109,
+            "deltaShare": -0.112,
             "trend": "cooling"
           },
           {
             "id": "power",
             "title": "Data-center power & grid",
             "posts": 8,
-            "share": 0.114,
+            "share": 0.113,
             "prevPosts": 3,
-            "deltaShare": 0.084,
+            "deltaShare": 0.082,
             "trend": "rising"
           },
           {
             "id": "materials",
             "title": "Semiconductor materials & substrates",
             "posts": 7,
-            "share": 0.1,
+            "share": 0.099,
             "prevPosts": 12,
-            "deltaShare": -0.021,
+            "deltaShare": -0.023,
             "trend": "steady"
           },
           {
             "id": "robotics",
             "title": "Robotics / humanoids",
-            "posts": 5,
-            "share": 0.071,
+            "posts": 6,
+            "share": 0.085,
             "prevPosts": 3,
-            "deltaShare": 0.041,
+            "deltaShare": 0.054,
             "trend": "steady"
           },
           {
             "id": "space",
             "title": "Space, satellites & spectrum",
             "posts": 5,
-            "share": 0.071,
+            "share": 0.07,
             "prevPosts": 3,
-            "deltaShare": 0.041,
+            "deltaShare": 0.04,
             "trend": "steady"
           },
           {
             "id": "policy",
             "title": "Policy, export controls & tariffs",
             "posts": 3,
-            "share": 0.043,
+            "share": 0.042,
             "prevPosts": 3,
-            "deltaShare": 0.013,
+            "deltaShare": 0.012,
             "trend": "steady"
           },
           {
             "id": "memory",
             "title": "HBM / memory & storage",
             "posts": 2,
-            "share": 0.029,
+            "share": 0.028,
             "prevPosts": 15,
             "deltaShare": -0.123,
             "trend": "cooling"
@@ -7345,7 +7345,7 @@
             "id": "semicap",
             "title": "Semis, packaging & equipment",
             "posts": 2,
-            "share": 0.029,
+            "share": 0.028,
             "prevPosts": 3,
             "deltaShare": -0.002,
             "trend": "steady"
