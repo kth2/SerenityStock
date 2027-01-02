@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T15:14:58.899Z",
+ "updatedAt": "2027-01-02T13:58:39.013Z",
  "companies": {
   "VRT": {
    "ticker": "VRT",
@@ -44,7 +44,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "POWL": {
    "ticker": "POWL",
@@ -93,7 +93,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "MU": {
    "ticker": "MU",
@@ -142,7 +142,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "ANET": {
    "ticker": "ANET",
@@ -183,7 +183,7 @@
     "rpo": null,
     "capex": null
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "COHR": {
    "ticker": "COHR",
@@ -228,7 +228,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "FN": {
    "ticker": "FN",
@@ -273,7 +273,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "CRDO": {
    "ticker": "CRDO",
@@ -318,7 +318,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "ALAB": {
    "ticker": "ALAB",
@@ -363,7 +363,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "MOD": {
    "ticker": "MOD",
@@ -408,7 +408,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "CLS": {
    "ticker": "CLS",
@@ -453,7 +453,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "ONTO": {
    "ticker": "ONTO",
@@ -498,7 +498,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "CAMT": {
    "ticker": "CAMT",
@@ -538,7 +538,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "AVGO": {
    "ticker": "AVGO",
@@ -587,7 +587,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "GLW": {
    "ticker": "GLW",
@@ -628,7 +628,7 @@
     "rpo": null,
     "capex": null
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "SMCI": {
    "ticker": "SMCI",
@@ -677,7 +677,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "INTC": {
    "ticker": "INTC",
@@ -722,7 +722,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "AMD": {
    "ticker": "AMD",
@@ -771,7 +771,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "TSM": {
    "ticker": "TSM",
@@ -798,7 +798,7 @@
     "rpo": null,
     "capex": null
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "ASML": {
    "ticker": "ASML",
@@ -838,7 +838,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "CRWV": {
    "ticker": "CRWV",
@@ -887,7 +887,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "IREN": {
    "ticker": "IREN",
@@ -932,7 +932,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "APLD": {
    "ticker": "APLD",
@@ -973,7 +973,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "CIFR": {
    "ticker": "CIFR",
@@ -1018,7 +1018,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "WULF": {
    "ticker": "WULF",
@@ -1063,7 +1063,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "AXTI": {
    "ticker": "AXTI",
@@ -1112,7 +1112,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "SNDK": {
    "ticker": "SNDK",
@@ -1161,7 +1161,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "GOOGL": {
    "ticker": "GOOGL",
@@ -1210,7 +1210,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "SPCX": {
    "ticker": "SPCX",
@@ -1250,7 +1250,7 @@
     },
     "capex": null
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "SMTC": {
    "ticker": "SMTC",
@@ -1295,7 +1295,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "MTSI": {
    "ticker": "MTSI",
@@ -1340,7 +1340,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "AMKR": {
    "ticker": "AMKR",
@@ -1385,7 +1385,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "ASTS": {
    "ticker": "ASTS",
@@ -1426,7 +1426,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "RKLB": {
    "ticker": "RKLB",
@@ -1475,7 +1475,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "MP": {
    "ticker": "MP",
@@ -1520,7 +1520,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "NBIS": {
    "ticker": "NBIS",
@@ -1560,7 +1560,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "LITE": {
    "ticker": "LITE",
@@ -1605,7 +1605,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "AAOI": {
    "ticker": "AAOI",
@@ -1650,7 +1650,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "NVDA": {
    "ticker": "NVDA",
@@ -1699,7 +1699,7 @@
      "span": "year"
     }
    },
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   }
  }
 }
